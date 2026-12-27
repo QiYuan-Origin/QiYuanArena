@@ -1,0 +1,1261 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue000": -1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/c01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue100\ue101\ue102\ue103\ue104\ue105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/c02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue106\ue107\ue108\ue109\ue10a\ue10b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/c03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue10c\ue10d\ue10e\ue10f\ue110\ue111"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/c04.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue112\ue113\ue114\ue115\ue116\ue117"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/m01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue118\ue119\ue11a\ue11b\ue11c\ue11d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/m02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue11e\ue11f\ue120\ue121\ue122\ue123"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/m03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue124\ue125\ue126\ue127\ue128\ue129"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/m04.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue12a\ue12b\ue12c\ue12d\ue12e\ue12f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r06.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue130\ue131\ue132\ue133\ue134\ue135"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r09.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue136\ue137\ue138\ue139\ue13a\ue13b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r10.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue13c\ue13d\ue13e\ue13f\ue140\ue141"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r11.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue142\ue143\ue144\ue145\ue146\ue147"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r12.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue148\ue149\ue14a\ue14b\ue14c\ue14d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r13.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue14e\ue14f\ue150\ue151\ue152\ue153"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r14.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue154\ue155\ue156\ue157\ue158\ue159"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r15.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue15a\ue15b\ue15c\ue15d\ue15e\ue15f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r16.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue160\ue161\ue162\ue163\ue164\ue165"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r17.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue166\ue167\ue168\ue169\ue16a\ue16b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r19.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue16c\ue16d\ue16e\ue16f\ue170\ue171"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r21.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue172\ue173\ue174\ue175\ue176\ue177"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r23.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue178\ue179\ue17a\ue17b\ue17c\ue17d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r25.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue17e\ue17f\ue180\ue181\ue182\ue183"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r26.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue184\ue185\ue186\ue187\ue188\ue189"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r28.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue18a\ue18b\ue18c\ue18d\ue18e\ue18f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r30.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue190\ue191\ue192\ue193\ue194\ue195"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r31.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue196\ue197\ue198\ue199\ue19a\ue19b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r34.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue19c\ue19d\ue19e\ue19f\ue1a0\ue1a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r36.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1a2\ue1a3\ue1a4\ue1a5\ue1a6\ue1a7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r39.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1a8\ue1a9\ue1aa\ue1ab\ue1ac\ue1ad"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r40.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1ae\ue1af\ue1b0\ue1b1\ue1b2\ue1b3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r44.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1b4\ue1b5\ue1b6\ue1b7\ue1b8\ue1b9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r47.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1ba\ue1bb\ue1bc\ue1bd\ue1be\ue1bf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r48.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1c0\ue1c1\ue1c2\ue1c3\ue1c4\ue1c5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/r54.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue1c6\ue1c7\ue1c8\ue1c9\ue1ca\ue1cb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue600\ue601\ue602\ue603\ue604\ue605"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue606\ue607\ue608\ue609\ue60a\ue60b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue60c\ue60d\ue60e\ue60f\ue610\ue611"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd06.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue612\ue613\ue614\ue615\ue616\ue617"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd07.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue618\ue619\ue61a\ue61b\ue61c\ue61d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd08.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue61e\ue61f\ue620\ue621\ue622\ue623"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd11.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue624\ue625\ue626\ue627\ue628\ue629"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd15.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue62a\ue62b\ue62c\ue62d\ue62e\ue62f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd16.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue630\ue631\ue632\ue633\ue634\ue635"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd19.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue636\ue637\ue638\ue639\ue63a\ue63b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd20.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue63c\ue63d\ue63e\ue63f\ue640\ue641"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd23.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue642\ue643\ue644\ue645\ue646\ue647"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd24.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue648\ue649\ue64a\ue64b\ue64c\ue64d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd26.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue64e\ue64f\ue650\ue651\ue652\ue653"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd28.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue654\ue655\ue656\ue657\ue658\ue659"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd32.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue65a\ue65b\ue65c\ue65d\ue65e\ue65f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd33.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue660\ue661\ue662\ue663\ue664\ue665"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd34.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue666\ue667\ue668\ue669\ue66a\ue66b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd36.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue66c\ue66d\ue66e\ue66f\ue670\ue671"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd37.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue672\ue673\ue674\ue675\ue676\ue677"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd38.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue678\ue679\ue67a\ue67b\ue67c\ue67d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd39.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue67e\ue67f\ue680\ue681\ue682\ue683"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd40.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue684\ue685\ue686\ue687\ue688\ue689"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd41.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue68a\ue68b\ue68c\ue68d\ue68e\ue68f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd44.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue690\ue691\ue692\ue693\ue694\ue695"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd45.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue696\ue697\ue698\ue699\ue69a\ue69b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd47.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue69c\ue69d\ue69e\ue69f\ue6a0\ue6a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/bd49.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6a2\ue6a3\ue6a4\ue6a5\ue6a6\ue6a7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6a8\ue6a9\ue6aa\ue6ab\ue6ac\ue6ad"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6ae\ue6af\ue6b0\ue6b1\ue6b2\ue6b3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6b4\ue6b5\ue6b6\ue6b7\ue6b8\ue6b9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt04.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6ba\ue6bb\ue6bc\ue6bd\ue6be\ue6bf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt05.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6c0\ue6c1\ue6c2\ue6c3\ue6c4\ue6c5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt07.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6c6\ue6c7\ue6c8\ue6c9\ue6ca\ue6cb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt10.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6cc\ue6cd\ue6ce\ue6cf\ue6d0\ue6d1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt11.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6d2\ue6d3\ue6d4\ue6d5\ue6d6\ue6d7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt12.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6d8\ue6d9\ue6da\ue6db\ue6dc\ue6dd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt13.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6de\ue6df\ue6e0\ue6e1\ue6e2\ue6e3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt14.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6e4\ue6e5\ue6e6\ue6e7\ue6e8\ue6e9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt15.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6ea\ue6eb\ue6ec\ue6ed\ue6ee\ue6ef"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt16.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6f0\ue6f1\ue6f2\ue6f3\ue6f4\ue6f5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt17.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6f6\ue6f7\ue6f8\ue6f9\ue6fa\ue6fb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt18.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue6fc\ue6fd\ue6fe\ue6ff\ue700\ue701"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt19.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue702\ue703\ue704\ue705\ue706\ue707"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt20.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue708\ue709\ue70a\ue70b\ue70c\ue70d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt21.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue70e\ue70f\ue710\ue711\ue712\ue713"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt22.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue714\ue715\ue716\ue717\ue718\ue719"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt23.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue71a\ue71b\ue71c\ue71d\ue71e\ue71f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt24.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue720\ue721\ue722\ue723\ue724\ue725"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt25.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue726\ue727\ue728\ue729\ue72a\ue72b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt26.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue72c\ue72d\ue72e\ue72f\ue730\ue731"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt27.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue732\ue733\ue734\ue735\ue736\ue737"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt28.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue738\ue739\ue73a\ue73b\ue73c\ue73d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt29.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue73e\ue73f\ue740\ue741\ue742\ue743"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt30.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue744\ue745\ue746\ue747\ue748\ue749"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt31.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue74a\ue74b\ue74c\ue74d\ue74e\ue74f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt32.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue750\ue751\ue752\ue753\ue754\ue755"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt33.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue756\ue757\ue758\ue759\ue75a\ue75b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt34.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue75c\ue75d\ue75e\ue75f\ue760\ue761"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt36.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue762\ue763\ue764\ue765\ue766\ue767"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt37.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue768\ue769\ue76a\ue76b\ue76c\ue76d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt38.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue76e\ue76f\ue770\ue771\ue772\ue773"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt39.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue774\ue775\ue776\ue777\ue778\ue779"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt40.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue77a\ue77b\ue77c\ue77d\ue77e\ue77f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt41.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue780\ue781\ue782\ue783\ue784\ue785"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt42.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue786\ue787\ue788\ue789\ue78a\ue78b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt43.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue78c\ue78d\ue78e\ue78f\ue790\ue791"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt44.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue792\ue793\ue794\ue795\ue796\ue797"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt45.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue798\ue799\ue79a\ue79b\ue79c\ue79d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/rt46.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue79e\ue79f\ue7a0\ue7a1\ue7a2\ue7a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sc01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7a4\ue7a5\ue7a6\ue7a7\ue7a8\ue7a9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sc02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7aa\ue7ab\ue7ac\ue7ad\ue7ae\ue7af"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sc03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7b0\ue7b1\ue7b2\ue7b3\ue7b4\ue7b5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq01.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7b6\ue7b7\ue7b8\ue7b9\ue7ba\ue7bb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq02.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7bc\ue7bd\ue7be\ue7bf\ue7c0\ue7c1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq03.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7c2\ue7c3\ue7c4\ue7c5\ue7c6\ue7c7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq05.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7c8\ue7c9\ue7ca\ue7cb\ue7cc\ue7cd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq08.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7ce\ue7cf\ue7d0\ue7d1\ue7d2\ue7d3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq09.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7d4\ue7d5\ue7d6\ue7d7\ue7d8\ue7d9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq10.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7da\ue7db\ue7dc\ue7dd\ue7de\ue7df"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq11.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7e0\ue7e1\ue7e2\ue7e3\ue7e4\ue7e5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq12.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7e6\ue7e7\ue7e8\ue7e9\ue7ea\ue7eb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq13.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7ec\ue7ed\ue7ee\ue7ef\ue7f0\ue7f1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq14.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7f2\ue7f3\ue7f4\ue7f5\ue7f6\ue7f7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq15.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7f8\ue7f9\ue7fa\ue7fb\ue7fc\ue7fd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq16.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue7fe\ue7ff\ue800\ue801\ue802\ue803"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq17.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue804\ue805\ue806\ue807\ue808\ue809"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq18.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue80a\ue80b\ue80c\ue80d\ue80e\ue80f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq19.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue810\ue811\ue812\ue813\ue814\ue815"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq20.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue816\ue817\ue818\ue819\ue81a\ue81b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq22.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue81c\ue81d\ue81e\ue81f\ue820\ue821"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq23.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue822\ue823\ue824\ue825\ue826\ue827"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq25.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue828\ue829\ue82a\ue82b\ue82c\ue82d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq26.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue82e\ue82f\ue830\ue831\ue832\ue833"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq27.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue834\ue835\ue836\ue837\ue838\ue839"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq28.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue83a\ue83b\ue83c\ue83d\ue83e\ue83f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq29.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue840\ue841\ue842\ue843\ue844\ue845"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq32.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue846\ue847\ue848\ue849\ue84a\ue84b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq34.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue84c\ue84d\ue84e\ue84f\ue850\ue851"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq35.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue852\ue853\ue854\ue855\ue856\ue857"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq37.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue858\ue859\ue85a\ue85b\ue85c\ue85d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq39.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue85e\ue85f\ue860\ue861\ue862\ue863"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq40.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue864\ue865\ue866\ue867\ue868\ue869"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq41.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue86a\ue86b\ue86c\ue86d\ue86e\ue86f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/maps/sq46.png",
+      "height": 70,
+      "ascent": 4,
+      "chars": [
+        "\ue870\ue871\ue872\ue873\ue874\ue875"
+      ]
+    }
+  ]
+}

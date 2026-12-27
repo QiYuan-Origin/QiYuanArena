@@ -1,0 +1,143 @@
+name: Arena
+version: '1.0.0'
+main: cn.qiyuan.arena.ArenaPlugin
+api-version: '1.21.11'
+description: 多队休闲竞技场
+authors: [QiYuan]
+softdepend: [PlaceholderAPI, LuckPerms, SkinsRestorer]
+commands:
+  nick:
+    description: 设置或还原在线、离线玩家的显示身份
+    usage: /nick [玩家原名] <新名字|reset>
+    permission: arena.nick
+  ec:
+    description: 打开当前闪光套装的末影箱
+    usage: /ec
+    permission: arena.duel.flash
+  afk:
+    description: 从现在开始计算大厅挂机时间
+    usage: /afk
+    permission: arena.use
+  ping:
+    description: 查询自己或指定在线玩家的延迟
+    usage: /ping [玩家]
+    permission: arena.ping
+  tabtps:
+    description: 在 Boss 栏显示 TPS、MSPT 和网络延迟
+    usage: /tabtps [on|off]
+    permission: arena.tabtps
+  leave:
+    description: 取消匹配、退出对局或结束旁观
+    usage: /leave
+    permission: arena.use
+  spectate:
+    description: 查看可旁观的对局或旁观指定玩家
+    aliases: [spec, watch]
+    usage: /spectate [玩家] 或 /spectate inv [玩家]
+    permission: arena.spectate
+  party:
+    description: 管理队伍和组队邀请
+    usage: /party [help]
+    permission: arena.use
+  partychat:
+    description: 切换队伍聊天或向队友发送消息
+    usage: /partychat [消息]
+    permission: arena.use
+  quick:
+    description: 打开匹配菜单或直接匹配指定装备
+    aliases: [queue]
+    usage: /quick [Kit]
+    permission: arena.create
+  layout:
+    description: 调整个人 Kit 排布
+    usage: /layout
+    permission: arena.use
+  requests:
+    description: 查看和处理收到的邀请
+    usage: /requests [accept|deny|cancel] [玩家]
+    permission: arena.use
+  pack:
+    description: 重新请求竞技场资源包
+    usage: /pack
+    permission: arena.use
+  settings:
+    description: 个人显示、时间与隐私设置
+    usage: /settings
+    permission: arena.settings
+  arena:
+    description: 竞技场
+    usage: /arena help
+  duel:
+    aliases: [challenge]
+    description: 向在线玩家发送对决，或处理收到的邀请
+    usage: /duel <玩家> [Kit] [先赢局数]
+    permission: arena.use
+permissions:
+  arena.ping:
+    default: true
+  arena.tabtps:
+    description: 所有玩家可开关自己的 TPS、MSPT 和延迟显示
+    default: true
+  arena.settings:
+    default: true
+  arena.use:
+    default: true
+  arena.create:
+    default: true
+  arena.spectate:
+    default: true
+  arena.nick:
+    description: 为自己或指定在线、离线玩家设置及还原昵称和外观
+    default: op
+  arena.admin:
+    children:
+      arena.nick: true
+    description: 竞技场管理权限
+    default: op
+  arena.flash:
+    default: op
+
+  arena.duel.sword:
+    default: true
+  arena.duel.rogue-draft:
+    description: 参加抽卡肉鸽匹配、指定决斗和队伍决斗
+    default: true
+  arena.duel.kakeng:
+    description: 参加卡坑匹配、指定决斗和队伍决斗
+    default: true
+  arena.duel.bedwars:
+    description: 参加高版本普通起床战争
+    default: true
+  arena.duel.bedwars-items:
+    description: 参加高版本道具起床战争
+    default: true
+  arena.duel.legacy:
+    default: true
+    description: 允许参加 1.8 PvP 匹配、指定决斗与队伍决斗
+  arena.duel.flash:
+    default: true
+  arena.duel.spearmace:
+    default: true
+  arena.duel.custom:
+    description: 允许使用管理员发布的自定义对战装备
+    default: true
+  arena.duel.spear:
+    default: true
+  arena.duel.cart:
+    default: true
+  arena.duel.mace:
+    default: true
+  arena.duel.crystal:
+    default: true
+  arena.duel.axe:
+    default: true
+  arena.duel.uhc:
+    default: true
+  arena.duel.pot:
+    default: true
+  arena.duel.neth:
+    default: true
+  arena.duel.smp:
+    default: true
+  arena.duel.team:
+    default: true

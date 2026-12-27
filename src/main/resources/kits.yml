@@ -1,0 +1,405 @@
+config_version: 15
+# 每个 Kit 的先胜局数（1～99），未设置时沿用 config.yml 的先胜局数。
+admin-rounds-to-win: {}
+# 按 Kit 和 solo / duo 分开设置匹配地图类型。DEFAULT 跟随原规则，ROUND 仅单人，MACE / CRYSTAL 为两种大图。
+admin-map-type: {}
+admin-disabled-maps: {}
+# 仅保存各 Kit 与全服 PvP 规则的差异。
+admin-pvp: {}
+# 游戏内 /arena kit edit 保存的格子覆盖，未修改的格子继续使用 Studio 模板。
+admin-overrides: {}
+# Kit 选择图标覆盖。使用 /arena kit edit 保存的原版物品及其组件。
+admin-icons: {}
+# 0～8 快捷栏，9～35 背包，36～39 靴子到头盔，40 副手。
+# 编辑器保存时会把 items 改为原生物品列表，完整保留附魔、组件与空槽位。
+# 专属对局装备不进入普通房间的共用装备列表。抽卡肉鸽固定木斧开局，升级由对局管理。
+mode-kits:
+  rogue-draft:
+    display-name: 抽卡肉鸽
+    items:
+      - {slot: 0, material: WOODEN_AXE}
+  kakeng:
+    display-name: 卡坑
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 3}}
+      - {slot: 1, material: DIAMOND_AXE, enchantments: {efficiency: 1}}
+      - {slot: 2, material: DIAMOND_PICKAXE, enchantments: {efficiency: 1}}
+      - {slot: 3, material: LEVER, amount: 64}
+      - {slot: 4, material: OAK_TRAPDOOR, amount: 64}
+      - {slot: 5, material: GOLDEN_APPLE, amount: 32}
+      - {slot: 6, material: WATER_BUCKET}
+      - {slot: 7, material: COBBLESTONE, amount: 64}
+      - {slot: 8, material: COBWEB, amount: 64}
+      - {slot: 9, material: COBBLESTONE_SLAB, amount: 64}
+      - {slot: 10, material: ARROW, amount: 32}
+      - {slot: 11, material: STONE_BUTTON, amount: 64}
+      - {slot: 12, material: WATER_BUCKET}
+      - {slot: 13, material: WATER_BUCKET}
+      - {slot: 14, material: WATER_BUCKET}
+      - {slot: 15, material: OAK_PLANKS, amount: 64}
+      - {slot: 16, material: SHIELD}
+      - {slot: 17, material: LAVA_BUCKET}
+      - {slot: 18, material: OAK_SHELF, amount: 64}
+      - {slot: 19, material: BOW, enchantments: {power: 1}}
+      - {slot: 20, material: CHEST, amount: 64}
+      - {slot: 21, material: LAVA_BUCKET}
+      - {slot: 22, material: WHITE_BED}
+      - {slot: 23, material: LAVA_BUCKET}
+      - {slot: 24, material: OAK_BUTTON, amount: 64}
+      - {slot: 25, material: ARMOR_STAND, amount: 16}
+      - {slot: 26, material: LAVA_BUCKET}
+      - {slot: 27, material: OAK_SIGN, amount: 16}
+      - {slot: 28, material: LADDER, amount: 64}
+      - {slot: 29, material: OAK_FENCE_GATE, amount: 64}
+      - {slot: 30, material: POINTED_DRIPSTONE, amount: 64}
+      - {slot: 31, material: WHITE_BED}
+      - {slot: 32, material: COBBLESTONE_WALL, amount: 64}
+      - {slot: 33, material: OAK_DOOR, amount: 64}
+      - {slot: 34, material: OAK_PRESSURE_PLATE, amount: 64}
+      - {slot: 35, material: COBWEB, amount: 64}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 1}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 1}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 1}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 1}}
+      - {slot: 40, material: SHIELD}
+# 高版本起床战争。单独存放，避免双岛装备进入普通房间的自定义 Kit 列表。
+# 两种战斗版本分别保存装备和排布。发装时羊毛和皮甲使用本队颜色。
+bedwars-kits:
+  bedwars:
+    items:
+      - {slot: 0, material: WOODEN_SWORD}
+      - {slot: 1, material: WHITE_WOOL, amount: 64}
+      - {slot: 2, material: STONE_PICKAXE, enchantments: {efficiency: 1}}
+      - {slot: 3, material: WOODEN_AXE, enchantments: {efficiency: 1}}
+      - {slot: 4, material: SHEARS}
+      - {slot: 36, material: LEATHER_BOOTS}
+      - {slot: 37, material: LEATHER_LEGGINGS}
+      - {slot: 38, material: LEATHER_CHESTPLATE}
+      - {slot: 39, material: LEATHER_HELMET}
+  bedwars-items:
+    items:
+      - {slot: 0, material: WOODEN_SWORD}
+      - {slot: 1, material: WHITE_WOOL, amount: 64}
+      - {slot: 2, material: STONE_PICKAXE, enchantments: {efficiency: 1}}
+      - {slot: 3, material: WOODEN_AXE, enchantments: {efficiency: 1}}
+      - {slot: 4, material: SHEARS}
+      - {slot: 5, material: FIRE_CHARGE, amount: 2}
+      - {slot: 6, material: TNT}
+      - {slot: 7, material: GOLDEN_APPLE, amount: 2}
+      - {slot: 36, material: LEATHER_BOOTS}
+      - {slot: 37, material: LEATHER_LEGGINGS}
+      - {slot: 38, material: LEATHER_CHESTPLATE}
+      - {slot: 39, material: LEATHER_HELMET}
+# 1.8 战斗装备。legacy-pot 逐次读取高版本 pot 的成品装备。
+legacy-kits:
+  legacy-bedwars:
+    items:
+      - {slot: 0, material: WOODEN_SWORD}
+      - {slot: 1, material: WHITE_WOOL, amount: 64}
+      - {slot: 2, material: STONE_PICKAXE, enchantments: {efficiency: 1}}
+      - {slot: 3, material: WOODEN_AXE, enchantments: {efficiency: 1}}
+      - {slot: 4, material: SHEARS}
+      - {slot: 36, material: LEATHER_BOOTS}
+      - {slot: 37, material: LEATHER_LEGGINGS}
+      - {slot: 38, material: LEATHER_CHESTPLATE}
+      - {slot: 39, material: LEATHER_HELMET}
+  legacy-bedwars-items:
+    items:
+      - {slot: 0, material: WOODEN_SWORD}
+      - {slot: 1, material: WHITE_WOOL, amount: 64}
+      - {slot: 2, material: STONE_PICKAXE, enchantments: {efficiency: 1}}
+      - {slot: 3, material: WOODEN_AXE, enchantments: {efficiency: 1}}
+      - {slot: 4, material: SHEARS}
+      - {slot: 5, material: FIRE_CHARGE, amount: 2}
+      - {slot: 6, material: TNT}
+      - {slot: 7, material: GOLDEN_APPLE, amount: 2}
+      - {slot: 36, material: LEATHER_BOOTS}
+      - {slot: 37, material: LEATHER_LEGGINGS}
+      - {slot: 38, material: LEATHER_CHESTPLATE}
+      - {slot: 39, material: LEATHER_HELMET}
+  legacy:
+    items:
+      - {slot: 0, material: DIAMOND_SWORD}
+      - {slot: 1, material: FISHING_ROD}
+      - {slot: 2, material: BOW}
+      - {slot: 3, material: FLINT_AND_STEEL}
+      - {slot: 8, material: COOKED_BEEF, amount: 16}
+      - {slot: 9, material: ARROW, amount: 5}
+      - {slot: 36, material: IRON_BOOTS}
+      - {slot: 37, material: IRON_LEGGINGS}
+      - {slot: 38, material: IRON_CHESTPLATE}
+      - {slot: 39, material: IRON_HELMET}
+  legacy-uhc:
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 3}}
+      - {slot: 1, material: FISHING_ROD}
+      - {slot: 2, material: BOW, enchantments: {power: 3}}
+      - {slot: 3, material: GOLDEN_APPLE, amount: 8}
+      - {slot: 4, material: LAVA_BUCKET}
+      - {slot: 5, material: WATER_BUCKET}
+      - {slot: 6, material: DIAMOND_PICKAXE, enchantments: {efficiency: 2}}
+      - {slot: 7, material: DIAMOND_AXE}
+      - {slot: 8, material: COBBLESTONE, amount: 64}
+      - {slot: 9, material: ARROW, amount: 24}
+      - {slot: 10, material: LAVA_BUCKET}
+      - {slot: 11, material: WATER_BUCKET}
+      - {slot: 12, material: COOKED_BEEF, amount: 16}
+      - {slot: 13, material: OAK_PLANKS, amount: 64}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2}}
+kits:
+  crystal:
+    display-name: '水晶坑战'
+    items:
+      - {slot: 0, material: NETHERITE_SWORD, enchantments: {sharpness: 5, unbreaking: 3, mending: 1}}
+      - {slot: 1, material: END_CRYSTAL, amount: 64}
+      - {slot: 2, material: OBSIDIAN, amount: 64}
+      - {slot: 3, material: NETHERITE_PICKAXE, enchantments: {efficiency: 5, unbreaking: 3, mending: 1}}
+      - {slot: 4, material: ENDER_PEARL, amount: 16}
+      - {slot: 5, material: GOLDEN_APPLE, amount: 32}
+      - {slot: 6, material: RESPAWN_ANCHOR, amount: 16}
+      - {slot: 7, material: GLOWSTONE, amount: 32}
+      - {slot: 8, material: TOTEM_OF_UNDYING}
+      - {slot: 9, material: NETHERITE_SHOVEL, enchantments: {efficiency: 5, unbreaking: 3, mending: 1}}
+      - {slot: 10, material: END_CRYSTAL, amount: 64}
+      - {slot: 11, material: OBSIDIAN, amount: 64}
+      - {slot: 12, material: EXPERIENCE_BOTTLE, amount: 64}
+      - {slot: 13, material: ENDER_PEARL, amount: 16}
+      - {slot: 14, material: EXPERIENCE_BOTTLE, amount: 64}
+      - {slot: 15, material: TOTEM_OF_UNDYING}
+      - {slot: 16, material: TOTEM_OF_UNDYING}
+      - {slot: 17, material: TOTEM_OF_UNDYING}
+      - {slot: 18, material: COBBLESTONE, amount: 64}
+      - {slot: 19, material: END_CRYSTAL, amount: 64}
+      - {slot: 20, material: OBSIDIAN, amount: 64}
+      - {slot: 21, material: EXPERIENCE_BOTTLE, amount: 64}
+      - {slot: 22, material: WATER_BUCKET}
+      - {slot: 23, material: COOKED_BEEF, amount: 16}
+      - {slot: 24, material: TOTEM_OF_UNDYING}
+      - {slot: 25, material: TOTEM_OF_UNDYING}
+      - {slot: 26, material: TOTEM_OF_UNDYING}
+      - {slot: 36, material: NETHERITE_BOOTS, enchantments: {protection: 4, feather_falling: 4, depth_strider: 3, unbreaking: 3, mending: 1}}
+      - {slot: 37, material: NETHERITE_LEGGINGS, enchantments: {blast_protection: 4, swift_sneak: 3, unbreaking: 3, mending: 1}}
+      - {slot: 38, material: NETHERITE_CHESTPLATE, enchantments: {protection: 4, unbreaking: 3, mending: 1}}
+      - {slot: 39, material: NETHERITE_HELMET, enchantments: {protection: 4, aqua_affinity: 1, respiration: 3, unbreaking: 3, mending: 1}}
+      - {slot: 40, material: TOTEM_OF_UNDYING}
+  mace:
+    display-name: '重锤对决'
+    items:
+      - {slot: 0, material: MACE, enchantments: {density: 5, wind_burst: 3, unbreaking: 3}}
+      - {slot: 1, material: WIND_CHARGE, amount: 64}
+      - {slot: 2, material: ELYTRA, enchantments: {unbreaking: 3}}
+      - {slot: 3, material: FIREWORK_ROCKET, amount: 32, flight: 1}
+      - {slot: 4, material: ENDER_PEARL, amount: 8}
+      - {slot: 5, material: MACE, enchantments: {breach: 4, wind_burst: 3, unbreaking: 3}}
+      - {slot: 6, material: GOLDEN_APPLE, amount: 6}
+      - {slot: 7, material: COOKED_BEEF, amount: 24}
+      - {slot: 8, material: TOTEM_OF_UNDYING}
+      - {slot: 9, material: DIAMOND_AXE, enchantments: {unbreaking: 3}}
+      - {slot: 10, material: WIND_CHARGE, amount: 64}
+      - {slot: 11, material: SHIELD, enchantments: {unbreaking: 3}}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 4, feather_falling: 4, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 40, material: TOTEM_OF_UNDYING}
+  team:
+    display-name: '双人组队'
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 3, unbreaking: 3}}
+      - {slot: 1, material: DIAMOND_AXE, enchantments: {sharpness: 2, unbreaking: 3}}
+      - {slot: 2, material: BOW, enchantments: {power: 2, unbreaking: 3}}
+      - {slot: 3, material: GOLDEN_APPLE, amount: 3}
+      - {slot: 4, material: COOKED_BEEF, amount: 32}
+      - {slot: 9, material: ARROW, amount: 16}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 3}}
+  # 剑术从 config.yml 的 duels.sword-kit 读取。闪光使用实战物品工厂。
+  # potion-stack 仅修改本物品的堆叠组件，不改变其他药水或全服的堆叠规则。
+  axe:
+    display-name: '盾斧'
+    items:
+      - {slot: 0, material: DIAMOND_AXE, enchantments: {sharpness: 2, unbreaking: 3}}
+      - {slot: 1, material: DIAMOND_SWORD, enchantments: {sharpness: 3, unbreaking: 3}}
+      - {slot: 2, material: SHIELD, enchantments: {unbreaking: 3}}
+      - {slot: 3, material: BOW, enchantments: {power: 2, unbreaking: 3}}
+      - {slot: 4, material: ARROW, amount: 32}
+      - {slot: 5, material: GOLDEN_APPLE, amount: 3}
+      - {slot: 9, material: COOKED_BEEF, amount: 32}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 3}}
+  uhc:
+    display-name: 'UHC'
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 2, unbreaking: 3}}
+      - {slot: 1, material: BOW, enchantments: {power: 2, unbreaking: 3}}
+      - {slot: 2, material: ARROW, amount: 32}
+      - {slot: 3, material: GOLDEN_APPLE, amount: 8}
+      - {slot: 4, material: COOKED_BEEF, amount: 16}
+      - {slot: 5, material: WATER_BUCKET}
+      - {slot: 6, material: LAVA_BUCKET}
+      - {slot: 9, material: COBBLESTONE, amount: 64}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 3}}
+  pot:
+    display-name: '钻套药水'
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 2, unbreaking: 3}}
+      - {slot: 1, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 2, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 3, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 4, material: ENDER_PEARL, amount: 16}
+      - {slot: 5, material: GOLDEN_APPLE, amount: 4}
+      - {slot: 6, material: COOKED_BEEF, amount: 16}
+      - {slot: 9, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 10, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 3}}
+  neth:
+    display-name: '合金药水'
+    items:
+      - {slot: 0, material: NETHERITE_SWORD, enchantments: {sharpness: 5, unbreaking: 3}}
+      - {slot: 1, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 2, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 3, material: ENDER_PEARL, amount: 16}
+      - {slot: 4, material: GOLDEN_APPLE, amount: 8}
+      - {slot: 5, material: TOTEM_OF_UNDYING}
+      - {slot: 9, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 10, material: SPLASH_POTION, amount: 16, potion: STRONG_HEALING, potion-stack: 16}
+      - {slot: 36, material: NETHERITE_BOOTS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 37, material: NETHERITE_LEGGINGS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 38, material: NETHERITE_CHESTPLATE, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 39, material: NETHERITE_HELMET, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 40, material: TOTEM_OF_UNDYING}
+  smp:
+    display-name: '生存'
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 3, unbreaking: 3}}
+      - {slot: 1, material: DIAMOND_AXE, enchantments: {sharpness: 2, unbreaking: 3}}
+      - {slot: 2, material: BOW, enchantments: {power: 2, unbreaking: 3}}
+      - {slot: 3, material: ARROW, amount: 32}
+      - {slot: 4, material: GOLDEN_APPLE, amount: 3}
+      - {slot: 5, material: ENDER_PEARL, amount: 16}
+      - {slot: 6, material: COOKED_BEEF, amount: 32}
+      - {slot: 9, material: SHIELD, enchantments: {unbreaking: 3}}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 3}}
+  spearmace:
+    display-name: 矛锤
+    items:
+      - {slot: 0, material: NETHERITE_SWORD, enchantments: {sharpness: 5, unbreaking: 3}}
+      - {slot: 1, material: NETHERITE_AXE, enchantments: {sharpness: 5, unbreaking: 3}}
+      - {slot: 2, material: ENDER_PEARL, amount: 16}
+      - {slot: 3, material: GOLDEN_APPLE, amount: 64}
+      - {slot: 4, material: NETHERITE_SPEAR, enchantments: {lunge: 3, unbreaking: 3}}
+      - {slot: 5, material: WIND_CHARGE, amount: 64}
+      - {slot: 6, material: MACE, enchantments: {density: 5, unbreaking: 3, wind_burst: 1}}
+      - {slot: 7, material: COOKED_BEEF, amount: 64}
+      - {slot: 8, material: SHIELD, enchantments: {unbreaking: 3}}
+      - {slot: 9, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 10, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 11, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 12, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 13, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 14, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 15, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 16, material: WIND_CHARGE, amount: 64}
+      - {slot: 17, material: BREEZE_ROD, amount: 64}
+      - {slot: 18, material: ENDER_PEARL, amount: 16}
+      - {slot: 19, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 20, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 21, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 22, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 23, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 24, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 25, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 26, material: GOLDEN_APPLE, amount: 64}
+      - {slot: 28, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 29, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 30, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 31, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 32, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 33, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 34, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 35, material: TOTEM_OF_UNDYING}
+      - {slot: 36, material: NETHERITE_BOOTS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 37, material: NETHERITE_LEGGINGS, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 38, material: NETHERITE_CHESTPLATE, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 39, material: NETHERITE_HELMET, enchantments: {protection: 4, unbreaking: 3}}
+      - {slot: 40, material: TOTEM_OF_UNDYING}
+  # Kit created in the preview server, retaining every original equipment slot and enchantment.
+  spear:
+    display-name: Spear
+    arena-playable: true
+    items:
+      - {slot: 0, material: DIAMOND_SWORD, enchantments: {sharpness: 3}}
+      - {slot: 1, material: DIAMOND_AXE, enchantments: {sharpness: 3}}
+      - {slot: 2, material: GOLDEN_APPLE, amount: 8}
+      - {slot: 3, material: DIAMOND_SPEAR, enchantments: {lunge: 3, sharpness: 3, unbreaking: 3}}
+      - {slot: 4, material: COOKED_BEEF, amount: 64}
+      - {slot: 36, material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 37, material: DIAMOND_LEGGINGS, enchantments: {protection: 3, unbreaking: 3}}
+      - {slot: 38, material: DIAMOND_CHESTPLATE, enchantments: {protection: 3, unbreaking: 3}}
+      - {slot: 39, material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+      - {slot: 40, material: SHIELD, enchantments: {unbreaking: 2}}
+  cart:
+    display-name: 矿车
+    items:
+      - {slot: 0, material: NETHERITE_SWORD, enchantments: {sharpness: 5, unbreaking: 3}}
+      - {slot: 1, material: OAK_LOG, amount: 64}
+      - {slot: 2, material: TNT_MINECART}
+      - {slot: 3, material: BOW, enchantments: {power: 5, flame: 1, unbreaking: 3, punch: 1, mending: 1}}
+      - {slot: 4, material: GOLDEN_APPLE, amount: 64}
+      - {slot: 5, material: COBWEB, amount: 64}
+      - {slot: 6, material: ENDER_PEARL, amount: 16}
+      - {slot: 7, material: RAIL, amount: 64}
+      - {slot: 8, material: TNT_MINECART}
+      - {slot: 9, material: ENDER_PEARL, amount: 16}
+      - {slot: 10, material: ENDER_PEARL, amount: 16}
+      - {slot: 11, material: ARROW, amount: 64}
+      - {slot: 12, material: TNT_MINECART}
+      - {slot: 13, material: TNT_MINECART}
+      - {slot: 14, material: TNT_MINECART}
+      - {slot: 15, material: SPLASH_POTION, potion: LONG_FIRE_RESISTANCE}
+      - {slot: 16, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 17, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 18, material: ENDER_PEARL, amount: 16}
+      - {slot: 19, material: SHULKER_BOX}
+      - {slot: 20, material: NETHERITE_PICKAXE, enchantments: {efficiency: 5, unbreaking: 3, mending: 1}}
+      - {slot: 21, material: TNT_MINECART}
+      - {slot: 22, material: TNT_MINECART}
+      - {slot: 23, material: TNT_MINECART}
+      - {slot: 24, material: CHORUS_FRUIT, enchantments: {unbreaking: 3, mending: 1}}
+      - {slot: 25, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 26, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 27, material: EXPERIENCE_BOTTLE}
+      - {slot: 28, material: SHULKER_BOX}
+      - {slot: 29, material: TNT_MINECART}
+      - {slot: 30, material: TNT_MINECART}
+      - {slot: 31, material: TNT_MINECART}
+      - {slot: 32, material: TNT_MINECART}
+      - {slot: 33, material: CROSSBOW, enchantments: {unbreaking: 3, mending: 1, piercing: 4, quick_charge: 3}}
+      - {slot: 34, material: SPLASH_POTION, potion: STRONG_SWIFTNESS}
+      - {slot: 35, material: SPLASH_POTION, potion: STRONG_STRENGTH}
+      - {slot: 36, material: NETHERITE_BOOTS, enchantments: {unbreaking: 3, mending: 1, protection: 4}}
+      - {slot: 37, material: NETHERITE_LEGGINGS, enchantments: {unbreaking: 3, mending: 1, blast_protection: 4, swift_sneak: 3}}
+      - {slot: 38, material: NETHERITE_CHESTPLATE, enchantments: {unbreaking: 3, mending: 1, protection: 4}}
+      - {slot: 39, material: NETHERITE_HELMET, enchantments: {unbreaking: 3, mending: 1, protection: 4, feather_falling: 4}}
+      - {slot: 40, material: TOTEM_OF_UNDYING}

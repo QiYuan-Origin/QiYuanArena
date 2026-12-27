@@ -1,0 +1,176 @@
+config_version: 4
+# 每场开局时复制一份规则。时间统一使用秒，生命、治疗和伤害吸收以生命值计（2 点为一颗心）。
+selection-seconds: 15
+# 只有持弓且有箭才能抽到弓附魔和射击能力。无箭仍可抽到箭矢补给。
+# 对手已持有火焰附加或可发射火矢时才提供抗火。嗜血要求至少两名敌人，复仇要求有队友。
+# 每次仅兑现选中卡牌。武器升一档，护甲按头盔＋胸甲、护腿＋靴子两件各升一档。
+
+# 第 0 格的初始木斧固定发放，下面从下一档开始。可缩短路线，按材质强度递增排列。
+gear:
+  weapon-axe: {name: 战斧强化, tiers: [STONE_AXE, IRON_AXE, DIAMOND_AXE, NETHERITE_AXE]}
+  sword: {name: 剑术精通, tiers: [WOODEN_SWORD, STONE_SWORD, IRON_SWORD, DIAMOND_SWORD, NETHERITE_SWORD]}
+  helmet: {name: 头盔强化, tiers: [LEATHER_HELMET, CHAINMAIL_HELMET, IRON_HELMET, DIAMOND_HELMET, NETHERITE_HELMET]}
+  chestplate: {name: 胸甲强化, tiers: [LEATHER_CHESTPLATE, CHAINMAIL_CHESTPLATE, IRON_CHESTPLATE, DIAMOND_CHESTPLATE, NETHERITE_CHESTPLATE]}
+  leggings: {name: 护腿强化, tiers: [LEATHER_LEGGINGS, CHAINMAIL_LEGGINGS, IRON_LEGGINGS, DIAMOND_LEGGINGS, NETHERITE_LEGGINGS]}
+  boots: {name: 靴子强化, tiers: [LEATHER_BOOTS, CHAINMAIL_BOOTS, IRON_BOOTS, DIAMOND_BOOTS, NETHERITE_BOOTS]}
+  shield: {name: 副手防御, tiers: [SHIELD]}
+  bow: {name: 远程武器, tiers: [BOW]}
+
+# 同一张护甲附魔同时作用于所有兼容护甲，之后解锁的护甲也继承。摔落缓冲只作用于靴子。
+# max-level 为上限，0 禁用。
+enchantments:
+  sharpness: {name: 锋利, max-level: 5, targets: [weapon-axe, sword]}
+  knockback: {name: 击退, max-level: 2, targets: [sword]}
+  fire_aspect: {name: 火焰附加, max-level: 2, targets: [sword]}
+  protection: {name: 保护, max-level: 4, targets: [helmet, chestplate, leggings, boots]}
+  feather_falling: {name: 摔落缓冲, max-level: 4, targets: [boots]}
+  power: {name: 力量, max-level: 5, targets: [bow]}
+  punch: {name: 冲击, max-level: 2, targets: [bow]}
+  flame: {name: 火矢, max-level: 1, targets: [bow]}
+
+# 每次选中一次性获得对应批次，剩余物品带入下一回合，消耗后不会自动补发。
+# 首批箭随弓发放；迅捷药水按效果等级、其余按数量计。末档用完后可再次抽取。
+supplies:
+  apples: {name: 黄金储备, item: 金苹果, amounts: [1, 2, 3, 4]}
+  healing: {name: 战地医疗, item: 喷溅型治疗 II 药水, amounts: [1, 2, 3]}
+  arrows: {name: 箭矢补给, item: 箭矢, amounts: [8, 16, 24, 32]}
+  pearls: {name: 机动补给, item: 末影珍珠, amounts: [1, 2]}
+  wind: {name: 风弹补给, item: 风弹, amounts: [2, 4, 6]}
+  swiftness: {name: 速度药剂, item: 迅捷药水, amounts: [1, 2]}
+  fireproof: {name: 抗火药剂, item: 抗火药水, amounts: [1]}
+  regeneration: {name: 续战补给, item: 再生药水, amounts: [1]}
+  poison: {name: 毒雾, item: 喷溅型剧毒药水, amounts: [1]}
+  weakness: {name: 削弱, item: 喷溅型虚弱药水, amounts: [1]}
+  slowness: {name: 控场, item: 喷溅型迟缓药水, amounts: [1]}
+  totem: {name: 绝处逢生, item: 不死图腾, amounts: [1]}
+
+# 全内容卡池。amplifier 从 0 开始，0 代表 I 级。百分比使用小数。设置 enabled: false 可禁用单项。
+abilities:
+  bloodlust:
+    name: 嗜血
+    icon: REDSTONE
+    heal: 4
+    lore:
+      - '&7击杀敌人时恢复 &a{heal} &7点生命值'
+  combo:
+    name: 连击大师
+    icon: BLAZE_POWDER
+    hits: 3
+    seconds: 3
+    amplifier: 0
+    cooldown: 8
+    lore:
+      - '&7连续命中同一敌人 &f{hits} &7次'
+      - '&7获得 &b{seconds} 秒速度 {effect-level}'
+      - '&7冷却 &f{cooldown} 秒'
+  parry:
+    name: 完美格挡
+    icon: SHIELD
+    seconds: 2
+    amplifier: 1
+    cooldown: 8
+    lore:
+      - '&7成功格挡后获得 &b{seconds} 秒速度 {effect-level}'
+      - '&7冷却 &f{cooldown} 秒'
+  last-stand:
+    name: 绝境反击
+    icon: IRON_CHESTPLATE
+    threshold: 0.30
+    seconds: 4
+    amplifier: 0
+    lore:
+      - '&7每回合生命首次低于 &c{threshold-percent}% &7时'
+      - '&7获得 &b{seconds} 秒抗性提升 {effect-level}'
+  toughness:
+    name: 坚韧
+    icon: GLISTERING_MELON_SLICE
+    health: 2
+    max-level: 3
+    lore:
+      - '&7最大生命值增加 &a{health} &7点'
+      - '&7累计增加 &a{total-health} &7点 &8· &f{level}/{max-level}'
+  agility:
+    name: 迅捷步伐
+    icon: FEATHER
+    speed: 0.05
+    max-level: 3
+    lore:
+      - '&7移动速度增加 &b{speed-percent}%'
+      - '&7累计增加 &b{total-speed}% &8· &f{level}/{max-level}'
+  archer:
+    name: 弓箭大师
+    icon: ARROW
+    arrows: 1
+    cooldown: 3
+    lore:
+      - '&7箭矢有效命中敌人后补充 &f{arrows} &7支箭'
+      - '&7冷却 &f{cooldown} 秒'
+  axe:
+    name: 破甲专家
+    icon: IRON_AXE
+    seconds: 2
+    amplifier: 0
+    cooldown: 6
+    lore:
+      - '&7战斧有效命中后获得 &b{seconds} 秒速度 {effect-level}'
+      - '&7冷却 &f{cooldown} 秒'
+  recovery:
+    name: 战斗恢复
+    icon: GOLDEN_CARROT
+    delay: 8
+    interval: 3
+    heal: 1
+    lore:
+      - '&7脱离战斗 &f{delay} 秒 &7后'
+      - '&7每 &f{interval} 秒 &7恢复 &a{heal} &7点生命值'
+  barrier:
+    name: 救命屏障
+    icon: GOLDEN_APPLE
+    threshold: 4
+    absorption: 4
+    lore:
+      - '&7每回合生命首次低于 &c{threshold} &7点时'
+      - '&7获得 &e{absorption} &7点伤害吸收'
+  precision:
+    name: 精准射击
+    icon: TARGET
+    hits: 2
+    seconds: 3
+    amplifier: 0
+    cooldown: 6
+    lore:
+      - '&7连续 &f{hits} &7箭有效命中敌人'
+      - '&7获得 &b{seconds} 秒速度 {effect-level}'
+      - '&7冷却 &f{cooldown} 秒'
+  revenge:
+    name: 复仇
+    icon: TOTEM_OF_UNDYING
+    heal: 3
+    uses: 2
+    lore:
+      - '&7队友阵亡时恢复 &a{heal} &7点生命值'
+      - '&7每回合最多触发 &f{uses} &7次'
+
+cards:
+  empty: 无
+  armor-name: '&b{first} &7＋ &b{second}'
+  armor-step: '&f{current} &8→ &a{next}'
+  all-armor: '全套护甲'
+  gear-name: '&b{route} &8· &f{next}'
+  gear-lore:
+    - '&7当前装备　&f{current}'
+    - '&7升级装备　&a{next}'
+  keep-enchants: '&7保留已有附魔'
+  bow-ammo: '&7解锁时获得 &f{amount} &7支箭，用后不补'
+  enchant-name: '&d{enchant} {rank} &8· &f{item}'
+  enchant-lore:
+    - '&7装备　&f{item}'
+    - '&7附魔　&f{current} &8→ &d{next}'
+  supply-name: '&6{next}'
+  supply-lore:
+    - '&7持有数量　&f{current} &8→ &a{total}'
+    - '&7一次性发放，剩余可带到下回合'
+  amount: '{item} × {amount}'
+  potion: '{item} {rank} × 1'
+  ability-name: '&d特殊能力 &8· &f{name}'
+  select: '&e点击选择本次升级'

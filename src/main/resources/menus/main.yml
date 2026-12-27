@@ -1,0 +1,951 @@
+config_version: 49
+rogue-draw:
+  dialog-title: '&6第 {round} 回合 &8· &f选择升级'
+  dialog-hint: '&7请在 &e{seconds} 秒 &7内选择一项，超时随机选择'
+  dialog-exit: '&7重新查看本轮卡牌'
+  countdown: '&e剩余 {seconds} 秒 &7· 请选择一项'
+  waiting: '&a已选择 &f{card} &7· 等待其他玩家'
+  progress: '&7已选 {chosen}/{total} 人 &8· &e{seconds} 秒'
+preferences:
+  exit: 22
+  cycle: '&e左键下一项 &8· &e右键上一项'
+  enter: '&eShift + 右键 &7输入时间刻 0–23999'
+  custom: 自定义
+  current: '&7当前设置  &f{value}'
+  unnamed-option: 未命名选项
+  sidebar: {slot: 9, material: OAK_SIGN, name: '&b记分板', options: [全部显示, 仅局内关闭, 全部关闭]}
+  boss: {slot: 11, material: DRAGON_HEAD, name: '&dBoss 栏', options: [全部显示, 仅局内关闭, 全部关闭]}
+  time: {slot: 13, material: CLOCK, name: '&6个人时间', lore: ['&7只改变你看到的天空'], options: [跟随世界, 早晨 · 1000, 正午 · 6000, 日落 · 12000, 夜晚 · 18000]}
+  watch: {slot: 15, material: SPYGLASS, name: '&b允许旁观', lore: ['&7关闭后，当前旁观者会返回大厅'], options: [允许, 拒绝]}
+  duel: {slot: 17, material: BOW, name: '&a接收对决邀请', lore: ['&7不影响组队邀请或匹配'], options: [接收, 拒绝]}
+  weather: {slot: 24, material: WATER_BUCKET, name: '&b个人天气', lore: ['&7只改变你看到的天气'], options: [跟随世界, 晴天, 下雨]}
+  weather-scope:
+    label: '&7范围  '
+    options: [仅局内, 全部]
+    hint: '&eShift + 点击 &7切换范围'
+  shadow: {slot: 20, material: BLACK_DYE, name: '&b玩家名字阴影', lore: ['&7只改变你看到的玩家头顶名字'], options: [关闭, 开启]}
+  health-shadow: {slot: 21, material: RED_DYE, name: '&c血量显示阴影', lore: ['&7只改变你看到的名字下方血量'], options: [关闭, 开启]}
+titles:
+  rogue-loadouts: '&8肉鸽 · 选择玩法'
+  arena-pit-size: '&8卡坑 · 本场地图设置'
+  arena-pit-defaults: '&8卡坑 · 全服默认尺寸'
+  arena-watch-modes: '&8旁观 · 特殊模式'
+  arena-watch-rogue: '&8旁观 · 肉鸽'
+  arena-watch-group: '&8旁观 · {group}'
+  arena-watch-filtered: '&8旁观 · {kit}'
+  arena-flash-monsters: '&8{side} · 中立与敌对生物 {page}/{pages}'
+  arena-monster-gear: '&8{side}装备禁用 · 选择生物 {page}/{pages}'
+  arena-monster-items: '&8{side}{type} · {slot}禁用'
+  arena-preferences: '&8个人设置'
+  arena-profile-settings: '&8{player} · 个人设置'
+  arena-profile: '&8{player} · 个人信息'
+  admin-kit-categories: '&8管理全服 Kit · 分类'
+  admin-kits: '&8管理全服普通 Kit · 第 {page} 页'
+  admin-kits-special: '&8管理全服特殊 Kit · 第 {page} 页'
+  party-players: '&8邀请队友'
+  arena-team-kits: '&8队伍 PvP · 选择 Kit'
+  arena-team-split: '&8队伍 PvP · 红蓝分队'
+  arena-team-ffa: '&8队伍 PvP · 自由混战'
+  arena-match-settings: '&8对局设置'
+  arena-match-rules: '&8对局规则'
+  arena-match-maps: '&8匹配地图'
+  admin-maps: '&8地图管理 · {count} 张'
+  arena-arrows: '&8本场对决 · 箭矢设置'
+  arena-pvp: '&8本场对决 · PvP 设置'
+  arena-spectator-select: '&8旁观 · 查看背包'
+  arena-spectator-equipment: '&8{player} · 实时背包'
+  arena-special: '&8特殊模式 · 请选择 Kit'
+  arena-watch: '&8旁观所有对局'
+  arena-flash-preview: '&8闪光风弹盾牌重锤 · 装备预览'
+  arena-main: '&8竞技场'
+  arena-settings: '&8{mode} · {kit}'
+  arena-players: '&8{title}'
+  arena-invite: '&8{title}'
+  arena-atlas: '&8地图预览 · {count} 张'
+  arena-maps: '&8选择场地 · {count} 张'
+  arena-map-categories: '&8选择对战地图'
+  arena-map-overworld: '&8主世界 · 选择地图大小'
+  arena-map-biomes: '&8主世界 · {size} × {size}'
+  arena-sound: '&8原版音效 · {volume}%'
+  arena-wait: '&8{state} · {kit}'
+  main: '&8竞技场'
+  rooms: '&8房间列表'
+  room: '&8房间 {room}'
+  settings: '&8房间规则 · 选方案或逐项调整'
+  maps: '&8选择地图'
+  kits: '&8选择双方共用的装备'
+  presets: '&8整套方案 · 地图、装备与规则'
+  editor: '&8编辑 Kit · 右键修改物品属性'
+  admin-editor: '&8编辑 Kit · 从背包拖入'
+  catalog: '&8选择物品 · {page}'
+  item: '&8单件物品属性'
+  box: '&8潜影盒 · 盒内物品'
+  ammo: '&8装填药箭'
+  legacy-loadouts: '&81.8 PvP · 选择装备'
+  legacy-kb: '&81.8 PvP · 击退设置'
+  legacy-pvp: '&81.8 PvP · 对战设置'
+  flash-loadouts: '&8闪光 · 选择装备'
+buttons:
+  admin-kit-pit-size: {material: STONE, name: '&b卡坑地图尺寸', lore: ['&7设置匹配与约战使用的全服默认尺寸', '&7单场约战可以另行调整', '&e点击设置']}
+  admin-kit-rogue-locked: {material: WOODEN_AXE, name: '&e抽卡肉鸽 · 先赢 9 局', lore: ['&7首回合仅有木斧，武器与护甲由选牌升级', '&7初始装备与胜场固定']}
+  admin-kit-pvp:
+    fixed-lore: ['&7战斗与对局规则，地图类型和胜场固定', '', '&e左键 &7调整 &8· &e右键 &7恢复全服默认', '&7保存 Kit 后生效']
+    material: COMPARATOR
+    name: '&bKit 默认对局设置'
+    lore: ['&7地图类型、匹配地图、战斗与对局规则', '', '&e左键 &7调整 &8· &e右键 &7恢复全服默认', '&7保存 Kit 后生效']
+    bedwars-lore: ['&7双岛地图、战斗与对局规则', '', '&e左键 &7调整 &8· &e右键 &7恢复全服默认', '&7保存 Kit 后生效']
+  admin-kit-wins:
+    material: TARGET
+    name: '&eKit 胜场数：&f{wins}'
+    lore: ['&7单人和双人匹配均使用此先胜局数', '&e左键 +1 · 右键 -1', '&bShift 点击每次调整 5 局', '&7范围为 1～99，保存 Kit 后生效']
+    bedwars-lore: ['&7单人匹配使用此先胜局数', '&e左键 +1 · 右键 -1', '&bShift 点击每次调整 5 局', '&7范围为 1～99，保存 Kit 后生效']
+  admin-kit-standard: {material: IRON_SWORD, name: '&f普通 Kit', lore: ['&7编辑常规装备预设和服主 Kit', '&e点击查看']}
+  admin-kit-special: {material: NETHERITE_SWORD, name: '&d特殊 Kit', lore: ['&7Flash 闪光、1.8 PvP 与肉鸽', '&e点击查看']}
+  kit-new: {material: LIME_DYE, name: '&a新建 Kit', lore: ['&7输入编号和显示名，编辑装备后保存。']}
+  kit-icon: {material: CHEST, name: '&eKit 图标', lore: ['&7左键空手打开物品库', '&7拿着物品点击此处，复制该物品为 Kit 图标', '&7可先点背包物品取到光标，或用数字键 / F 键选取', '&e右键恢复默认图标']}
+  duel-mace: {slot: 3, material: MACE, name: '&b重锤决斗', lore: ['&7在开阔的方形场地上借风弹腾空', '&7从高处落下，抓住时机猛击对手', '&e点击匹配或创建重锤房间']}
+  duel-crystal: {slot: 5, material: END_CRYSTAL, name: '&d水晶坑战', lore: ['&7可向下挖 &f90 层&7，开掘地道绕后', '&7在黑曜石或坑底基岩上放置末地水晶', '&7每回合恢复完整地形', '&e点击匹配或创建水晶房间']}
+  duel-sword: {slot: 19, material: DIAMOND_SWORD, name: '&f剑斗', lore: ['&7使用统一剑斗装备进行一对一对战', '&e点击匹配或创建剑斗房间']}
+  duel-flash: {slot: 25, material: RED_BANNER, name: '&b闪光决斗', lore: ['&7剑气、材料强化与闪光武器技能', '&e点击匹配或创建闪光房间']}
+  flash-loadout: {material: DIAMOND_SWORD, name: '&b闪光装备：{value}', lore: ['&7双方使用同一套装备', '&e房主点击选择装备方案']}
+  list: {slot: 10, material: COMPASS, name: '&f浏览房间', lore: ['', '&7查看房间、人数与比赛状态', '', '&e左键 &7浏览房间']}
+  quick: {slot: 12, material: IRON_SWORD, name: '&f快速加入', lore: ['', '&7为你和小队寻找合适的空位', '', '&e左键 &7加入比赛']}
+  create: {slot: 14, material: CRAFTING_TABLE, name: '&f公共房间', lore: ['', '&7使用服主发布的地图与装备', '&7选择统一规则，等待玩家加入', '', '&e左键 &7创建房间']}
+  private: {slot: 16, material: WRITABLE_BOOK, name: '&f私人房间', lore: ['', '&7邀请好友，自定义对局规则', '&7全员确认后开始比赛', '', '&e左键 &7创建房间']}
+  return: {material: ARROW, name: '&f返回'}
+  close: {material: BARRIER, name: '&c关闭'}
+  previous: {material: WHITE_STAINED_GLASS_PANE, name: '&f上一页'}
+  next: {material: WHITE_STAINED_GLASS_PANE, name: '&f下一页'}
+  search: {material: SPYGLASS, name: '&e搜索物品', lore: ['&7输入中文名称或英文 ID']}
+  empty: {material: GRAY_DYE, name: '&7暂无可用内容'}
+  ready: {material: LIME_DYE, name: '&a准备 / 取消准备', lore: ['&7准备即确认当前成员、装备和规则']}
+  settings: {material: COMPARATOR, name: '&e房间设置', lore: ['&7玩法：&f{mode}', '&7地图：&f{map}']}
+  leave: {material: OAK_DOOR, name: '&c离开房间'}
+  save: {material: LIME_DYE, name: '&a保存装备'}
+  mode: {material: IRON_SWORD, name: '&e玩法：{value}', lore: ['&7候选：回合淘汰、复活计分', '&7左键下一个，右键上一个']}
+  mode-view: {material: IRON_SWORD, name: '&e玩法：{value}'}
+  teams: {material: WHITE_BANNER, name: '&e队伍数量：{value}', lore: ['&7与每队人数一起决定房间容量']}
+  team-size: {material: PLAYER_HEAD, name: '&e每队人数：{value}', lore: ['&7每支队伍最多可加入的人数']}
+  map: {material: MAP, name: '&e对战地图：{value}', lore: ['&7只列出当前规则可用的场地', '&e悬停看实景，点击选择']}
+  kit: {material: IRON_CHESTPLATE, name: '&e双方装备：{value}', lore: ['&7双方使用同一套物品，悬停可查看数量', '&7重锤和水晶会同时切换到对应大图', '&e点击选择装备']}
+  preset: {material: BOOK, name: '&e整套方案：{value}', lore: ['&7一键套用地图、装备、人数和胜利条件', '&7会替换当前自定义装备', '&e点击比较方案']}
+  custom: {material: ANVIL, name: '&e编辑本房间共用装备', lore: ['&7逐格编辑本房间双方的装备', '&7在装备页点击保存后生效']}
+  rounds: {material: TARGET, name: '&e获胜回合数：{value}', lore: ['&7先赢得指定回合数的队伍获胜']}
+  duration: {material: CLOCK, name: '&e时限（秒）：{value}', lore: ['&7最长 30 分钟，到时判平局']}
+  goal: {material: GOLD_NUGGET, name: '&e目标击杀分数：{value}', lore: ['&7率先达到目标击杀数的队伍获胜']}
+  build: {material: STONE, name: '&e允许建造和破坏：{value}'}
+  friendly-fire: {material: SHIELD, name: '&e队友伤害：{value}'}
+  bounce: {material: ENDER_PEARL, name: '&b珍珠反弹 · {value}', lore: ['&7开启后，撞到边界的末影珍珠会弹回场内']}
+  spectators: {material: ENDER_EYE, name: '&e允许外部观战：{value}'}
+  amount: {material: CHEST, name: '&e数量：{value}', lore: ['&7仅调整当前格的堆叠数量']}
+  box: {material: SHULKER_BOX, name: '&d编辑潜影盒', lore: ['&7共 27 格，左键放入，右键设置，Shift 点击移除']}
+  box-empty: {material: GRAY_STAINED_GLASS_PANE, name: '&7空格', lore: ['&e点击选择物品']}
+  charge: {material: CROSSBOW, name: '&b装填状态 · {value}', lore: ['&7未装填、普通箭、光灵箭、药箭、烟花火箭', '&e左键下一个，右键上一个']}
+  durability: {material: ANVIL, name: '&6当前耐久：&f{value}', lore: ['&7点击输入剩余耐久度']}
+  max-durability: {material: IRON_INGOT, name: '&6最大耐久：&f{value}', lore: ['&7点击输入耐久度上限']}
+  enchant: {material: ENCHANTED_BOOK, name: '&d设置附魔', lore: ['&e点击打开附魔对话框']}
+  remove: {material: RED_DYE, name: '&c移除此物品', lore: ['&7清空当前装备格，返回配装页']}
+decoration:
+  enabled: true
+  # 仅用于模板已有的底栏和条件按钮边框，其他空格由 Studio 布局决定。
+  material: GRAY_STAINED_GLASS_PANE
+layout:
+  main-size: 36
+  room-ready: 45
+  room-settings: 49
+  room-leave: 53
+  room-loadout: 47
+  settings:
+    mode: 10
+    teams: 11
+    team-size: 12
+    map: 14
+    kit: 15
+    preset: 16
+    custom: 22
+    flash-loadout: 22
+    rounds: 28
+    duration: 29
+    goal: 30
+    build: 32
+    friendly-fire: 33
+    spectators: 34
+    bounce: 31
+profile:
+  info: {slot: 13, material: PLAYER_HEAD, name: '&6{player}', lore: ['&7累计在线  &f{playtime}']}
+  stats: {slot: 28, material: DIAMOND_SWORD, name: '&b对战记录', lore: ['&7总场数  &f{matches}', '&7K/D  &a{kd}', '', '&7击杀  &a{kills}', '&7死亡  &c{deaths}']}
+  settings:
+    slot: 31
+    material: BELL
+    name: '&e{player} 的设置'
+    lore:
+    - '&7记分板  &f{sidebar}'
+    - '&7Boss 栏  &f{boss}'
+    - '&7个人时间  &f{time}'
+    - '&7允许旁观  &f{watch}'
+    - '&7接收对决邀请  &f{duel}'
+    - ''
+    - '&e点击查看设置'
+  results: {slot: 34, material: COBWEB, name: '&a胜率  &f{winrate}', lore: ['&7胜利  &a{wins}', '&7失败  &c{losses}', '&7平局  &f{draws}']}
+  # Studio maps logical slot 22 to the upper-right corner, just like the original draft.
+  mace: {slot: 22, material: MACE, name: '&6借用重锤', lore: ['&7主手重锤  &8·  &7副手风弹 ×64', '&7切换快捷栏或离开附近时归还', '', '&e点击拿起']}
+texts:
+  admin-kit-lore: ['&7编号  &f{id}', '', '&e点击编辑全服默认装备']
+  ammo: ['未装填', '普通箭', '光灵箭', '药箭', '烟花火箭']
+  nested: '潜影盒内不能放入另一个潜影盒。'
+  flash-loadout-lore: ['&7双方同步应用这套装备', '&e房主点击选择']
+  room-name: '&e房间 {room}'
+  room-lore: ['&7玩法：&f{mode}', '&7地图：&f{map}', '&7人数：&f{players}/{capacity}', '&7状态：&f{state}', '&7左键加入 · 右键查看所有可旁观对局']
+  member-name: '{color}{player}'
+  member-lore: ['&7队伍：{team}', '&7准备：{ready}']
+  editor-empty: '&7{slot}'
+  editor-lore: ['&7位置 · &f{slot}', '', '&e左键 &7更换物品', '&e右键 &7修改这件物品的属性', '&eShift 点击 &7移除此格物品']
+  admin-editor-lore: ['&7位置 · &f{slot}', '', '&e左键 &7拿起、移动或交换', '&e右键 &7修改属性，空格打开物品库', '&eShift 点击 &7移除此格物品']
+admin-maps:
+  name: '&b{map} &8· &7{id}'
+  lore: ['&7大小 &f{size}', '&7状态 {state}', '', '&e点击进入地图编辑']
+  published: '&a已发布'
+  draft: '&6未发布'
+  unknown-size: '未配置边界'
+pvp:
+  rule-layout:
+    startFood: 11
+    startSaturation: 12
+    crafting: 13
+    placing: 14
+    mining: 15
+    playerDropChance: 22
+    dropSpread: 24
+    back: 31
+  categories:
+    back: 22
+    combat: {slot: 11, material: DIAMOND_SWORD, name: '&bPvP 设置', lore: ['&7调整战斗机制与击退参数']}
+    maps: {slot: 13, material: FILLED_MAP, name: '&6地图设置', lore: ['&7分别设置单人、双人匹配的地图类型和可用地图', '&7保存 Kit 后生效'], bedwars-lore: ['&7设置单人匹配可用的双岛地图', '&7保存 Kit 后生效']}
+    rules: {slot: 15, kakeng-lore: ['&7调整合成、饱食度、饱和度与物品掉落', '&7卡坑中允许挖掘与放置'], material: CRAFTING_TABLE, name: '&a对局规则', lore: ['&7放置、挖掘、合成、饱食度与物品掉落'], bedwars-lore: ['&7调整初始饱食度和饱和度']}
+  maps:
+    bedwars-lore: ['&7{type}：{solo}', '{action}']
+    solo: '单人匹配'
+    duo: '双人匹配'
+    both: '单人和双人匹配'
+    floor-slots: [21, 23]
+    solo-type: {slot: 47, material: MAP, name: '&b单人匹配 · 地图类型'}
+    duo-type: {slot: 51, material: FILLED_MAP, name: '&6双人匹配 · 地图类型'}
+    types: {DEFAULT: '跟随 Kit 默认', ROUND: '常规竞技场', MACE: '重锤大图', CRYSTAL: '水晶大图', FLOOR: '大型地板 · 平原 / 蘑菇岛'}
+    cycle: ['', '&e左键下一项 · 右键上一项', '&7保存 Kit 后生效']
+    unavailable: '&8不在此地图池'
+    toggle-both: '&e左键切换单人 · 右键切换双人'
+    toggle-one: '&e点击切换启用状态'
+    last: '每个匹配地图池至少保留一张可用地图。'
+    enabled: {material: LIME_DYE, name: '&a{map}', lore: ['&7{type}', '&f单人匹配：{solo}', '&f双人匹配：{duo}', '{action}']}
+    disabled: {material: GRAY_DYE, name: '&7{map}', lore: ['&7{type}', '&f单人匹配：{solo}', '&f双人匹配：{duo}', '{action}']}
+    state-enabled: '&a已启用'
+    state-disabled: '&c已关闭'
+  arrow-settings:
+    back: 40
+    amount: '&7当前值 &f{value} 格'
+    ticks: '&7当前值 &f{value} 刻'
+    step: '&e左键 +0.05 · 右键 -0.05 · Shift 微调 0.01'
+    tick-step: '&e左键 +1 刻 · 右键 -1 刻'
+    fields:
+      visuals: {slot: 10, material: SPECTRAL_ARROW, name: '&b箭矢显示修复', lore: ['&7补全近距离来箭和盾牌反弹画面']}
+      mode: {slot: 13, material: TARGET, name: '&b箭矢命中判定', lore: ['&7旧版每侧补至 0.30 格', '&7竞技从 0.10 格开始，第 6 刻达到 0.30 格', '&7只补判原版漏过的箭，保留原版命中'], options: ['原版动态', '旧版固定', '竞技优化', '自定义']}
+      moving: {slot: 16, material: FEATHER, name: '&b移动目标补偿', lore: ['&7检查同一刻内目标横穿箭路的情况']}
+      bow: {slot: 19, material: BOW, name: '&b弓 · 应用命中模式', lore: ['&7关闭时使用原版容差']}
+      crossbow: {slot: 21, material: CROSSBOW, name: '&b弩 · 应用命中模式', lore: ['&7关闭时使用原版容差']}
+      shield: {slot: 23, material: SHIELD, name: '&b盾牌防重复碰撞', lore: ['&7防止反弹箭再次命中同一面盾牌']}
+      knockback: {slot: 25, material: PISTON, name: '&b反向击退修正', lore: ['&7仅纠正沿箭路反向的击退']}
+      initial: {slot: 28, material: ARROW, name: '&b初始容差', lore: ['&7每侧额外范围，不超过上限']}
+      maximum: {slot: 30, material: BARRIER, name: '&b容差上限', lore: ['&7补判上限为 0.30 格，保留原版命中']}
+      growth: {slot: 32, material: SUGAR, name: '&b每刻增加', lore: ['&7延迟结束后每刻增加的容差']}
+      delay: {slot: 34, material: CLOCK, name: '&b增长延迟', lore: ['&7保持初始容差的时间，范围 0 至 20 刻']}
+  legacy-kb:
+    entry: {material: STICK, name: '&61.8 击退设置', lore: ['&7基础、疾跑、空中与鱼竿击退', '&7独立于高版本击退倍率', '', '&e点击设置']}
+    back: 31
+    current: '&7当前  &f'
+    amount: '&e左键 +0.01 &8· &e右键 -0.01 &8· &bShift &7每次 0.05'
+    percent: '&e左键 +1% &8· &e右键 -1% &8· &bShift &7每次 5%'
+    fields:
+      horizontal: {slot: 10, material: PISTON, name: '&b基础水平击退', lore: ['&7普通命中的水平速度，0–1.5 格/刻']}
+      vertical: {slot: 11, material: SLIME_BLOCK, name: '&b基础垂直击退', lore: ['&7普通命中的上抬速度，0–1 格/刻']}
+      vertical-limit: {slot: 12, material: IRON_TRAPDOOR, name: '&b基础上抬上限', lore: ['&7上限 0–1.5 格/刻，先限速再追加疾跑击退']}
+      sprint-horizontal: {slot: 14, material: DIAMOND_BOOTS, name: '&6疾跑水平追加', lore: ['&7沿出剑朝向追加，0–1.5 格/刻', '&7每级击退附魔也会追加一次']}
+      sprint-vertical: {slot: 15, material: RABBIT_FOOT, name: '&6疾跑垂直追加', lore: ['&7疾跑或击退附魔命中时追加一次，0–1 格/刻']}
+      air: {slot: 16, material: FEATHER, name: '&6空中击退倍率', lore: ['&7对手离地时的击退倍率，0–200%']}
+      retain: {slot: 20, material: REPEATER, name: '&f原速度保留', lore: ['&7受击时保留原有移动速度的比例，0–100%']}
+      rod-horizontal: {slot: 22, material: FISHING_ROD, name: '&b鱼竿水平击退', lore: ['&7沿抛钩方向击退，0–1.5 格/刻']}
+      rod-vertical: {slot: 24, material: TRIPWIRE_HOOK, name: '&b鱼竿垂直击退', lore: ['&7鱼钩命中时的上抬速度，0–1 格/刻']}
+  legacy-entry: {material: IRON_SWORD, name: '&6对局设置', lore: ['&7剑防砍、钓鱼竿伤害、攻击音效和击退', '', '&e点击设置']}
+  rod: '&e左键 +0.5 点 &8· &e右键 -0.5 点 &8· &bShift &7微调 0.1 点'
+  entry: {slot: 42, material: COMPARATOR, name: '&b对局设置', lore: ['&7调整 PvP 设置与对局规则', '', '&e点击设置']}
+  back: 49
+  toggle: ['关闭', '开启']
+  selected: '&a● '
+  unselected: '&7○ '
+  current: '&7当前  &f'
+  'off': '&7关闭'
+  vanilla: '&7原版'
+  cycle: '&e左键下一项 &8· &e右键上一项'
+  time: '&e左键 +25 ms &8· &e右键 -25 ms'
+  radius: '&e左键 +0.05 格 &8· &e右键 -0.05 格'
+  percent: '&e左键 +5% &8· &e右键 -5%'
+  chance: '&e左键 +5% &8· &e右键 -5% &8· &bShift &7微调 1%'
+  food: '&e左键 +1 点 &8· &e右键 -1 点'
+  saturation: '&e左键 +1 点 &8· &e右键 -1 点'
+  custom: '&7修改后使用自定义击退'
+  fields:
+    legacyBlock: {slot: 3, material: IRON_SWORD, name: '&6剑防砍', lore: ['&7按住右键举剑，减轻近战和箭矢伤害', '&7松开后可立即出剑']}
+    legacyRod: {slot: 4, material: FISHING_ROD, name: '&6钓鱼竿伤害', lore: ['&7鱼钩命中时的基础伤害，范围 0–10 点', '&70 点只击退，2 点为一颗心']}
+    legacyMute: {slot: 5, material: NOTE_BLOCK, name: '&6屏蔽新版攻击音效', lore: ['&7屏蔽轻击、重击、暴击、击退和横扫声', '&7保留受伤、弓箭与药水音效']}
+    crystals: {slot: 10, material: END_CRYSTAL, name: '&d快速水晶', lore: ['&7加快水晶、重生锚和黑曜石的交互响应']}
+    kb: {slot: 11, material: STICK, name: '&b击退模式', lore: ['&7下方可分别调整击退参数'], options: ['原版', '同步击退', '低击退', '高击退', '自定义']}
+    positions: {slot: 12, material: COMPASS, name: '&b位置同步', lore: ['&7同步玩家位置，命中回溯单独设置']}
+    arrows: {slot: 13, material: ARROW, name: '&b箭矢设置', lore: ['&7调整箭矢显示、命中判定和移动补偿', '&e点击打开']}
+    shields: {slot: 14, material: SHIELD, name: '&b假盾修正', lore: ['&7开启补偿时可单独调整时间上限'], options: ['关闭', '仅同步', '同步与补偿']}
+    items: {slot: 15, material: CHEST, name: '&b幽灵物品修正', lore: ['&7同步背包物品，图腾保护单独设置']}
+    momentum: {slot: 16, material: NETHERITE_SPEAR, name: '&6矛锤动量重置', lore: ['&7仅在矛锤 Kit 中生效']}
+    pearl: {slot: 19, material: ENDER_PEARL, name: '&3末影珍珠碰撞箱', lore: ['&7只影响珍珠与风弹之间的碰撞', '&7珍珠额外半径 0–0.5 格']}
+    wind: {slot: 20, material: WIND_CHARGE, name: '&b风弹碰撞箱', lore: ['&7只影响风弹与珍珠之间的碰撞', '&7风弹额外半径 0–0.5 格']}
+    windWall: {slot: 22, material: BREEZE_ROD, name: '&b风弹上墙', lore: ['&7允许借风弹沿竞技场边界攀升、登上围墙顶', '&7不影响场内普通墙面和地面的风弹'], options: ['关闭', '开启']}
+    rewind: {slot: 21, material: RECOVERY_COMPASS, name: '&b命中回溯', lore: ['&7回溯上限 0–150 ms，独立于位置同步']}
+    shieldLimit: {slot: 23, material: CLOCK, name: '&b护盾补偿上限', lore: ['&7范围 0–150 ms', '&7设为正值会开启同步与补偿']}
+    totem: {slot: 24, material: TOTEM_OF_UNDYING, name: '&6图腾保护', lore: ['&7保护时间 0–150 ms，独立于背包同步']}
+    horizontal: {slot: 29, material: PISTON, name: '&f水平击退', lore: ['&7倍率 0–200%']}
+    vertical: {slot: 30, material: SLIME_BALL, name: '&f垂直击退', lore: ['&7倍率 0–200%']}
+    sprint: {slot: 31, material: DIAMOND_BOOTS, name: '&f疾跑击退', lore: ['&7倍率 0–200%']}
+    air: {slot: 32, material: FEATHER, name: '&f空中击退', lore: ['&7倍率 0–200%']}
+    sync: {slot: 33, material: REPEATER, name: '&f击退同步'}
+    startFood: {slot: 37, material: COOKED_BEEF, name: '&6开局饱食度', lore: ['&7每回合开始时的饱食度', '&70–20 点，每 2 点为一格']}
+    startSaturation: {slot: 36, material: GOLDEN_CARROT, name: '&6开局饱和度', lore: ['&7每回合开始时的饱和度', '&70–20 点，可按 Kit 分别配置']}
+    playerDropChance: {slot: 38, material: IRON_CHESTPLATE, name: '&6玩家死亡装备掉落', lore: ['&7每个背包物品槽独立判定', '&70% 不掉落，100% 全部掉落']}
+    crafting: {slot: 39, material: CRAFTING_TABLE, name: '&b允许合成', lore: ['&7对局中能否合成物品'], options: ['禁止', '允许']}
+    dropSpread: {slot: 40, material: CHEST, name: '&6死亡掉落范围', lore: ['&7选择玩家阵亡时的物品掉落范围', '&7掉落概率单独设置'], options: ['旧版小范围', '原版散落']}
+    placing: {slot: 41, material: BRICKS, name: '&b允许放置方块', lore: ['&7仅限地图允许放置的区域'], options: ['禁止', '允许']}
+    mining: {slot: 43, material: IRON_PICKAXE, name: '&b允许挖掘方块', lore: ['&7仅限地图允许挖掘的区域'], options: ['禁止', '允许']}
+# 新大厅与传统房间共用现有菜单注册及点击保护。
+arena:
+  watch-slot: 44
+  special-slot: 42
+  unselected: '请选择 Kit'
+  team-map-shape: '128 × 128 · 团战大图'
+  # 队伍页边框使用逻辑格号。Kit 按工作室可见内容格排列，翻页仅使用底栏。
+  team-frame: [0, 1, 2, 3, 5, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 44, 46, 47, 48, 49, 50, 51, 52, 53]
+  team-picker-frame: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 20, 26, 28, 29, 30, 31, 32, 33, 34, 35]
+  duel-header: ['&7当前装备  &f{kit}', '&7比赛场地  &f{map}', '', '&8- &7开局喷药  {splash}', '&8- &7珍珠反弹  {bounce}', '&8- &7显示血量  {health}', '', '&e左键切换喷药  &8·  &e右键切换反弹', '{health-hint}']
+  health-display:
+    enabled: '&a开启'
+    disabled: '&7关闭'
+    locked: '&c此 Kit 已禁用'
+    hint: '&eShift + 左键切换血量显示'
+    locked-hint: '&7此 Kit 禁用血量显示'
+    lore: ['&8- &7显示血量  {health}', '', '{health-hint}']
+  # Studio 逻辑来源格。特殊模式显示时按实际可用项补位，点击和匹配人数随来源移动。
+  legacy-slot: 12
+  rogue-slot: 13
+  pit-map-name: '卡坑 · 实心石室'
+  pit-size-slots: {x: 11, y: 13, z: 15, info: 4, reset: 20, back: 22}
+  pit-size-global: '&7点击返回保存为全服默认值，关闭取消'
+  pit-size-changed: '卡坑默认尺寸已由其他管理员修改，请重新打开设置。'
+  pit-size-private: '&7点击返回应用到本场，关闭取消'
+  bedwars-map-shape: '112 × 64 · 双岛对决'
+  mixed-map-shape: '常规竞技场 · 多种尺寸'
+  legacy-options:
+    legacy: {slot: 11, material: IRON_SWORD, name: '1.8 · 经典剑斗', detail: '铁甲钻剑、钓鱼竿、弓与打火石'}
+    legacy-uhc: {slot: 13, material: GOLDEN_APPLE, name: '1.8 · UHC', detail: '金苹果补给、水岩浆和方块，无自然回血'}
+    legacy-pot: {slot: 15, material: SPLASH_POTION, name: '1.8 · Pot', detail: '沿用钻套药水装备，使用 1.8 战斗规则'}
+    legacy-bedwars: {slot: 12, material: RED_BED, name: '1.8 普通起床战争', detail: '1.8 战斗 · 搭桥拆床，床破后无法再复活'}
+    legacy-bedwars-items: {slot: 14, material: FIRE_CHARGE, name: '1.8 道具起床战争', detail: '1.8 战斗 · 使用火球、TNT 和金苹果攻防'}
+  flash-options:
+    standard: {slot: 10, material: DIAMOND_AXE, detail: '风弹起跳，切换盾牌与重锤'}
+    hunter-normal: {slot: 11, material: DIAMOND_SWORD, detail: '猎人 · 正常套装'}
+    hunter-tank: {slot: 12, material: NETHERITE_CHESTPLATE, detail: '猎人 · Tank'}
+    hunter-mace: {slot: 13, material: MACE, detail: '猎人 · Mace'}
+    hunter-explosive: {slot: 14, material: TNT, detail: '猎人 · 爆炸师'}
+    prey-mace: {slot: 15, material: WIND_CHARGE, detail: '猎物 · Mace'}
+    prey-runner: {slot: 16, material: ENDER_PEARL, detail: '猎物 · runner'}
+  split:
+    party-tip: '&7邀请队友后，可选择装备并分队'
+    to-red: '&e点击移至红队'
+    to-blue: '&e点击移至蓝队'
+  flash-actions:
+    layout: '&e点击调整物品位置'
+    join: '&e左键加入匹配'
+    queued: '&a正在匹配  &8·  &e左键取消'
+    choose: '&e左键选用这套装备'
+    edit: '&7右键调整排布'
+  queue:
+    # Kit 图标仅展示操作与实时人数。胜局数由对决局数按钮和邀请显示。
+    count-name: '&8 · &f{playing} 人'
+    counts: ['&7正在对决 &f{playing} 人', '&7正在匹配 &f{queued} 人']
+    rogue-preview: ['&7抽卡肉鸽 · 每回合三选一', '&e点击选择玩法']
+    rogue-rule: '&7匹配卡池 &f{pool} &8· &7先赢 &e9 &7局'
+    rogue-private: '&7可切换三种卡池 &8· &7先赢 &e9 &7局'
+    legacy-preview: ['&7经典剑斗、UHC、Pot', '&7无攻击蓄力，可使用剑防砍', '', '&e左键选择装备', '&7右键调整排布']
+    legacy-bedwars: '&7单人对决还可选择普通或道具起床战争'
+    preview: ['&e左键选择闪光装备', '&7右键调整排布']
+    join: ['&e左键加入匹配', '&7右键调整排布']
+    remove: ['&a正在匹配  &8·  &e左键取消', '&7右键调整排布']
+    select: ['&e左键选用', '&7右键调整排布']
+    challenge: ['&e左键发起对决', '&7右键调整排布']
+    chosen: ['&a已选用', '&7右键调整排布']
+  kits:
+    vanilla: {material: END_CRYSTAL, name: '原版 · Vanilla', detail: '末地水晶、重生锚，90 层可挖地形'}
+    sword: {material: DIAMOND_SWORD, name: '剑术 · Sword', detail: '剑盾走位与连击'}
+    axe: {material: NETHERITE_AXE, name: '盾斧 · Axe', detail: '破盾、切剑与弓箭压制'}
+    uhc: {material: GOLDEN_APPLE, name: 'UHC', detail: '管理金苹果和弓箭'}
+    pot: {material: SPLASH_POTION, name: '钻套药水 · Pot', detail: '钻石装备与治疗药水'}
+    neth: {material: POTION, name: '合金药水 · NethOP', detail: '下界合金装备与治疗药水'}
+    spearmace: {material: NETHERITE_SPEAR, name: '矛锤 · SpearMace', detail: '突进 III 长矛、风弹与重锤'}
+    spear: {material: DIAMOND_SPEAR, name: 'Spear', detail: '长矛实战装备'}
+    cart: {material: TNT_MINECART, name: '矿车 · Cart', detail: '铺设铁轨，用火矢引爆 TNT 矿车'}
+    smp: {material: TOTEM_OF_UNDYING, name: '生存 · SMP', detail: '剑斧、盾牌和末影珍珠'}
+    mace: {material: MACE, name: '重锤 · Mace', detail: '鞘翅与风弹，方形大图'}
+    team: {material: IRON_CHESTPLATE, name: '经典组队 · Team', detail: '经典团队装备，队友之间无伤害'}
+    bedwars: {material: RED_BED, name: '普通起床战争', detail: '高版本战斗 · 搭桥拆床，床破后无法再复活'}
+    bedwars-items: {material: FIRE_CHARGE, name: '道具起床战争', detail: '高版本战斗 · 使用火球、TNT 和金苹果攻防'}
+    rogue: {material: ENCHANTED_BOOK, name: '肉鸽', detail: '每轮三选一，装备随对局成长'}
+    rogue-draft: {slot: 13, material: WOODEN_AXE, name: '抽卡肉鸽', detail: '木斧开局，换图到出生点后三选一。道具用完不补，无自然回血'}
+    kakeng: {material: DIAMOND_PICKAXE, name: '卡坑', detail: '从石室两端开挖，先赢 1 局获胜'}
+    legacy: {material: IRON_SWORD, name: '1.8 PvP', detail: '经典剑斗、UHC 与 Pot'}
+    flash: {material: RED_BANNER, name: '闪光 · Flash', detail: '风弹起跳，配合盾牌与重锤'}
+  modes:
+    queue: {slot: 20, material: DIAMOND_SWORD, name: '匹配对决', lore: '按 Kit 匹配一名对手'}
+    duel: {slot: 21, material: WRITABLE_BOOK, name: '指定对决', lore: '选择在线玩家和 Kit，确认后发送 Duel 邀请'}
+    team: {slot: 22, material: IRON_CHESTPLATE, name: '队伍 PvP', lore: '选择 Kit，将队员分成红蓝两队'}
+    monsters: {slot: 24, material: ZOMBIE_SPAWN_EGG, name: '怪物对战', lore: '选择装备，配置双方的怪物阵容'}
+  monster:
+    allies: 我方
+    opponents: 敌方
+    only-ready: '&e点击 &7开始怪物对战'
+    only-no-enemy: '&8请先为敌方添加怪物'
+    flash: 闪光怪物
+    normal: 普通怪物
+    current: '&a● 正在编辑'
+    switch: '&e点击 &7编辑这支队伍'
+    banned: '&c已禁用'
+    allowed: '&a允许使用'
+    allow: '&a恢复使用'
+    ban: '&c禁用'
+    slots: {HAND: 主手, OFF_HAND: 副手, HEAD: 头盔, CHEST: 胸甲, LEGS: 护腿, FEET: 靴子}
+  # duel-send 为可见格号，从 0 开始。缩短菜单时自动落在最后一个可见格。
+  slots: {profile: 4, layouts: 38, atlas: 40, sounds: 42, close: 49, map: 29, edit: 31, option: 33, player: 38, start: 49, duel-send: 53, back: 45, rounds: 40, match-rounds: 46}
+  buttons:
+    special: {material: AXOLOTL_SPAWN_EGG, name: '&6&l特殊模式', lore: ['&7闪光、1.8 PvP、肉鸽', '&e点击选择模式与 Kit']}
+    fixed-rounds: {material: TARGET, name: '&e对局局数 &8· &f{value}', lore: ['&7本玩法的胜场固定']}
+    rogue-pool: {material: ENCHANTED_BOOK, name: '&d抽卡卡池 &8· &f{pool}', lore: ['{gear}', '{supplies}', '{full}', '', '&e左键下一项 &8· &e右键上一项']}
+    pit-map: {material: STONE, name: '&b卡坑地图尺寸', lore: ['&7石头内部 &f{size}', '&7包含基岩 &f{outer}', '', '&e点击调整本场尺寸']}
+    pit-info: {material: BEDROCK, name: '&f石头内部 &b{size}', lore: ['&7包含基岩 &f{outer}', '{scope}']}
+    pit-x: {material: RED_CONCRETE, name: '&c长度 X &8· &f{value} 格', lore: ['&7可调范围 &f{min}～{max} 格', '&e左键 +1 &8· &e右键 -1', '&b按住 Shift 每次调整 10 格']}
+    pit-y: {material: LIME_CONCRETE, name: '&a高度 Y &8· &f{value} 格', lore: ['&7可调范围 &f{min}～{max} 格', '&e左键 +1 &8· &e右键 -1', '&b按住 Shift 每次调整 10 格']}
+    pit-z: {material: BLUE_CONCRETE, name: '&9宽度 Z &8· &f{value} 格', lore: ['&7可调范围 &f{min}～{max} 格', '&e左键 +1 &8· &e右键 -1', '&b按住 Shift 每次调整 10 格']}
+    pit-reset: {material: CLOCK, name: '&e恢复默认', lore: ['&7恢复为 &f{size}']}
+    watch-modes: {material: AXOLOTL_SPAWN_EGG, name: '&6特殊模式', lore: ['&7闪光、1.8 PvP、肉鸽', '&e点击按玩法旁观']}
+    watch-kakeng: {material: DIAMOND_PICKAXE, name: '&b卡坑', lore: ['&7查看卡坑对局']}
+    watch-choose: {material: SPYGLASS, name: '&b选择玩法', lore: ['&e点击查看可旁观的对局']}
+    special-empty: {material: BARRIER, name: '&7暂无可用的特殊模式', lore: []}
+    custom-kit: {material: END_CRYSTAL, name: '水晶 · 自定义 Kit', lore: ['&7双方使用各自的自由配装', '&e左键选择 · 右键编辑'], queue-lore: ['&7使用自己的水晶配装 · 右键编辑'], monster-lore: ['&7当前配装 &f{loadout}', '&e左键选择 · 右键编辑', '&bShift + 右键切换标准与自由配装']}
+    special-header: {material: NETHERITE_SWORD, name: '&6特殊模式', lore: []}
+    duo: {material: TOTEM_OF_UNDYING, name: '&b双人匹配模式', lore: ['&7当前模式 &8· &f{mode}', '&7队友 &8· &f{mate}', '', '&e左键 &7切换单人 / 双人', '&b右键 &7邀请队友']}
+    profile: {material: NETHER_STAR, name: '&b竞技场', lore: ['&f{player} &7· {count} 张对战地图', '&e点击打开个人设置']}
+    layouts: {material: ANVIL, name: '&d调整 Kit 排布', lore: ['&7标准 Kit 只能移动或交换物品', '&e左键调整排布', '&e右键编辑原版对决自由配装']}
+    watch: {material: SPYGLASS, name: '&b旁观所有对局', lore: ['&7查看所有正在进行且允许旁观的对局', '&e点击选择一场比赛']}
+    watching: {material: SPYGLASS, name: '&b{mode} &8· &f{map}', lore: ['&7参赛者 · &f{players}', '&7正在旁观 · &f{count} 人', '&e点击旁观 · /leave 返回']}
+    no-games: {material: GRAY_DYE, name: '&7目前没有可旁观的对局'}
+    monster-invite: {material: WRITABLE_BOOK, name: '&a邀请队友', lore: ['&7当前队伍 &f{players} &7人', '&e点击 &7邀请在线玩家']}
+    monster-full: {material: PLAYER_HEAD, name: '&b队伍已满', lore: ['&7当前队伍 &f{players} &7人']}
+    monster-open: {material: ZOMBIE_SPAWN_EGG, name: '&6怪物对战', lore: ['&7单人或组队挑战怪物', '&e点击 &7选择装备和怪物阵容']}
+    monster-info: {material: TARGET, name: '&6怪物对战', lore: ['&7我方装备 &f{kit}', '&7参战玩家 &f{players} 人', '&7显示血量  {health}', '{health-hint}']}
+    flash-monster-entry: {material: ZOMBIE_SPAWN_EGG, name: '&c怪物队伍对决', lore: ['&c我方 &f{allies} 只{ally-mode}', '&9敌方 &f{enemies} 只{enemy-mode}', '&e点击 &7配置两队怪物与装备禁用']}
+    flash-monster-allies: {material: RED_BANNER, name: '&c我方怪物 &8· &f{count} 只', lore: ['&7{mode}', '{state}']}
+    flash-monster-enemies: {material: BLUE_BANNER, name: '&9敌方怪物 &8· &f{count} 只', lore: ['&7{mode}', '{state}']}
+    flash-monster-mode: {material: NETHER_STAR, name: '&e{side} &8· &f{mode}', lore: ['{flash}', '{normal}', '&e左键 &7下一种  &b右键 &7上一种']}
+    flash-monster-gear: {material: ANVIL, name: '&e{side}装备禁用', lore: ['&7按怪物种类、装备部位和物品设置', '&e点击 &7选择怪物']}
+    flash-monster-gear-type: {name: '&f{type}', lore: ['&7已禁用 &c{blocked} &7项', '&e点击 &7选择要禁用的物品']}
+    flash-monster-slot: {material: ARMOR_STAND, name: '&e装备部位 &8· &f{slot}', lore: ['{HAND}  {OFF_HAND}', '{HEAD}  {CHEST}', '{LEGS}  {FEET}', '&e左键 &7下一项  &b右键 &7上一项']}
+    flash-monster-item: {name: '&f{item} &8· {state}', lore: ['&e点击 &7{action}']}
+    flash-monster-empty: {material: GRAY_DYE, name: '&7此部位没有可禁用的物品', lore: []}
+    flash-monster-type: {name: '&f{type} &8· &e{value} 只', lore: ['&7{side}数量 &f{value}', '&7双方合计 &f{total} &8/ &f2048', '&e左键 &7增加 1 只  &b右键 &7减少 1 只', '&dShift 点击 &7调整 64 只']}
+    flash-monster-weight: {material: GOLD_INGOT, name: '&6装备品质权重 &8· &f{value}%', lore: ['&7只影响{side}闪光怪物的装备', '&7范围 0%–50%', '&e左键 &7增加 1%  &b右键 &7减少 1%', '&dShift 点击 &7调整 10%']}
+    flash-monster-weight-disabled: {material: GRAY_DYE, name: '&7装备品质权重', lore: ['&7普通怪物使用原版装备，不应用品质加成']}
+    flash-monster-start: {material: LIME_DYE, name: '&a开始怪物队伍对决', lore: ['&c我方 &f{allies} 只{ally-mode}', '&9敌方 &f{enemies} 只{enemy-mode}', '{only}']}
+    flash-monster-start-disabled: {material: GRAY_DYE, name: '&7阵容尚未就绪', lore: ['&c我方 &f{allies} 只{ally-mode}', '&9敌方 &f{enemies} 只{enemy-mode}', '{only}']}
+    split-open: {material: GOLDEN_SWORD, name: '&b队伍 PvP', lore: ['&7红蓝分队或 FFA 自由混战', '&e点击选择 Kit']}
+    split-ffa: {material: FIRE_CHARGE, name: '&6FFA 自由混战', lore: ['&a● 红蓝分队', '&7○ 自由混战', '', '&e点击 &7切换到各自为战']}
+    split-teams: {material: SHIELD, name: '&b红蓝分队', lore: ['&7○ 红蓝分队', '&a● 自由混战', '', '&e点击 &7恢复原来的分队']}
+    ffa-info: {material: GOLDEN_SWORD, name: '&f{kit} &8· &6FFA', lore: ['&7参与人数 &f{players}', '&7最后存活的玩家赢得本轮', '&7显示血量  {health}', '{health-hint}']}
+    ffa-start: {material: LIME_STAINED_GLASS_PANE, name: '&a开始自由混战', lore: ['&f{kit}', '&7共 &f{players} &7人，各自为战', '&e点击开始倒计时']}
+    split-info: {material: GOLDEN_SWORD, name: '&f{kit}', lore: ['&c红队 {red} 人  &8·  &9蓝队 {blue} 人', '&8- &7显示血量  {health}', '', '&7点击玩家头像可手动换队', '{health-hint}']}
+    split-red: {material: RED_WOOL, name: '&c红队 · {red} 人', lore: ['&7点击蓝队头像可移入红队']}
+    split-blue: {material: BLUE_WOOL, name: '&9蓝队 · {blue} 人', lore: ['&7点击红队头像可移入蓝队']}
+    split-random: {material: COMPASS, name: '&b随机分队', lore: ['&7尽量平均分配队员', '&e随机后仍可点击头像换队']}
+    split-start: {material: LIME_STAINED_GLASS_PANE, name: '&a开始对战', lore: ['&f{kit}', '&c红队 {red} 人  &8·  &9蓝队 {blue} 人', '&e点击开始倒计时']}
+    split-empty: {material: RED_STAINED_GLASS_PANE, name: '&c暂时无法开始', lore: ['&7红队和蓝队都需要至少一名玩家']}
+    flash-confirm: {material: LIME_STAINED_GLASS_PANE, name: '&a开始匹配', lore: ['&f闪光风弹盾牌重锤', '&7{map}', '&e点击加入匹配']}
+    atlas: {material: FILLED_MAP, name: '&b地图预览', lore: ['&7{count} 张已发布地图', '&e悬停看实景，仅指定对决可选图']}
+    sounds: {material: NOTE_BLOCK, name: '&a音效与音量', lore: ['&7原版音效 · {volume}%', '&e点击试听或调整音量']}
+    edit: {material: ANVIL, name: '&d调整 {kit} 排布', lore: ['&7只可移动和交换原有物品', '&e点击调整位置']}
+    target: {material: PLAYER_HEAD, name: '&e{target}', lore: ['&7{action}', '&e点击选择在线玩家']}
+    rounds: {material: TARGET, name: '&e对决局数 &8· &f{value}', lore: ['&e左键 &7输入先赢局数（1～99）', '&e右键 &7恢复 Kit 默认局数']}
+    match-rounds: {material: TARGET, name: '&e对局局数 &8· &f{value}', lore: ['&7先达到目标胜场即获胜', '&e左键 +1 &8· &e右键 -1 &7（1～99，循环）', '&bShift + 左键 &7输入局数', '&bShift + 右键 &7恢复默认']}
+    start: {material: EMERALD, name: '&a{action}', lore: ['&f{kit}', '&7{map}', '&e点击确认']}
+    duel-send: {material: LIME_DYE, name: '&a发送 Duel', lore: ['&f{kit}', '&7对手：&f{player}', '&7{map}', '&e点击发送 Duel 邀请']}
+    accept: {material: LIME_DYE, name: '&a接受邀请', lore: ['&7{mode}', '&e点击确认']}
+    decline: {material: RED_DYE, name: '&c拒绝邀请'}
+    withdraw: {material: ARROW, name: '&e撤回邀请'}
+    cancel: {material: ARROW, name: '&e取消匹配'}
+    leave: {material: OAK_DOOR, name: '&c离开对局'}
+    empty: {material: GRAY_DYE, name: '&7没有符合条件的在线玩家'}
+    map-select: {material: FILLED_MAP, name: '&b场地 · {map}', lore: ['&7大小 · &f{size}', '&e点击选择场地']}
+    map-small: {material: STONE, name: '&b小型竞技场', lore: ['&7已发布 &f{count} &7张', '&e点击选择']}
+    map-medium: {material: GRASS_BLOCK, name: '&b中型竞技场', lore: ['&7已发布 &f{count} &7张', '&e点击查看']}
+    map-large: {material: DEEPSLATE, name: '&b大型竞技场', lore: ['&7已发布 &f{count} &7张', '&7另有平原、蘑菇岛可切换地板', '&e点击选择']}
+    map-floor:
+      material: GRASS_BLOCK
+      icons: {plains: GRASS_BLOCK, mushroom_fields: MYCELIUM}
+      name: '&b大型地板 · &f{surface}'
+      lore:
+      - '&7大小 · &f{size} × {size} &8· &7可挖 &f{depth} &7层'
+      - '&7平原 · &f草方块、泥土、石头'
+      - '&7蘑菇岛 · &f菌丝体、泥土、石头'
+      - '&7当前地表 · &a{surface}'
+      - '&e左键下一项 &8· &e右键上一项'
+      - '&eShift + 点击选用此地图'
+    map-overworld: {material: OAK_SAPLING, name: '&b主世界', lore: ['&7选择地图尺寸与生物群系', '&e点击选择']}
+    map-world-size: {material: MAP, name: '&b{size} × {size}', lore: ['&7主世界正方形场地', '&e点击选择生物群系']}
+    map-biome:
+      material: GRASS_BLOCK
+      icons: {plains: GRASS_BLOCK, snowy_plains: SNOW_BLOCK, mushroom_fields: RED_MUSHROOM_BLOCK, desert: SAND}
+      name: '&b{biome}'
+      lore: ['&7地图大小 · &f{size} × {size}', '&e点击选用此地图']
+    random: {material: COMPASS, name: '&b随机地图', lore: ['&7每轮随机换图，指定场地后全程固定']}
+    lookup: {material: NAME_TAG, name: '&e输入玩家名'}
+    reduce: {material: RED_DYE, name: '&c音量降低 10%'}
+    increase: {material: LIME_DYE, name: '&a音量提高 10%'}
+  more-sound-names: ['翻页', '选择地图', '切换套装', '移动物品', '撤销', '加入队列', '准备就绪', '关闭菜单']
+  sound-names: ['打开菜单', '选择物品', '返回', '收到邀请', '保存方案', '操作失败', '倒计时', '开始对决']
+
+room-choice:
+  current: '&a✔ '
+  kit: ['&7双方使用 · &f{slots} 格物品', '&7{items}', '', '&e点击换成这套装备']
+  big-kit: ['&7双方使用 · &f{slots} 格物品', '&7{items}', '', '&6将同时套用对应大图与规则', '&e点击切换']
+  preset: ['&7地图 · &f{map}', '&7装备 · &f{kit}', '&7{teams} 队 × 每队 {size} 人', '&7{rule} · {seconds} 秒', '&7建造 {build} · 友伤 {friendly}', '', '&e点击套用，会替换当前装备和规则']
+  map: ['&7场地大小 · &f{size}', '&e点击选择这张地图']
+  empty: '&7当前条件下没有可选内容'
+  item: ['&7当前物品 · &f{slot}', '&7下方的设置只影响这一件物品', '', '&e返回 &7保留本次修改', '&e保存装备 &7在 Kit 编辑页确认生效']
+enchantment-dialog:
+  title: '&d编辑附魔'
+  summary: '&7{slot} · 选择要应用到这件物品的附魔'
+  fixed: '&7这件物品没有可编辑的附魔。'
+  invalid: '这件物品的附魔设置无效，请重新打开。'
+party-ui:
+  map-names: {r28: '长夜临光'}
+  golden-head-lore: ['&7伤害吸收 III &8· &f00:05', '&7生命恢复 I &8· &f01:00']
+  profile:
+    material: COPPER_SPEAR
+    name: '&b竞技场'
+    lore:
+    - '&f{player} &7· {count} 张对战地图'
+    - '&e点击打开个人设置'
+  edit:
+    material: ANVIL
+    name: '&d调整物品位置 &7· &f{kit}'
+    lore:
+    - '&7物品和数量不变，只调整背包与快捷栏'
+    - '&e左键调整位置'
+  shared: '&d个人装备方案'
+  title: '&8我的队伍'
+  empty-title: '&8我的队伍 · 未创建'
+  roles:
+    leader: '&6队长'
+    admin: '&b队管理员'
+    member: '&a队员'
+    none: '&7尚未组队'
+  actions:
+    promote: '&e左键 &7任命为队管理员'
+    demote: '&e左键 &7撤销队管理员'
+    kick: '&e右键 &7移出队伍'
+  leave:
+    name: '&c离开队伍'
+    lore: '&7退出后可重新组队'
+  disband:
+    name: '&c解散队伍'
+    lore: '&7退出后，所有成员将离开队伍'
+  create:
+    material: TOTEM_OF_UNDYING
+    name: '&a创建队伍'
+    lore: ['&7创建后可邀请在线好友', '&e点击创建']
+  invite-action: '&e点击发送组队邀请'
+  invite-pending: '&a已邀请，等待对方回应'
+  invite-full: '&7队伍已满'
+  invite-title: '&8邀请队友'
+  flash-title: '&8闪光对决 · 双方使用同一套装备'
+  map-icons:
+    r06: polished_andesite
+    r09: birch_planks
+    r10: sandstone
+    r11: bricks
+    r12: polished_diorite
+    r13: bone_block
+    r14: stripped_birch_wood
+    r15: smooth_sandstone
+    r16: smooth_stone
+    r17: oak_planks
+    r19: quartz_bricks
+    r21: quartz_block
+    r23: cut_sandstone
+    r25: smooth_quartz
+    r26: white_terracotta
+    r28: tuff_bricks
+    r30: white_terracotta
+    r31: bamboo_planks
+    r34: blue_terracotta
+    r36: diorite
+    r39: calcite
+    r40: stone_bricks
+    r44: light_blue_concrete
+    r47: polished_andesite
+    r48: andesite
+    r54: blue_concrete
+    m01: grass_block
+    m02: smooth_stone
+    m03: gold_block
+    m04: smooth_red_sandstone
+    c01: diorite
+    c02: blackstone
+    c03: granite
+    c04: polished_granite
+    bd01: sea_lantern
+    bd02: cherry_leaves
+    bd03: chiseled_sandstone
+    bd06: red_mushroom_block
+    bd07: wheat
+    bd08: blue_ice
+    bd11: light_blue_wool
+    bd15: cactus
+    bd16: dragon_head
+    bd19: red_tulip
+    bd20: skeleton_skull
+    bd23: honeycomb_block
+    bd24: packed_ice
+    bd26: anvil
+    bd28: minecart
+    bd32: fox_spawn_egg
+    bd33: water_bucket
+    bd34: decorated_pot
+    bd36: polished_blackstone_bricks
+    bd37: clock
+    bd38: hay_block
+    bd39: feather
+    bd40: paper
+    bd41: rabbit_foot
+    bd44: note_block
+    bd45: firework_rocket
+    bd47: spruce_sapling
+    bd49: bamboo
+    rt01: smooth_sandstone
+    rt02: green_terracotta
+    rt03: quartz_block
+    rt04: netherite_block
+    rt05: spruce_planks
+    rt07: terracotta
+    rt10: stone
+    rt11: smooth_stone
+    rt12: black_concrete
+    rt13: yellow_terracotta
+    rt14: nether_bricks
+    rt15: green_concrete
+    rt16: stone
+    rt17: smooth_sandstone
+    rt18: calcite
+    rt19: cherry_planks
+    rt20: smooth_quartz
+    rt21: cut_sandstone
+    rt22: dark_oak_planks
+    rt23: moss_block
+    rt24: oak_planks
+    rt25: andesite
+    rt26: light_blue_concrete
+    rt27: iron_block
+    rt28: birch_planks
+    rt29: smooth_sandstone
+    rt30: spruce_planks
+    rt31: smooth_quartz
+    rt32: polished_blackstone
+    rt33: smooth_stone
+    rt34: orange_terracotta
+    rt36: polished_deepslate
+    rt37: light_blue_concrete
+    rt38: spruce_planks
+    rt39: smooth_red_sandstone
+    rt40: light_gray_concrete
+    rt41: green_terracotta
+    rt42: smooth_sandstone
+    rt43: light_gray_concrete
+    rt44: end_stone
+    rt45: prismarine_bricks
+    rt46: stone
+    sc01: blue_stained_glass
+    sc02: cherry_wood
+    sc03: blue_terracotta
+    sq01: stone_bricks
+    sq02: cherry_planks
+    sq03: smooth_sandstone
+    sq05: grass_block
+    sq08: quartz_block
+    sq09: smooth_sandstone
+    sq10: cyan_stained_glass
+    sq11: stripped_birch_wood
+    sq12: gray_concrete
+    sq13: smooth_sandstone
+    sq14: blackstone
+    sq15: moss_block
+    sq16: smooth_quartz
+    sq17: smooth_stone
+    sq18: lapis_block
+    sq19: deepslate_tiles
+    sq20: birch_planks
+    sq22: moss_block
+    sq23: polished_tuff
+    sq25: polished_deepslate
+    sq26: smooth_sandstone
+    sq27: orange_terracotta
+    sq28: birch_planks
+    sq29: netherite_block
+    sq32: mushroom_stem
+    sq34: warped_wart_block
+    sq35: stripped_oak_wood
+    sq37: smooth_stone
+    sq39: sculk
+    sq40: smooth_sandstone
+    sq41: jungle_planks
+    sq46: smooth_sandstone
+  catalog:
+  - wooden_sword
+  - stone_sword
+  - golden_sword
+  - copper_sword
+  - iron_sword
+  - diamond_sword
+  - netherite_sword
+  - wooden_axe
+  - stone_axe
+  - golden_axe
+  - copper_axe
+  - iron_axe
+  - diamond_axe
+  - netherite_axe
+  - wooden_pickaxe
+  - stone_pickaxe
+  - golden_pickaxe
+  - copper_pickaxe
+  - iron_pickaxe
+  - diamond_pickaxe
+  - netherite_pickaxe
+  - wooden_shovel
+  - stone_shovel
+  - golden_shovel
+  - copper_shovel
+  - iron_shovel
+  - diamond_shovel
+  - netherite_shovel
+  - wooden_hoe
+  - stone_hoe
+  - golden_hoe
+  - copper_hoe
+  - iron_hoe
+  - diamond_hoe
+  - netherite_hoe
+  - wooden_spear
+  - stone_spear
+  - golden_spear
+  - copper_spear
+  - iron_spear
+  - diamond_spear
+  - netherite_spear
+  - leather_helmet
+  - chainmail_helmet
+  - golden_helmet
+  - copper_helmet
+  - iron_helmet
+  - diamond_helmet
+  - netherite_helmet
+  - turtle_helmet
+  - leather_chestplate
+  - chainmail_chestplate
+  - golden_chestplate
+  - copper_chestplate
+  - iron_chestplate
+  - diamond_chestplate
+  - netherite_chestplate
+  - leather_leggings
+  - chainmail_leggings
+  - golden_leggings
+  - copper_leggings
+  - iron_leggings
+  - diamond_leggings
+  - netherite_leggings
+  - leather_boots
+  - chainmail_boots
+  - golden_boots
+  - copper_boots
+  - iron_boots
+  - diamond_boots
+  - netherite_boots
+  - mace
+  - trident
+  - bow
+  - crossbow
+  - shield
+  - fishing_rod
+  - elytra
+  - flint_and_steel
+  - shears
+  - spyglass
+  - brush
+  - carrot_on_a_stick
+  - warped_fungus_on_a_stick
+  - arrow
+  - spectral_arrow
+  - firework_rocket
+  - wind_charge
+  - snowball
+  - egg
+  - ender_pearl
+  - ender_eye
+  - experience_bottle
+  - totem_of_undying
+  - end_crystal
+  - obsidian
+  - crying_obsidian
+  - respawn_anchor
+  - glowstone
+  - cobweb
+  - water_bucket
+  - lava_bucket
+  - bucket
+  - milk_bucket
+  - powder_snow_bucket
+  - oak_boat
+  - minecart
+  - tnt
+  - tnt_minecart
+  - rail
+  - activator_rail
+  - powered_rail
+  - piston
+  - sticky_piston
+  - lever
+  - redstone
+  - redstone_torch
+  - stone_button
+  - tripwire_hook
+  - string
+  - fire_charge
+  - slime_block
+  - honey_block
+  - hay_block
+  - scaffolding
+  - ladder
+  - oak_fence
+  - oak_trapdoor
+  - oak_door
+  - oak_planks
+  - oak_log
+  - spruce_planks
+  - stone
+  - cobblestone
+  - deepslate
+  - cobbled_deepslate
+  - dirt
+  - grass_block
+  - sand
+  - gravel
+  - sandstone
+  - netherrack
+  - soul_sand
+  - end_stone
+  - basalt
+  - blackstone
+  - bricks
+  - stone_bricks
+  - quartz_block
+  - white_wool
+  - red_wool
+  - blue_wool
+  - glass
+  - ice
+  - packed_ice
+  - blue_ice
+  - magma_block
+  - cactus
+  - torch
+  - lantern
+  - white_bed
+  - red_bed
+  - blue_bed
+  - crafting_table
+  - furnace
+  - blast_furnace
+  - smoker
+  - anvil
+  - grindstone
+  - enchanting_table
+  - brewing_stand
+  - cauldron
+  - chest
+  - trapped_chest
+  - ender_chest
+  - shulker_box
+  - bundle
+  - golden_apple
+  - enchanted_golden_apple
+  - golden_carrot
+  - cooked_beef
+  - cooked_porkchop
+  - cooked_chicken
+  - cooked_mutton
+  - cooked_rabbit
+  - cooked_cod
+  - cooked_salmon
+  - bread
+  - baked_potato
+  - mushroom_stew
+  - rabbit_stew
+  - honey_bottle
+  - chorus_fruit
+  - glass_bottle
+  - nether_wart
+  - blaze_powder
+  - glowstone_dust
+  - gunpowder
+  - sugar
+  - fermented_spider_eye
+  - ghast_tear
+  - glistering_melon_slice
+  - magma_cream
+  - phantom_membrane
+  - rabbit_foot
+  - iron_ingot
+  - gold_ingot
+  - copper_ingot
+  - diamond
+  - netherite_ingot
+  - emerald
+  - lapis_lazuli
+  - coal
+  - charcoal
+  - stick
+  - feather
+  - flint
+  - leather
+  - paper
+  - book
+  - compass
+  - recovery_compass
+  - clock
+  - splash_potion
+  - potion
+  - lingering_potion
+  flash:
+    standard:
+    - '&7近身连击 · 风暴剑与强化斧'
+    - '&7用投剑牵制，风弹拉近距离'

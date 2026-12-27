@@ -1,0 +1,200 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_title.png",
+      "height": 12,
+      "ascent": 11,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_row.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_separator.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_footer.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_body_top.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/sidebar_bottom_strip.png",
+      "height": 12,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/top_left.png",
+      "height": 11,
+      "ascent": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/top_fill.png",
+      "height": 11,
+      "ascent": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/top_right.png",
+      "height": 11,
+      "ascent": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/versus.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/timer.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/alive.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/kills.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/round.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/team_neutral.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/team_red.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/team_blue.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/team_green.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/hud/team_yellow.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "": -1,
+        "": -2,
+        "": -4,
+        "": -8,
+        "": -16,
+        "": -32,
+        "": -64,
+        "": -128,
+        "": -256,
+        "": 1,
+        " ": 4
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "arena:font/brand/mark.png",
+      "height": 11,
+      "ascent": 9,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

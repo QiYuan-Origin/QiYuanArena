@@ -1,0 +1,751 @@
+config_version: 22
+# 卡坑尺寸均为石头内径（长、高、宽），六个面各另包一格基岩。
+# 匹配使用此处的默认值，约战和队伍决斗可在以下限制内单独调整。
+kakeng:
+  x: 70
+  y: 96
+  z: 70
+  limits:
+    min-x: 16
+    max-x: 160
+    min-y: 8
+    max-y: 192
+    min-z: 16
+    max-z: 160
+    max-volume: 2000000
+# 新匹配的统一规则，也用于新建决斗草稿。已发出的邀请和进行中的整场对决保持原值。
+pvp:
+  # 只作用于 1.8 PvP。鱼竿伤害按护甲结算前的生命值计算，0 只击退。
+  legacy:
+    block-hit: true
+    rod-damage: 0.0
+    mute-modern-sounds: true
+    # 击退速度单位为格/刻。先限制基础向上速度，再追加疾跑击退。
+    kb:
+      horizontal: 0.40
+      vertical: 0.40
+      vertical-limit: 0.40
+      sprint-horizontal: 0.50
+      sprint-vertical: 0.10
+      # 原速度保留比例和空中击退倍率，单位为百分比。
+      retain: 50
+      air: 100
+      rod-horizontal: 0.40
+      rod-vertical: 0.40
+  crystals: true
+  kb:
+    # VANILLA / SYNC / LOW / HIGH / CUSTOM。以下五个值仅在 CUSTOM 下使用，倍率为百分数。
+    mode: SYNC
+    sync: true
+    horizontal: 100
+    vertical: 100
+    sprint: 100
+    air: 100
+  positions: true
+  # 三个补偿窗口都以毫秒计，0 关闭，各自最多 150 毫秒。
+  rewind-ms: 0
+  # arrows 仅控制移动目标补偿。以下三个开关互相独立。
+  arrows: true
+  arrow-visuals: true
+  arrow-shield-protection: true
+  arrow-forward-kb: true
+  arrow-collision:
+    # VANILLA / LEGACY / COMPETITIVE / CUSTOM。仅补判原版漏过的箭。
+    mode: VANILLA
+    bow: true
+    crossbow: true
+    initial-margin: 0.10
+    maximum-margin: 0.30
+    growth-per-tick: 0.05
+    growth-delay-ticks: 2
+  shields: true
+  shield-ms: 100
+  items: true
+  totem-ms: 0
+  # 仅珍珠与风弹之间，额外半径单位为格，范围 0 到 0.5。
+  pearl-extra-radius: 0.0
+  wind-extra-radius: 0.0
+  # 所有地图默认禁止借风弹攀爬竞技场边界和登上墙顶。DISABLED 禁止，ENABLED 允许。
+  wind-wall: DISABLED
+  # 仅矛锤对战。
+  momentum: true
+  # 20 点为满饱食度。放置和挖掘仅适用于地图允许修改的区域。
+  start-food: 20
+  # PvP 服务器没有跨 Kit 统一的饱和度标准。默认沿用旧版行为，可在此或 Kit 的 admin-pvp 配置中单独调整。
+  start-saturation: 20
+  player-drop-chance: 0
+  # false 保留旧版小范围掉落，true 使用原版死亡散落。
+  vanilla-drop-spread: false
+  crafting: true
+  placing: true
+  mining: true
+  # 仅影响 UHC 单排和双排匹配。
+  uhc-match-crafting: false
+server-list:
+  # 仅在独立竞技场服生效。关闭后沿用服务器原有的 MOTD 和图标。
+  enabled: true
+  center: true
+  title: '&#FF80B2&l起源&#FFD1E7&l竞技场  &#C16D9E|  &#9FEAE8&l1.21.11'
+  subtitle: '&#FFC4DE普通起床 &#C16D9E· &#FF91C6道具起床 &#C16D9E· &#A2F0EB28 张双岛地图'
+  # 可用服务器根目录的 server-icon.png 替换内置美西螈刷怪蛋。
+  icon: true
+prefix: '&6&l竞技场 &8· &r'
+limits:
+  max-rooms: 32
+  max-teams: 8
+  # 真人队伍与常规 PvP 的人数上限。
+  max-team-size: 8
+  max-enchantment-level: 5
+  blocked-materials: [COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK, STRUCTURE_BLOCK, STRUCTURE_VOID, JIGSAW, BARRIER, DEBUG_STICK, BEDROCK, END_PORTAL_FRAME]
+defaults:
+  # 仅对比赛副本生效。
+  difficulty: HARD
+  # 仅当本回合实际发放的 Kit 不含饥饿值补给时生效。按完整鸡腿计，0 为不限制，范围 0～10，可填半格。
+  minimum-food-bars: 4
+  teams: 2
+  team-size: 1
+  rounds-to-win: 3
+  round-seconds: 1800
+  score-goal: 20
+  score-seconds: 1800
+  countdown-seconds: 5
+  respawn-seconds: 3
+  protection-seconds: 2
+  build: false
+  friendly-fire: false
+menu:
+  root-return:
+    enabled: false
+    command: menu
+input:
+  timeout-seconds: 60
+sounds:
+  enabled: true
+  # 独立记录菜单音效版本，升级时只替换与旧版默认值一致的选项。
+  menu-revision: 2
+  join: {event: 'minecraft:block.amethyst_block.chime', volume: 0.4}
+  # 同一玩家同一刻只播放一个提示。可在任意单项内追加 enabled: false。
+  open: {event: 'minecraft:block.note_block.harp', volume: 0.42}
+  back: {event: 'minecraft:block.note_block.xylophone', volume: 0.48}
+  click: {event: 'minecraft:ui.button.click', volume: 0.45}
+  tab: {event: 'minecraft:ui.loom.select_pattern', volume: 0.40}
+  map: {event: 'minecraft:ui.cartography_table.take_result', volume: 0.85}
+  kit: {event: 'minecraft:item.armor.equip_diamond', volume: 0.65}
+  move: {event: 'minecraft:entity.item.pickup', volume: 0.22}
+  undo: {event: 'minecraft:item.armor.equip_generic', volume: 0.42}
+  save: {event: 'minecraft:entity.experience_orb.pickup', volume: 0.5}
+  invite: {event: 'minecraft:block.note_block.pling', volume: 0.42}
+  queue: {event: 'minecraft:block.note_block.guitar', volume: 0.48}
+  ready: {event: 'minecraft:block.note_block.iron_xylophone', volume: 0.35}
+  error: {event: 'minecraft:block.note_block.bass', volume: 0.4}
+  countdown: {event: 'minecraft:block.note_block.hat', volume: 0.5}
+  start: {event: 'minecraft:block.note_block.bell', volume: 0.65}
+  close: {event: 'minecraft:item.book.put', volume: 0.75}
+  kill: {event: 'minecraft:entity.experience_orb.pickup', volume: 0.5}
+  eliminated: {event: 'minecraft:block.note_block.bass', volume: 0.5}
+  round-end: {event: 'minecraft:block.note_block.chime', volume: 0.6}
+  match-end: {event: 'minecraft:ui.toast.challenge_complete', volume: 0.5}
+  # 四种起床战争共用。支持分组或单项 enabled: false，音量 0～1，保持原版音高。
+  bedwars:
+    enabled: true
+    # 破床方、失床方、旁观者分别收到一次提示。
+    broken: {event: 'minecraft:entity.ender_dragon.growl', volume: 0.42}
+    lost: {event: 'minecraft:entity.wither.spawn', volume: 0.58}
+    observed: {event: 'minecraft:entity.ender_dragon.growl', volume: 0.24}
+    kill: {event: 'minecraft:entity.experience_orb.pickup', volume: 0.5}
+    final-kill: {event: 'minecraft:entity.player.levelup', volume: 0.55}
+    down: {event: 'minecraft:block.note_block.bass', volume: 0.38}
+    eliminated: {event: 'minecraft:entity.item.break', volume: 0.48}
+    # 等待复活时最后三秒的逐秒提示，默认关闭。
+    tick: {enabled: false, event: 'minecraft:block.note_block.hat', volume: 0.35}
+    respawn: {event: 'minecraft:block.note_block.pling', volume: 0.58}
+    win: {event: 'minecraft:ui.toast.challenge_complete', volume: 0.47}
+    loss: {event: 'minecraft:block.note_block.didgeridoo', volume: 0.45}
+    result: {event: 'minecraft:block.note_block.chime', volume: 0.4}
+    # 道具音效从实际位置发出，随距离衰减。
+    fireball: {event: 'minecraft:entity.blaze.shoot', volume: 1.0}
+    tnt: {event: 'minecraft:entity.tnt.primed', volume: 1.0}
+    explosion: {event: 'minecraft:entity.generic.explode', volume: 1.0}
+resource-pack:
+  enabled: true
+  required: false
+  url: ''
+  sha1: ''
+  hosting:
+    enabled: false
+    bind: '0.0.0.0'
+    port: 8187
+    public-url: ''
+  # 外链必须指向与客户端版本匹配的包；留空时可手动安装构建产物内的资源包。
+  versions:
+    # 版本号中的点使用下划线，避免 Bukkit 将其解析为配置路径。
+    '1_21_11': [75, 0]
+hud:
+  top-rogue-draft: '&d抽卡肉鸽 &7· &f{pool} &7| &f第 {round} 回合 &7| &e{state} &7| &f{time}'
+  top-kakeng: '&6卡坑 &f{size} &7| &f{team} &7| &e{state} &7| &f{time}'
+  rogue-wins: '&f{wins}&7/&f{target} 胜'
+  rogue-choosing: '选择升级'
+  top-bedwars: '{team} {bed} {life} &7| &f已进行 &e{time} &7| &f击杀 {kills}'
+  top-bedwars-spectator: '&f观战 &7| &c红队 {red} &7| &9蓝队 {blue} &7| &e{time}'
+  bedwars:
+    intact: '&a有床'
+    broken: '&c床破'
+    alive: '&f存活'
+    respawn: '&e复活 {seconds}s'
+    returning: '&e复活中'
+    pending: '&7回合结束'
+    eliminated: '&7已淘汰'
+    departed: '&7已离场'
+  enabled: true
+  tabtps:
+    default-on: false
+    text: '&fTPS {tps} &8│ &fMSPT {mspt} &8│ &fPing {ping} ms'
+  # 在贴图记分板各行之间留白；队伍较多时仅在信息分组间留白，保留全部数据。
+  # 贴图记分板的自动行间留白，可由工作室覆盖。正文和页脚支持 \n 或 YAML 多行文本，计分项最多 15 行。
+  spacious: true
+  title: '&9Arena &f· 竞技场'
+  footer: '&fQiYuanArena'
+  footer-logo: true
+  top: '{team} &f{alive}/{team_size} &7| &f已进行 &e{time} &7| &f第 {round} 回合 &7| &f击杀 {kills}'
+  top-waiting: '&f{state} &7| &f{ready}/{players} 已准备 &7| &e{time}'
+  scoreboard:
+    room: '&7房间 &f{room}'
+    state: '&7状态 &f{state}'
+    map: '&7地图 &f{map}'
+    team: '{color}{team} &f{value}'
+    ready: '&7准备 &a{ready}&7/{players}'
+    prepare: '&7开始倒计时 &e{time}'
+    round: '&f第 {round} 回合 &7· &f已进行 &e{time}'
+  lobby:
+    - '&7玩家 &f{player}'
+    - '&7击杀 &f{kills}'
+    - '&7死亡 &f{deaths}'
+    - '&7K/D &a{kd}'
+  # 客户端确认加载后才发送自定义 glyph；否则显示普通文字。
+  font: arena:hud
+  text-font: arena:text
+  # 自定义文字字体的字符宽度覆盖，键为 Unicode 十六进制码点。
+  text-advances: {}
+lobby:
+  # 独立服静默解锁原版进度，不发放奖励。
+  unlock-advancements: true
+  profile:
+    idle-seconds: 600
+    return-distance: 16
+    pickup-radius: 12
+  # 仅独立服启用。入服回到大厅，保护大厅建筑，并将掉出大厅的玩家送回出生点。
+  standalone: false
+  # /arena setlobby 保存的 lobby.location 优先。没有安装此世界时仍使用主世界出生点。
+  spawn: {world: lobby, x: 0.5, y: 64.0, z: 12.5, yaw: 180.0, pitch: 0.0}
+
+# 独立决斗共用竞技场房间、地图副本和状态恢复。
+duels:
+  health-display:
+    # 这些 Kit 固定关闭血量显示。其他 Kit 默认开启，并可在单场菜单中关闭。
+    disabled-kits: [axe, sword, uhc]
+  # 雷霆屏障沿场地外壁垂直延伸。关闭反弹时，越界珍珠在屏障上消散。
+  barrier:
+    pearl-bounce: true
+  default-map: r06
+  map-pool: [r06, r09, r10, r11, r12, r13, r14, r15, r16, r17, r19, r21, r23, r25, r26, r28, r30, r31, r34, r36, r39, r40, r44, r47, r48, r54, rt01, rt02, rt03, rt04, rt05, rt07, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19, rt20, rt21, rt22, rt23, rt24, rt25, rt26, rt27, rt28, rt29, rt30, rt31, rt32, rt33, rt34, rt36, rt37, rt38, rt39, rt40, rt41, rt42, rt43, rt44, rt45, rt46, sc01, sc02, sc03, sq01, sq02, sq03, sq05, sq08, sq09, sq10, sq11, sq12, sq13, sq14, sq15, sq16, sq17, sq18, sq19, sq20, sq22, sq23, sq25, sq26, sq27, sq28, sq29, sq32, sq34, sq35, sq37, sq39, sq40, sq41, sq46]
+  # 高版本与 1.8 道具起床的烈焰弹共用。单位为格/刻，范围 0～2。
+  # self 为火球跳，enemy 为对手。水平和竖直推力分别设置，0 关闭该方向的推力。
+  # 数值为近距离基础推力，实际速度还受落点、距离和玩家原有动量影响。不改变伤害或 TNT。
+  bedwars-fireball-kb:
+    self: {horizontal: 1.18, vertical: 0.86}
+    enemy: {horizontal: 1.10, vertical: 0.54}
+  bedwars-maps: [bd01, bd02, bd03, bd06, bd07, bd08, bd11, bd15, bd16, bd19, bd20, bd23, bd24, bd26, bd28, bd32, bd33, bd34, bd36, bd37, bd38, bd39, bd40, bd41, bd44, bd45, bd47, bd49]
+  rounds-to-win: 3
+  round-seconds: 1800
+  # 每个 Kit 先赢多少回合即获胜。指定对决可单独覆盖，换图保留原目标。
+  kit-rounds-to-win:
+    bedwars: 1
+    bedwars-items: 1
+    legacy-bedwars: 1
+    legacy-bedwars-items: 1
+    axe: 3
+    sword: 2
+    uhc: 2
+    mace: 1
+    spearmace: 1
+    pot: 2
+    neth: 2
+    vanilla: 3
+    cart: 2
+    smp: 2
+    flash: 1
+  # 与玩家物品栏一致：0～35背包，36～39靴子到头盔，40副手。
+  sword-kit:
+    '0': {material: DIAMOND_SWORD, enchantments: {sharpness: 2, unbreaking: 3}}
+    '1': {material: COOKED_BEEF, amount: 32}
+    '2': {material: GOLDEN_APPLE, amount: 3}
+    '36': {material: DIAMOND_BOOTS, enchantments: {protection: 2, unbreaking: 3}}
+    '37': {material: DIAMOND_LEGGINGS, enchantments: {protection: 2, unbreaking: 3}}
+    '38': {material: DIAMOND_CHESTPLATE, enchantments: {protection: 2, unbreaking: 3}}
+    '39': {material: DIAMOND_HELMET, enchantments: {protection: 2, unbreaking: 3}}
+    '40': {material: SHIELD, enchantments: {unbreaking: 3}}
+  # 按地图ID配置有效作战范围；移动、珍珠和插件位移均须留在范围内。
+  # 新地图请按自身玩法填写，不能拿这张圆图的半径套所有地图。
+  # 预置圆场按完整地板方块判定，radius 是最外侧轴向方块中心的距离。
+  boundaries:
+    bd01: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd02: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd03: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd06: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd07: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd08: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd11: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd15: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd16: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd19: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd20: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd23: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd24: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd26: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd28: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd32: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd33: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd34: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd36: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd37: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd38: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd39: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd40: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd41: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd44: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd45: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd47: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    bd49: {enabled: true, shape: rectangle, radius-x: 56.0, radius-z: 32.0, center-x: 0.0, center-z: 0.0, min-y: -64.0, max-y: 319.0, build-enabled: true, build-min-y: 62, build-max-y: 95}
+    rt01: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt02: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt03: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt04: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt05: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt07: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt10: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt11: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt12: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt13: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt14: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt15: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt16: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt17: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt18: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt19: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt20: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt21: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt22: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt23: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt24: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt25: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt26: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt27: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt28: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt29: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt30: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt31: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt32: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt33: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt34: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt36: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt37: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt38: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt39: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt40: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt41: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt42: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt43: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt44: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt45: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    rt46: {enabled: true, shape: rectangle, radius-x: 48.0, radius-z: 36.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sc01: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sc02: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sc03: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq01: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq02: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq03: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq05: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq08: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq09: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq10: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq11: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq12: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq13: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq14: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq15: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq16: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq17: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq18: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq19: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq20: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq22: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq23: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq25: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq26: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq27: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq28: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq29: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq32: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq34: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq35: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq37: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq39: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq40: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq41: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    sq46: {enabled: true, shape: square, radius: 48.0, center-x: 0.0, center-z: 0.0, min-y: 64.0, max-y: 319.0, build-enabled: false, build-min-y: 64, build-max-y: 319}
+    r06:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r09:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r10:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r11:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r12:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r13:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r14:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r15:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r16:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r17:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r19:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r21:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r23:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r25:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r26:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r28:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r30:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r31:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r34:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r36:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r39:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r40:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r44:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r47:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r48:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    r54:
+      enabled: true
+      shape: circle
+      block-edge: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 24.0
+      min-y: 64.0
+      max-y: 319.0
+      build-enabled: false
+    m01:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: 80.0
+      max-y: 319.0
+      build-enabled: false
+      build-min-y: 48
+      build-max-y: 159
+    m02:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: 80.0
+      max-y: 319.0
+      build-enabled: false
+      build-min-y: 48
+      build-max-y: 159
+    m03:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: 80.0
+      max-y: 319.0
+      build-enabled: false
+      build-min-y: 48
+      build-max-y: 159
+    m04:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: 80.0
+      max-y: 319.0
+      build-enabled: false
+      build-min-y: 48
+      build-max-y: 159
+    # 水晶坑战：Y=-10～79 共 90 层可挖。Y=-12、-11 为基岩，坑底可放置末地水晶。
+    c01:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: -10.0
+      max-y: 319.0
+      build-enabled: true
+      build-min-y: -10
+      build-max-y: 159
+    c02:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: -10.0
+      max-y: 319.0
+      build-enabled: true
+      build-min-y: -10
+      build-max-y: 159
+    c03:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: -10.0
+      max-y: 319.0
+      build-enabled: true
+      build-min-y: -10
+      build-max-y: 159
+    c04:
+      enabled: true
+      shape: square
+      center-x: 0.0
+      center-z: 0.0
+      radius: 64.0
+      min-y: -10.0
+      max-y: 319.0
+      build-enabled: true
+      build-min-y: -10
+      build-max-y: 159
+    colosseum:
+      enabled: true
+      center-x: 0.5
+      center-z: 0.5
+      radius: 20.0
+      min-y: 3.0
+      max-y: 160.0

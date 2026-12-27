@@ -1,0 +1,1810 @@
+config_version: 5
+# 点位顺序为 x、y、z、朝向、俯仰。编辑点和已发布点分开保存。
+maps:
+  r06:
+    display-name: '天际环场'
+    world: arena_edit_r06
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r09:
+    display-name: '珍珠浅湾'
+    world: arena_edit_r09
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r10:
+    display-name: '海龙沉骸'
+    world: arena_edit_r10
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r11:
+    display-name: '落日盐港'
+    world: arena_edit_r11
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r12:
+    display-name: '北海冰舟'
+    world: arena_edit_r12
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r13:
+    display-name: '巨帆集市'
+    world: arena_edit_r13
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r14:
+    display-name: '潮汐水车'
+    world: arena_edit_r14
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r15:
+    display-name: '赤沙海盗湾'
+    world: arena_edit_r15
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r16:
+    display-name: '浮云飞艇坞'
+    world: arena_edit_r16
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r17:
+    display-name: '红树河港'
+    world: arena_edit_r17
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r19:
+    display-name: '月蚀天台'
+    world: arena_edit_r19
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r21:
+    display-name: '水镜月宫'
+    world: arena_edit_r21
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r23:
+    display-name: '沙海星盘'
+    world: arena_edit_r23
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r25:
+    display-name: '天琴神殿'
+    world: arena_edit_r25
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r26:
+    display-name: '星陨深谷'
+    world: arena_edit_r26
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r28:
+    display-name: '长夜极光'
+    world: arena_edit_r28
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r30:
+    display-name: '日冕花园'
+    world: arena_edit_r30
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r31:
+    display-name: '绯红千鸟居'
+    world: arena_edit_r31
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r34:
+    display-name: '浪花鲸歌'
+    world: arena_edit_r34
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r36:
+    display-name: '竹影道场'
+    world: arena_edit_r36
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r39:
+    display-name: '藤花飞瀑'
+    world: arena_edit_r39
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r40:
+    display-name: '将军黑城'
+    world: arena_edit_r40
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r44:
+    display-name: '浮空电站'
+    world: arena_edit_r44
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r47:
+    display-name: '轨道电梯'
+    world: arena_edit_r47
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r48:
+    display-name: '量子方舟'
+    world: arena_edit_r48
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  r54:
+    display-name: '光棱雪山'
+    world: arena_edit_r54
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+    published-spawns:
+      '0': [0.5, 64.0, 16.5, 180.0, 0.0]
+      '1': [0.5, 64.0, -15.5, 0.0, 0.0]
+    published-spectator: [0.5, 76.0, 12.5, 180.0, 42.0]
+  m01:
+    display-name: '风车高原'
+    world: arena_edit_m01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  m02:
+    display-name: '云顶起降坪'
+    world: arena_edit_m02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  m03:
+    display-name: '丹枫武场'
+    world: arena_edit_m03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  m04:
+    display-name: '赤峡矿场'
+    world: arena_edit_m04
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  c01:
+    display-name: '末地群岛'
+    world: arena_edit_c01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  c02:
+    display-name: '玄武岩熔谷'
+    world: arena_edit_c02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  c03:
+    display-name: '海晶神殿'
+    world: arena_edit_c03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  c04:
+    display-name: '云杉山谷'
+    world: arena_edit_c04
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+    published-spawns:
+      '0': [-0.5, 80.0, 32.5, 180.0, 0.0]
+      '1': [0.5, 80.0, -32.5, 0.0, 0.0]
+    published-spectator: [0.5, 106.0, 25.5, 180.0, 42.0]
+  bd01:
+    display-name: '海岸灯塔'
+    world: arena_edit_bd01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd02:
+    display-name: '樱花神社'
+    world: arena_edit_bd02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd03:
+    display-name: '砂岩神殿'
+    world: arena_edit_bd03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd06:
+    display-name: '蘑菇小屋'
+    world: arena_edit_bd06
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd07:
+    display-name: '麦田风车'
+    world: arena_edit_bd07
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd08:
+    display-name: '冰晶营地'
+    world: arena_edit_bd08
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd11:
+    display-name: '气球驿站'
+    world: arena_edit_bd11
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd15:
+    display-name: '仙人掌镇'
+    world: arena_edit_bd15
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd16:
+    display-name: '双龙城堡'
+    world: arena_edit_bd16
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd19:
+    display-name: '枫林月门'
+    world: arena_edit_bd19
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd20:
+    display-name: '幽骨祭坛'
+    world: arena_edit_bd20
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd23:
+    display-name: '蜂蜜工坊'
+    world: arena_edit_bd23
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd24:
+    display-name: '极光鹿角'
+    world: arena_edit_bd24
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd26:
+    display-name: '熔岩巨砧'
+    world: arena_edit_bd26
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd28:
+    display-name: '蒸汽火车'
+    world: arena_edit_bd28
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd32:
+    display-name: '稻荷狐庭'
+    world: arena_edit_bd32
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd33:
+    display-name: '山崖水车'
+    world: arena_edit_bd33
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd34:
+    display-name: '彩釉茶壶'
+    world: arena_edit_bd34
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd36:
+    display-name: '哥特蝠堡'
+    world: arena_edit_bd36
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd37:
+    display-name: '沙海沙漏'
+    world: arena_edit_bd37
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd38:
+    display-name: '稻田谷仓'
+    world: arena_edit_bd38
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd39:
+    display-name: '雨林鹦鹉'
+    world: arena_edit_bd39
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd40:
+    display-name: '折纸千鹤'
+    world: arena_edit_bd40
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd41:
+    display-name: '月兔灯会'
+    world: arena_edit_bd41
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd44:
+    display-name: '雷鸣战鼓'
+    world: arena_edit_bd44
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd45:
+    display-name: '云端马戏团'
+    world: arena_edit_bd45
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd47:
+    display-name: '红杉树屋'
+    world: arena_edit_bd47
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  bd49:
+    display-name: '竹影剑冢'
+    world: arena_edit_bd49
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+    published-spawns:
+      '0': [-30.5, 64.0, 3.5, -90.0, 0.0]
+      '1': [30.5, 64.0, 3.5, 90.0, 0.0]
+    published-spectator: [0.0, 84.0, 24.0, 180.0, 34.0]
+  rt01:
+    display-name: '罗马广场'
+    world: arena_edit_rt01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt02:
+    display-name: '竹林鸟居'
+    world: arena_edit_rt02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt03:
+    display-name: '冰雪殿堂'
+    world: arena_edit_rt03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt04:
+    display-name: '熔芯反应堆'
+    world: arena_edit_rt04
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt05:
+    display-name: '货运船坞'
+    world: arena_edit_rt05
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt07:
+    display-name: '红沙峡谷'
+    world: arena_edit_rt07
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt10:
+    display-name: '雪岭缆车'
+    world: arena_edit_rt10
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt11:
+    display-name: '蓝顶海岸'
+    world: arena_edit_rt11
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt12:
+    display-name: '霓虹夜城'
+    world: arena_edit_rt12
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt13:
+    display-name: '金秋农庄'
+    world: arena_edit_rt13
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt14:
+    display-name: '下界堡垒'
+    world: arena_edit_rt14
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt15:
+    display-name: '云雾梯田'
+    world: arena_edit_rt15
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt16:
+    display-name: '蒸汽总站'
+    world: arena_edit_rt16
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt17:
+    display-name: '白崖灯港'
+    world: arena_edit_rt17
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt18:
+    display-name: '云海天门'
+    world: arena_edit_rt18
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt19:
+    display-name: '赤枫驿道'
+    world: arena_edit_rt19
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt20:
+    display-name: '深潜隧道'
+    world: arena_edit_rt20
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt21:
+    display-name: '沙城狮门'
+    world: arena_edit_rt21
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt22:
+    display-name: '风暴船坞'
+    world: arena_edit_rt22
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt23:
+    display-name: '浮光花海'
+    world: arena_edit_rt23
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt24:
+    display-name: '琥珀书廊'
+    world: arena_edit_rt24
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt25:
+    display-name: '长城雪关'
+    world: arena_edit_rt25
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt26:
+    display-name: '极昼冰港'
+    world: arena_edit_rt26
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt27:
+    display-name: '岩浆钢厂'
+    world: arena_edit_rt27
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt28:
+    display-name: '天穹风场'
+    world: arena_edit_rt28
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt29:
+    display-name: '金字塔河岸'
+    world: arena_edit_rt29
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt30:
+    display-name: '雾谷栈桥'
+    world: arena_edit_rt30
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt31:
+    display-name: '白石歌剧院'
+    world: arena_edit_rt31
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt32:
+    display-name: '霜火断层'
+    world: arena_edit_rt32
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt33:
+    display-name: '青瓷水乡'
+    world: arena_edit_rt33
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt34:
+    display-name: '沙海炼油站'
+    world: arena_edit_rt34
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt36:
+    display-name: '云杉深矿'
+    world: arena_edit_rt36
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt37:
+    display-name: '云顶泳馆'
+    world: arena_edit_rt37
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt38:
+    display-name: '雪松峡湾'
+    world: arena_edit_rt38
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt39:
+    display-name: '橘子庄园'
+    world: arena_edit_rt39
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt40:
+    display-name: '雷达前哨'
+    world: arena_edit_rt40
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt41:
+    display-name: '遗忘神木'
+    world: arena_edit_rt41
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt42:
+    display-name: '流沙斗兽场'
+    world: arena_edit_rt42
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt43:
+    display-name: '空中缆桥'
+    world: arena_edit_rt43
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt44:
+    display-name: '星尘陨坑'
+    world: arena_edit_rt44
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt45:
+    display-name: '孔雀花园'
+    world: arena_edit_rt45
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  rt46:
+    display-name: '樱雨站台'
+    world: arena_edit_rt46
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sc01:
+    display-name: '第一圣所'
+    world: arena_edit_sc01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sc02:
+    display-name: '第二圣所'
+    world: arena_edit_sc02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sc03:
+    display-name: '第三圣所'
+    world: arena_edit_sc03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq01:
+    display-name: '城堡旗台'
+    world: arena_edit_sq01
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq02:
+    display-name: '樱花回廊'
+    world: arena_edit_sq02
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq03:
+    display-name: '太阳神殿'
+    world: arena_edit_sq03
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq05:
+    display-name: '松林木屋'
+    world: arena_edit_sq05
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq08:
+    display-name: '云上金翼'
+    world: arena_edit_sq08
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq09:
+    display-name: '世界树庭院'
+    world: arena_edit_sq09
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq10:
+    display-name: '极光雪镇'
+    world: arena_edit_sq10
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq11:
+    display-name: '月下荷塘'
+    world: arena_edit_sq11
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq12:
+    display-name: '飞行竞速场'
+    world: arena_edit_sq12
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq13:
+    display-name: '绿松石集市'
+    world: arena_edit_sq13
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq14:
+    display-name: '熔岩锻殿'
+    world: arena_edit_sq14
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq15:
+    display-name: '雨林蛇神庙'
+    world: arena_edit_sq15
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq16:
+    display-name: '星环空间站'
+    world: arena_edit_sq16
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq17:
+    display-name: '九龙御阶'
+    world: arena_edit_sq17
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq18:
+    display-name: '落鲸之海'
+    world: arena_edit_sq18
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq19:
+    display-name: '灰烬王座'
+    world: arena_edit_sq19
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq20:
+    display-name: '紫藤庭院'
+    world: arena_edit_sq20
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq22:
+    display-name: '白桦鹿原'
+    world: arena_edit_sq22
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq23:
+    display-name: '浮灯古城'
+    world: arena_edit_sq23
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq25:
+    display-name: '黑白棋国'
+    world: arena_edit_sq25
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq26:
+    display-name: '林海精灵城'
+    world: arena_edit_sq26
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq27:
+    display-name: '风沙巨骨'
+    world: arena_edit_sq27
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq28:
+    display-name: '浮岛邮局'
+    world: arena_edit_sq28
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq29:
+    display-name: '海上油井'
+    world: arena_edit_sq29
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq32:
+    display-name: '烛影修道院'
+    world: arena_edit_sq32
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq34:
+    display-name: '龙宫潮汐'
+    world: arena_edit_sq34
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq35:
+    display-name: '赤壁水寨'
+    world: arena_edit_sq35
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq37:
+    display-name: '长空舰桥'
+    world: arena_edit_sq37
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq39:
+    display-name: '裂隙深渊'
+    world: arena_edit_sq39
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq40:
+    display-name: '珀金峡谷'
+    world: arena_edit_sq40
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq41:
+    display-name: '熔雪温泉'
+    world: arena_edit_sq41
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+  sq46:
+    display-name: '四季回廊'
+    world: arena_edit_sq46
+    environment: NORMAL
+    published: true
+    spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    spectator: [0.0, 83.0, 22.0, 180.0, 38.0]
+    published-spawns:
+      '0': [-41.5, 64.0, 0.5, -90.0, 0.0]
+      '1': [41.5, 64.0, 0.5, 90.0, 0.0]
+    published-spectator: [0.0, 83.0, 22.0, 180.0, 38.0]

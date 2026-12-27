@@ -1,0 +1,123 @@
+{
+  "assets/arena/textures/font/hud/alive.png": [
+    "3d3083932d664e0be9eede2c903b3a1d78aa809de2db4863ca0058c986fc5920",
+    "74dcfd08428ad6b4602ea758c65ab30bf16e8beb21771e2ab2c985d44424b187"
+  ],
+  "assets/arena/textures/font/hud/kills.png": [
+    "291458ea508cad8079dd6b0a42bb361c393e97097082d7f202a68b24af621626",
+    "c0e3373baf9ccca4f0859acf52be17e55d977cd6d43ba3a7a7784e7355a1d5ff"
+  ],
+  "assets/arena/textures/font/hud/round.png": [
+    "0d61338bf0815a3bf164daa15858062c03d42842067e1b1e55e3a788c1c5250f",
+    "79a9b28bb064e16ba389ae778ce94d7d7bdd1f60e4f5037276a2c736e95f92ac"
+  ],
+  "assets/arena/textures/font/hud/sidebar_body_top.png": [
+    "102c1ac1f442c7f436ddd14f57e84de6ef2f281e18d13c063c473a3d762fe069"
+  ],
+  "assets/arena/textures/font/hud/sidebar_bottom_strip.png": [
+    "76800d00874e44580cd18f767055c9be4f03f0011b71f2de701f1080e05d784b",
+    "3c08bbf3c9544e70515a643985fe44295c652667de43f9b7a94688b931de431a"
+  ],
+  "assets/arena/textures/font/hud/sidebar_footer.png": [
+    "44c585e45f7308b590fe0063283a0d191be63b0515ec656543f6c91c70e5c3e2",
+    "f8d03d4bd07b204e3dd95d3e77270242b285098b1229cebc4984227d9e769e24"
+  ],
+  "assets/arena/textures/font/hud/sidebar_row.png": [
+    "85b511d4b28f0ad27e8c469d9cb56eab2af4744f7446983bd0845645634681f8",
+    "9834824d52d7e235e8cb29b5d8c653463f109c1f0f8f9366adbd22b57d91df49"
+  ],
+  "assets/arena/textures/font/hud/sidebar_separator.png": [
+    "c730479ff027e6282ea933732cb91111eabe6e658cc780fa475edc069962a3ab",
+    "d78e3ac43bdd98a2d326b8be813abd903c84d3826c2ad70622657bfc255cd7a3"
+  ],
+  "assets/arena/textures/font/hud/sidebar_title.png": [
+    "5c54b809174028f345e7e0e140dfaa0fdefc03ea454e7b553571b2360df8abd8",
+    "76800d00874e44580cd18f767055c9be4f03f0011b71f2de701f1080e05d784b",
+    "c6ccf923d4db4a4be80fef467207c6ab72c9ffaa981a0aef34c740707124c1a9"
+  ],
+  "assets/arena/textures/font/hud/team_blue.png": [
+    "62f04c5604046de7fb48400ad41dabb611e796bb6142540ecd83a1fbc8749b56"
+  ],
+  "assets/arena/textures/font/hud/team_green.png": [
+    "6f0af610f8fe694c7d6de9ddf5c37052217fcb43e71860e597021973bcea5df9"
+  ],
+  "assets/arena/textures/font/hud/team_neutral.png": [
+    "a88819fb3f4816674afb42338ca0926fd41c26b2ddbda39d3bd6563100adb2a5"
+  ],
+  "assets/arena/textures/font/hud/team_red.png": [
+    "36cf5bb14452567a6412143f1ee8ed7a9c1a8860d71aef286927633f26171522"
+  ],
+  "assets/arena/textures/font/hud/team_yellow.png": [
+    "7ee444e3ddd4777af32de3eb28c93f8c4d1edff4b628bb836d8aefdbde0b8f09"
+  ],
+  "assets/arena/textures/font/hud/timer.png": [
+    "c3e7db4928e40bda04e746ae0abe6576e4d257420426c81ec8fc3bf9bc66bd75",
+    "cfe683fad7e1607dd74533f9f0e2c3523b949f41a3db971d8eb2b697b64ea957"
+  ],
+  "assets/arena/textures/font/hud/top_fill.png": [
+    "2a004e80b0197c18945edeb1ad853874641e9ba7cfdccf003302e26b0d993e51",
+    "74491954545d8ca7557d3919d16a7eac47aaa659ef131e22eb5f0ff91273318b",
+    "b6b6677635dbed694bc12ed15b96d8f42330eabd89db238ca6e9b2f18a8aa58e"
+  ],
+  "assets/arena/textures/font/hud/top_left.png": [
+    "13bd2f9325bfb0047992245706e753be17bbadbcfed6ea3b9006f702223ec0a5",
+    "ff57f0541c2ca4835aaac390e9b24e396f194a43ea4fc80e3a7997e88e96fbdc",
+    "5806b64b58a430558331762a1a5faf47ea75fe07102937d358fbbdff2411618d",
+    "49aca7f0a78ea0518ce013cb786fd3a08146e2b71082b5cf774380f10bbaba61"
+  ],
+  "assets/arena/textures/font/hud/top_right.png": [
+    "0151673765ba4b97ce40648d0df80897e259c907b0b0e318336fed74375d0a63",
+    "e380858ae1a7616e2eb5afd26b557484ca87f7da36e78bfd5eaca1bf0bf42e91",
+    "6ba370c38fef567f1ebbeaee48b0b9c8d29df9a20a8aea9ed0145c9f8249c720",
+    "65f12ba3b44edfb76037b4ee98a7b164572bb263c0d56aa866688397b2d7edf9"
+  ],
+  "assets/arena/textures/font/hud/versus.png": [
+    "97ba9d46fdffee672b26f801bed58887bda0b485c37928257b50238ec6610125",
+    "d027448bae55ebf8031b9e8e08efd44818ae52b78aaffa9d93f7b90879620abf"
+  ],
+  "assets/arena/font/hud.json": [
+    "a0e9f2f285b8390aac0cbf2b54b17f1d3893ca286ad8bc80c816c27da8a248f9",
+    "60a0c07fd319536935ffd2c531476c41ab97e1a9183516336d8cc0765cf1fd85",
+    "41006b1c9930ec3320118ba0211899fb63819865a04ef3ee8c5ecbd2bd1ed3cc",
+    "80579e2f071f71f98803da6737f6ffc0477f43154ab12b1653a9056e8a3fcbd4",
+    "48be92195b72700cb141bde4f1f144e3d9efd4b922c615e51dc3da34a34179b6"
+  ],
+  "assets/minecraft/shaders/core/gui.vsh": [
+    "22dc696ce773a6f423410a0826c919d77cc2357bfdc4ffe7535c80df7192c138",
+    "ae0afe40fba3ffa45719cf42e5480c7b267e708fa229cedae772e8520c63db13",
+    "58ef013434e5c98cd98db1f6abc5e432018c0ffda4daff02dc78258c6b96792e",
+    "7baf623f25cad8971490d6877991a3544315e2004fed18ab73ea5e3c286966b1"
+  ],
+  "assets/arena/font/maps.json": [
+    "45865ea2185d6dfbbff487eacf55f6a5c4555c26cdc47370bc0ee9b1593d5422",
+    "6ebaee903f3326c3346794329c9e7a708a838d6932856cd22d81b621584a2507",
+    "e61b8dc93fc795ab9eb2ddd3511214f4506c60767e96c04b2305c34053b9e563"
+  ],
+  "assets/arena/textures/font/brand/mark.png": [
+    "6a2f3a787e4415043e8ed4101b2787afe80e5c0ee5830b23525a5ca4c10d3a80"
+  ],
+  "assets/arena/textures/font/brand/wordmark.png": [
+    "e076c68d9b0a97c2a16a3444d338e26428984c315a0c8a9f34357856fdd1e8aa"
+  ],
+  "assets/minecraft/font/default.json": [
+    "4de859f9d0c9fa5ba65876e9e784fcb5318ead4fd00c7432be05e314ab9f1af0",
+    "cdf59342cfff8cb70e95c4f62501337b8f1b122125584118af2b75442404ae73",
+    "cd05f390842183e0072ba6754e8bcfdfdb8f541b2f61ceba78306af9fae46307"
+  ],
+  "assets/minecraft/lang/en_us.json": [
+    "a8ff24514ec66cf16a2fecc696ea728693133e1645f57e5f739231acefed4b76"
+  ],
+  "assets/minecraft/lang/zh_cn.json": [
+    "a8ff24514ec66cf16a2fecc696ea728693133e1645f57e5f739231acefed4b76"
+  ],
+  "assets/minecraft/lang/zh_tw.json": [
+    "a8ff24514ec66cf16a2fecc696ea728693133e1645f57e5f739231acefed4b76"
+  ],
+  "assets/minecraft/lang/zh_hk.json": [
+    "a8ff24514ec66cf16a2fecc696ea728693133e1645f57e5f739231acefed4b76"
+  ],
+  "assets/minecraft/shaders/core/gui.fsh": [
+    "2df8712b7542b44898f1d1474e346e5cfb76a1c745e9704cac0e8ec7fd732b67",
+    "6a9418f52b962835c77f9e52cc712c953a1c8cb4ce318a22e13313e656fc2a42"
+  ]
+}

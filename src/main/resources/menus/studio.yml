@@ -1,0 +1,7508 @@
+config_version: 6
+revision: studio-menu-request-20261225-r1
+pages:
+  # 保留各分类的逻辑来源，显示顺序为闪光、1.8 PvP、肉鸽。
+  arena-special:
+    size: 54
+    order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53]
+  rogue-loadouts:
+    size: 27
+    slots:
+      '13': {sound: click}
+      '22': {sound: back}
+  arena-pit-size:
+    size: 27
+  arena-pit-defaults:
+    size: 27
+  arena-watch-modes:
+    size: 54
+    order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53]
+  arena-watch-rogue:
+    size: 27
+  arena-watch-group:
+    size: 27
+  arena-watch-filtered:
+    size: 54
+  arena-main:
+    size: 54
+    slots:
+      '0':
+        sound: click
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '4':
+        model: minecraft:copper_spear
+        glint: true
+        name: '&6&l- 竞技场 -'
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '18':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '20':
+        glint: false
+        model: minecraft:netherite_sword
+      '21':
+        model: minecraft:bow
+      '22':
+        model: minecraft:lectern
+      '26':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '35':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '37':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '39':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '41':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '42':
+        model: minecraft:axolotl_spawn_egg
+        name: '&6&l特殊模式'
+        lore:
+        - '&8- &f查看玩家们所有投稿的有趣决斗模式'
+      '43':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 40
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 42
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 45
+    - 20
+    - 19
+    - 21
+    - 23
+    - 22
+    - 25
+    - 24
+    - 26
+    - 53
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 0
+    - 38
+    - 37
+    - 18
+    - 39
+    - 49
+    - 41
+    - 35
+    - 43
+    - 44
+    - 36
+    - 46
+    - 47
+    - 48
+    - 27
+    - 50
+    - 51
+    - 52
+    - 8
+    rows: 5
+  free-kit-leave:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 29
+    - 21
+    - 22
+    - 23
+    - 33
+    - 25
+    - 26
+    - 27
+    - 28
+    - 20
+    - 30
+    - 31
+    - 32
+    - 24
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '29':
+        model: minecraft:lime_stained_glass_pane
+      '33':
+        model: minecraft:red_stained_glass_pane
+  free-kit-reset:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 27
+    - 19
+    - 29
+    - 21
+    - 22
+    - 23
+    - 33
+    - 25
+    - 26
+    - 36
+    - 28
+    - 20
+    - 30
+    - 31
+    - 32
+    - 24
+    - 34
+    - 35
+    - 18
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    rows: 6
+    slots:
+      '29':
+        model: minecraft:lime_stained_glass_pane
+      '33':
+        model: minecraft:red_stained_glass_pane
+  layout-unsaved:
+    size: 27
+    order:
+    - 21
+    - 23
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 1
+    - 20
+    - 18
+    - 10
+    - 11
+    - 12
+    - 22
+    - 14
+    - 15
+    - 16
+    - 24
+    - 19
+    - 9
+    - 8
+    - 0
+    - 13
+    - 17
+    - 7
+    - 25
+    - 26
+    slots:
+      '11':
+        model: minecraft:lime_stained_glass_pane
+      '15':
+        model: minecraft:red_stained_glass_pane
+        sound: undo
+      '22':
+        model: minecraft:bell
+        name: '&6&l继续编辑'
+  arena-players:
+    size: 54
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        model: minecraft:bow
+        name: 点我输入玩家名
+        lore:
+        - '- &7发送 &2决斗 &7请求'
+        glint: true
+        sound: map
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 53
+    - 46
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 47
+  arena-settings-duel:
+    size: 54
+    order:
+    - 38
+    - 46
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 36
+    - 33
+    - 9
+    - 13
+    - 12
+    - 14
+    - 22
+    - 19
+    - 15
+    - 20
+    - 17
+    - 18
+    - 11
+    - 21
+    - 10
+    - 24
+    - 23
+    - 16
+    - 26
+    - 52
+    - 27
+    - 28
+    - 35
+    - 30
+    - 51
+    - 32
+    - 43
+    - 34
+    - 8
+    - 37
+    - 1
+    - 7
+    - 39
+    - 25
+    - 41
+    - 47
+    - 0
+    - 44
+    - 45
+    - 53
+    - 48
+    - 42
+    - 31
+    - 40
+    - 50
+    - 29
+    - 49
+    slots:
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '4':
+        model: minecraft:bow
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '13':
+        model: minecraft:diamond_axe
+      '15':
+        model: minecraft:splash_potion
+        potion: HEALING
+        potion-color: '#f82423'
+      '18':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '20':
+        model: minecraft:potion
+        potion: WATER
+        potion-color: '#000000'
+      '23':
+        model: minecraft:pufferfish_bucket
+      '24':
+        model: minecraft:red_banner
+      '27':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        model: minecraft:orange_stained_glass_pane
+        name: '&6选择地图'
+        lore:
+        - '&7当前选择 ： &f{map}'
+        - '&7大小 ： &f{map_size}'
+        - ''
+        - '&e点我选择战斗地图'
+      '37':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '38':
+        glint: false
+      '47':
+        deleted: true
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '49':
+        model: minecraft:lime_stained_glass_pane
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '0':
+        deleted: true
+      '42':
+        model: minecraft:copper_axe
+      '40':
+        model: minecraft:comparator
+      '33':
+        sound: open
+  admin-maps:
+    size: 54
+    slots: {}
+  arena-atlas:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  arena-map-categories:
+    size: 27
+  arena-map-overworld:
+    size: 27
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    slots:
+      '10':
+        model: minecraft:oak_button
+      '12':
+        model: minecraft:oak_slab
+      '14':
+        model: minecraft:oak_planks
+      '16':
+        model: minecraft:oak_log
+  arena-map-biomes:
+    size: 27
+  arena-maps-medium:
+    size: 54
+  arena-maps-large:
+    size: 54
+  arena-maps-round:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 47
+    - 53
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 46
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  arena-maps-mace:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 47
+    - 46
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  arena-maps-vanilla:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 47
+    - 46
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  layout-edit:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 7
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 49
+    - 52
+    - 48
+    - 51
+    - 46
+    - 50
+    - 47
+    - 53
+    slots:
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        decoration: true
+        model: minecraft:knowledge_book
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        model: minecraft:glass_pane
+      '28':
+        model: minecraft:glass_pane
+      '29':
+        model: minecraft:glass_pane
+      '30':
+        model: minecraft:glass_pane
+      '31':
+        model: minecraft:glass_pane
+      '32':
+        model: minecraft:glass_pane
+      '33':
+        model: minecraft:glass_pane
+      '34':
+        model: minecraft:glass_pane
+      '35':
+        model: minecraft:glass_pane
+      '47':
+        model: minecraft:yellow_stained_glass_pane
+      '51':
+        model: minecraft:red_stained_glass_pane
+      '53':
+        model: minecraft:lime_stained_glass_pane
+  layout-reset:
+    size: 27
+    order:
+    - 21
+    - 19
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 24
+    - 23
+    - 20
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 22
+    - 16
+    - 7
+    - 25
+    - 15
+    - 9
+    - 0
+    - 1
+    - 8
+    - 17
+    - 18
+    - 26
+    slots:
+      '0':
+        deleted: true
+      '1':
+        deleted: true
+      '2':
+        deleted: true
+      '3':
+        deleted: true
+      '4':
+        deleted: true
+      '5':
+        deleted: true
+      '6':
+        deleted: true
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        deleted: true
+      '9':
+        deleted: true
+      '11':
+        model: minecraft:lime_stained_glass_pane
+        lore:
+        - '&7- &f将此 &6Kit &f调整为 &2初始'
+        sound: tab
+        glint: true
+      '15':
+        deleted: true
+      '17':
+        deleted: true
+      '18':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '19':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '20':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '21':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '22':
+        model: minecraft:bell
+        name: '&6&l继续编辑'
+        lore:
+        - '&8- 嘻嘻。'
+      '23':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '24':
+        deleted: true
+      '25':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '26':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  flash-loadouts:
+    size: 27
+    slots:
+      '0':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '1':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '4':
+        deleted: true
+        decoration: true
+        model: minecraft:red_banner
+        name: '&6闪光 · &6&lFlash'
+        lore:
+        - '&8- &7这是一个 &a很有趣的玩法'
+        - '&8- &7点我进入查看 &6闪光 &eKit'
+        count: 1
+        glint: false
+        sound: kit
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        deleted: true
+      '9':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '10':
+        model: minecraft:diamond_spear
+      '13':
+        decoration: true
+        model: minecraft:red_banner
+        name: '&6闪光 · &6&lFlash'
+        lore:
+        - '&8- &7这是一个 &a很有趣的玩法'
+        - '&8- &7点我进入查看 &6闪光 &eKit'
+        count: 1
+        glint: false
+        sound: kit
+      '17':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '19':
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '30':
+        model: minecraft:nether_star
+        name: '&4温馨提示'
+        decoration: true
+        lore:
+        - '&7该模式属于玩明白了很爽'
+        - '&7玩不明白猎奇'
+        - ''
+        - '&7目前无人能懂。&8（甚至还有个猎人游戏）'
+      '35':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '36':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '44':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    rows: 6
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 30
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 27
+    - 28
+    - 29
+    - 8
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 22
+    - 19
+    - 20
+    - 21
+    - 18
+    - 23
+    - 24
+    - 25
+    - 26
+  hotbar-lobby:
+    size: 41
+    order:
+    - 4
+    - 1
+    - 0
+    - 3
+    - 2
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 40
+    - 37
+    - 38
+    - 39
+    - 36
+    slots:
+      '0':
+        lore:
+        - '&7选择玩法、查看地图与编辑排布'
+        - '&e右键 &7打开竞技场'
+      '1':
+        model: minecraft:lectern
+        lore:
+        - '&7邀请好友，组队参加对战'
+        - '&e右键 &7切换队伍快捷栏'
+      '4':
+        model: minecraft:netherite_sword
+        lore:
+        - '&7选择 Kit 加入匹配，每轮随机换图'
+        - '&e右键 &7选择套装'
+        name: '&f竞技场 &7· &6匹配对决'
+      '8':
+        model: minecraft:bow
+        lore:
+        - '&7邀请一名在线玩家进行对决'
+        - '&e右键 &7发起对决'
+  layout-choose:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 30
+    - 31
+    - 32
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 20
+    - 12
+    - 4
+    - 5
+    - 24
+    - 16
+    - 17
+    - 18
+    - 19
+    - 11
+    - 3
+    - 13
+    - 14
+    - 15
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 23
+    - 21
+    - 22
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '13':
+        model: minecraft:splash_potion
+        potion: HEALING
+        potion-color: '#f82423'
+      '14':
+        model: minecraft:potion
+        potion: WATER
+        potion-color: '#000000'
+      '22':
+        glint: false
+      '23':
+        model: minecraft:red_banner
+  kit-team:
+    size: 41
+    order:
+    - 1
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    slots:
+      '37':
+        material: diamond_leggings
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '38':
+        material: diamond_chestplate
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+  kit-sword:
+    size: 41
+    slots:
+      '0':
+        material: diamond_sword
+        count: 1
+        enchantments: {}
+        glint: false
+      '1':
+        deleted: true
+      '2':
+        deleted: true
+      '36':
+        material: diamond_boots
+        count: 1
+        enchantments:
+          protection: 3
+        glint: true
+      '37':
+        material: diamond_leggings
+        count: 1
+        enchantments:
+          protection: 3
+        glint: true
+      '38':
+        material: diamond_chestplate
+        count: 1
+        enchantments:
+          protection: 3
+        glint: true
+      '39':
+        material: diamond_helmet
+        count: 1
+        enchantments:
+          protection: 3
+        glint: true
+      '40':
+        deleted: true
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-vanilla:
+    size: 41
+    order:
+    - 8
+    - 6
+    - 1
+    - 7
+    - 4
+    - 32
+    - 5
+    - 2
+    - 0
+    - 15
+    - 16
+    - 17
+    - 18
+    - 12
+    - 13
+    - 24
+    - 10
+    - 11
+    - 27
+    - 25
+    - 26
+    - 23
+    - 22
+    - 21
+    - 3
+    - 19
+    - 20
+    - 34
+    - 28
+    - 29
+    - 30
+    - 31
+    - 14
+    - 33
+    - 9
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    slots:
+      '6':
+        source: 6
+        lore: []
+        count: 64
+      '7':
+        count: 64
+      '9':
+        material: mace
+        count: 1
+        enchantments:
+          density: 5
+          mending: 1
+          unbreaking: 3
+          wind_burst: 3
+        glint: true
+      '12':
+        source: 17
+        lore: []
+      '18':
+        source: 17
+        lore: []
+      '21':
+        source: 14
+        lore: []
+      '22':
+        source: 17
+        lore: []
+      '23':
+        source: 17
+        lore: []
+      '24':
+        source: 10
+        lore: []
+      '27':
+        source: 7
+        lore: []
+        count: 64
+      '28':
+        source: 17
+        lore: []
+      '29':
+        source: 17
+        lore: []
+      '30':
+        source: 17
+        lore: []
+      '31':
+        source: 17
+        lore: []
+      '32':
+        material: shield
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '33':
+        material: elytra
+        count: 1
+        enchantments:
+          mending: 1
+          unbreaking: 3
+        glint: true
+      '34':
+        source: 6
+        lore: []
+        count: 64
+      '35':
+        material: firework_rocket
+        count: 64
+  kit-mace:
+    size: 41
+    slots:
+      '0':
+        material: netherite_sword
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+        glint: true
+      '1':
+        material: elytra
+        count: 1
+        enchantments: {}
+        glint: true
+      '2':
+        material: wind_charge
+        count: 64
+      '3':
+        material: netherite_axe
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+        glint: true
+      '4':
+        material: ender_pearl
+        count: 16
+      '5':
+        material: shield
+        count: 1
+        enchantments:
+          unbreaking: 3
+      '6':
+        material: golden_apple
+        count: 64
+      '7':
+        material: mace
+        count: 1
+        enchantments:
+          density: 5
+          unbreaking: 3
+          wind_burst: 1
+        glint: true
+      '8':
+        material: mace
+        count: 1
+        enchantments:
+          unbreaking: 3
+          breach: 4
+        glint: true
+      '9':
+        material: ender_pearl
+        count: 16
+      '10':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '11':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '12':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '13':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '14':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '15':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '16':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '17':
+        material: light_blue_shulker_box
+        count: 1
+        contents:
+          '0':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '1':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '2':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '3':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '4':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '5':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '6':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '7':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '8':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '9':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '10':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '11':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '12':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '13':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '14':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '15':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '16':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '17':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '18':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '19':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '20':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '21':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '22':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '23':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '24':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '25':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '26':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+      '18':
+        material: firework_rocket
+        count: 32
+        flight: 1
+      '19':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '20':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '21':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '22':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '23':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '24':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '25':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '26':
+        material: golden_apple
+        count: 64
+      '27':
+        material: wind_charge
+        count: 64
+      '28':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '29':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '30':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '31':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '32':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '33':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '34':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '35':
+        source: 40
+        lore: []
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          protection: 4
+          feather_falling: 4
+          unbreaking: 3
+        glint: true
+      '37':
+        material: netherite_leggings
+        count: 1
+        enchantments:
+          unbreaking: 3
+          protection: 4
+        glint: true
+      '38':
+        material: netherite_chestplate
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        glint: true
+      '39':
+        material: netherite_helmet
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        glint: true
+      '40':
+        source: 40
+        lore: []
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 27
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 9
+    - 28
+    - 31
+    - 32
+    - 29
+    - 33
+    - 34
+    - 30
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-axe:
+    size: 41
+    slots:
+      '0':
+        material: diamond_axe
+        count: 1
+      '1':
+        material: diamond_sword
+        count: 1
+      '2':
+        material: crossbow
+        count: 1
+      '3':
+        material: bow
+        count: 1
+      '4':
+        deleted: true
+      '5':
+        deleted: true
+      '9':
+        material: arrow
+        count: 5
+      '36':
+        material: diamond_boots
+        count: 1
+      '37':
+        material: diamond_leggings
+        count: 1
+      '38':
+        material: diamond_chestplate
+        count: 1
+      '39':
+        material: diamond_helmet
+        count: 1
+      '40':
+        material: shield
+        count: 1
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-uhc:
+    size: 41
+    slots:
+      '0':
+        material: diamond_axe
+        count: 1
+        enchantments:
+          sharpness: 1
+          efficiency: 3
+          unbreaking: 3
+        glint: true
+      '1':
+        material: diamond_sword
+        count: 1
+        enchantments:
+          sharpness: 4
+          unbreaking: 3
+        glint: true
+      '2':
+        material: cobblestone
+        count: 64
+      '3':
+        material: bow
+        count: 1
+        enchantments:
+          power: 1
+        glint: true
+      '4':
+        material: player_head
+        count: 2
+        name: '&6金头'
+      '5':
+        material: water_bucket
+        count: 1
+      '6':
+        material: golden_apple
+        count: 8
+      '7':
+        material: lava_bucket
+        count: 1
+      '8':
+        material: cobweb
+        count: 8
+      '9':
+        deleted: true
+      '12':
+        material: water_bucket
+        count: 1
+      '13':
+        material: crossbow
+        count: 1
+        enchantments:
+          piercing: 1
+        glint: true
+      '16':
+        material: oak_planks
+        count: 64
+      '17':
+        material: lava_bucket
+        count: 1
+      '21':
+        material: water_bucket
+        count: 1
+      '27':
+        material: diamond_pickaxe
+        count: 1
+        enchantments:
+          unbreaking: 3
+          efficiency: 3
+        glint: true
+      '30':
+        material: water_bucket
+        count: 1
+      '35':
+        material: arrow
+        count: 10
+      '36':
+        material: diamond_boots
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '37':
+        material: diamond_leggings
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '39':
+        material: diamond_helmet
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '40':
+        material: shield
+        count: 1
+        enchantments: {}
+        glint: true
+    order:
+    - 1
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-pot:
+    size: 41
+    slots:
+      '1':
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '2':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '3':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '4':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '5':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '6':
+        count: 5
+      '7':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '8':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '9':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '10':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '11':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '12':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '13':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '14':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '15':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '16':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '17':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '18':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '19':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '20':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '21':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '22':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '23':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '24':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '25':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '26':
+        material: splash_potion
+        count: 1
+        potion: LONG_REGENERATION
+      '27':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '28':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '29':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '30':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '31':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '32':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '33':
+        source: 1
+        lore: []
+        count: 1
+        material: splash_potion
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '34':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '35':
+        material: splash_potion
+        count: 1
+        potion: LONG_REGENERATION
+      '36':
+        material: diamond_boots
+        count: 1
+        enchantments:
+          protection: 2
+          unbreaking: 3
+        glint: true
+      '37':
+        material: diamond_leggings
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '38':
+        material: diamond_chestplate
+        count: 1
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        glint: true
+      '39':
+        material: diamond_helmet
+        count: 1
+        enchantments:
+          protection: 2
+          unbreaking: 3
+        glint: true
+      '40':
+        material: splash_potion
+        count: 1
+        potion: LONG_REGENERATION
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 7
+    - 8
+    - 5
+    - 40
+    - 11
+    - 10
+    - 9
+    - 12
+    - 13
+    - 14
+    - 15
+    - 24
+    - 33
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 16
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 17
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 6
+  kit-neth:
+    size: 41
+    slots:
+      '1':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '2':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '3':
+        material: experience_bottle
+        count: 64
+      '4':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '5':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '6':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '7':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '8':
+        source: 40
+        lore: []
+      '9':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '10':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '11':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '12':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '13':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '14':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '15':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '16':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '17':
+        source: 40
+        lore: []
+      '18':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '19':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '20':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '21':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '22':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '23':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '24':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '25':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '26':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '27':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '28':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '29':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '30':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '31':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '32':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '33':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '34':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '35':
+        material: splash_potion
+        count: 1
+        potion: STRONG_HEALING
+        potion-stack: 1
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '37':
+        material: netherite_leggings
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '38':
+        material: netherite_chestplate
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '39':
+        material: netherite_helmet
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '40':
+        material: golden_apple
+        count: 64
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 12
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 22
+    - 21
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-smp:
+    size: 41
+    slots:
+      '0':
+        material: netherite_sword
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+          sweeping_edge: 3
+          fire_aspect: 2
+        glint: true
+      '1':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '2':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '3':
+        material: ender_pearl
+        count: 16
+      '4':
+        material: totem_of_undying
+        count: 1
+      '5':
+        material: experience_bottle
+        count: 64
+      '6':
+        material: golden_apple
+        count: 64
+      '7':
+        material: netherite_axe
+        count: 1
+        enchantments:
+          sharpness: 5
+          efficiency: 5
+          unbreaking: 3
+        glint: true
+      '8':
+        material: splash_potion
+        count: 1
+        potion: LONG_FIRE_RESISTANCE
+      '9':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '10':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '11':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '12':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '13':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '14':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '15':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '16':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '17':
+        material: golden_apple
+        count: 64
+      '18':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '19':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '20':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '21':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '22':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '23':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '24':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '25':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '26':
+        material: splash_potion
+        count: 1
+        potion: LONG_FIRE_RESISTANCE
+      '27':
+        material: netherite_sword
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+          sweeping_edge: 3
+          fire_aspect: 2
+          knockback: 1
+        glint: true
+      '28':
+        material: ender_pearl
+        count: 16
+      '29':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '30':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '31':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '32':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '33':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '34':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '35':
+        material: splash_potion
+        count: 1
+        potion: LONG_FIRE_RESISTANCE
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          protection: 4
+          feather_falling: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '37':
+        material: netherite_leggings
+        count: 1
+        enchantments:
+          swift_sneak: 3
+          unbreaking: 3
+          mending: 1
+          protection: 4
+        glint: true
+      '38':
+        material: netherite_chestplate
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '39':
+        material: netherite_helmet
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '40':
+        material: shield
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+        glint: true
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  kit-flash:
+    size: 41
+    slots:
+      '0':
+        material: netherite_sword
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+        glint: true
+      '1':
+        material: netherite_axe
+        count: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+        glint: true
+      '2':
+        material: wind_charge
+        count: 64
+      '3':
+        material: netherite_spear
+        count: 1
+        enchantments:
+          lunge: 3
+          unbreaking: 3
+          sharpness: 5
+        glint: true
+      '4':
+        material: ender_pearl
+        count: 16
+      '5':
+        material: shield
+        count: 1
+        enchantments:
+          unbreaking: 3
+        glint: true
+      '6':
+        material: golden_apple
+        count: 64
+      '7':
+        material: mace
+        count: 1
+        enchantments:
+          density: 5
+          unbreaking: 3
+          wind_burst: 2
+        glint: true
+      '8':
+        material: cooked_beef
+        count: 64
+      '9':
+        material: breeze_rod
+        count: 64
+      '10':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '11':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '12':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '13':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '14':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '15':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '16':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '17':
+        material: totem_of_undying
+        count: 1
+      '18':
+        material: wind_charge
+        count: 64
+      '19':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '20':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '21':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '22':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '23':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '24':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '25':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '26':
+        material: golden_apple
+        count: 64
+      '27':
+        material: wind_charge
+        count: 64
+      '28':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '29':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '30':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '31':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '32':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '33':
+        material: splash_potion
+        count: 1
+        potion: STRONG_STRENGTH
+      '34':
+        material: splash_potion
+        count: 1
+        potion: STRONG_SWIFTNESS
+      '35':
+        material: bow
+        count: 1
+        enchantments:
+          unbreaking: 3
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          protection: 4
+          feather_falling: 4
+          unbreaking: 3
+        glint: true
+      '37':
+        material: netherite_leggings
+        count: 1
+        enchantments:
+          unbreaking: 3
+          protection: 4
+        glint: true
+      '38':
+        material: netherite_chestplate
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        glint: true
+      '39':
+        material: netherite_helmet
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        glint: true
+      '40':
+        material: totem_of_undying
+        count: 1
+    order:
+    - 0
+    - 1
+    - 5
+    - 3
+    - 4
+    - 40
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 2
+  rooms:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-settings-queue:
+    size: 54
+    slots:
+      '1':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '4':
+        model: minecraft:netherite_sword
+        name: '&f竞技场 &7· &a匹配对决'
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        deleted: true
+      '13':
+        model: minecraft:diamond_axe
+      '15':
+        model: minecraft:splash_potion
+        potion: HEALING
+        potion-color: '#f82423'
+      '18':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '20':
+        model: minecraft:potion
+        potion: WATER
+        potion-color: '#000000'
+      '23':
+        model: minecraft:pufferfish_bucket
+      '24':
+        model: minecraft:red_banner
+      '26':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        sound: tab
+      '31':
+        sound: open
+      '35':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        deleted: true
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '49':
+        model: minecraft:gray_stained_glass_pane
+        decoration: true
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '0':
+        sound: open
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 31
+    - 9
+    - 13
+    - 12
+    - 14
+    - 22
+    - 19
+    - 15
+    - 20
+    - 17
+    - 18
+    - 11
+    - 21
+    - 10
+    - 16
+    - 25
+    - 24
+    - 23
+    - 26
+    - 27
+    - 28
+    - 46
+    - 30
+    - 8
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 52
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 29
+    - 53
+  kit-spearmace:
+    size: 41
+    order:
+    - 0
+    - 1
+    - 5
+    - 4
+    - 2
+    - 8
+    - 3
+    - 6
+    - 7
+    - 15
+    - 17
+    - 11
+    - 12
+    - 9
+    - 35
+    - 28
+    - 19
+    - 13
+    - 18
+    - 16
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 10
+    - 34
+    - 30
+    - 31
+    - 32
+    - 33
+    - 14
+    - 29
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    slots:
+      '14':
+        source: 14
+        lore: []
+      '15':
+        source: 18
+        lore: []
+      '17':
+        source: 16
+        lore: []
+      '19':
+        source: 14
+        lore: []
+      '27':
+        source: 18
+        lore: []
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          feather_falling: 4
+        glint: true
+  party-empty:
+    size: 36
+    rows: 3
+  arena-wait:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  arena-settings-team:
+    size: 54
+    rows: 6
+    slots:
+      '4':
+        model: minecraft:golden_sword
+      '38':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '1':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        deleted: true
+      '5':
+        deleted: true
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '12':
+        model: minecraft:diamond_axe
+      '18':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '23':
+        model: minecraft:red_banner
+      '21':
+        model: minecraft:pufferfish_bucket
+      '0':
+        deleted: true
+      '26':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        deleted: true
+      '53':
+        deleted: true
+      '35':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        deleted: true
+      '44':
+        deleted: true
+      '49':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '22':
+        model: minecraft:shield
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        deleted: true
+    order:
+    - 38
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 12
+    - 11
+    - 19
+    - 24
+    - 14
+    - 15
+    - 13
+    - 17
+    - 18
+    - 10
+    - 16
+    - 23
+    - 21
+    - 20
+    - 25
+    - 0
+    - 26
+    - 27
+    - 31
+    - 48
+    - 30
+    - 53
+    - 32
+    - 33
+    - 34
+    - 35
+    - 45
+    - 46
+    - 28
+    - 52
+    - 49
+    - 44
+    - 51
+    - 36
+    - 37
+    - 40
+    - 42
+    - 47
+    - 39
+    - 22
+    - 41
+    - 43
+    - 29
+    - 50
+  arena-team-kits:
+    size: 36
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 21
+    - 22
+    - 20
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+  arena-settings-monsters: {size: 54, slots: {}}
+  arena-flash-monsters:
+    size: 54
+    rows: 6
+    slots:
+      '45':
+        sound: click
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+      '46':
+        sound: tab
+      '47':
+        sound: tab
+      '48':
+        sound: tab
+      '49':
+        sound: back
+      '50':
+        sound: click
+      '51':
+        sound: open
+      '52':
+        sound: ready
+      '53':
+        sound: tab
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-monster-gear:
+    size: 54
+    rows: 6
+    slots:
+      '45':
+        sound: click
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+      '49':
+        sound: back
+      '53':
+        sound: tab
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-monster-items:
+    size: 54
+    rows: 6
+    slots:
+      '45':
+        sound: click
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+      '47':
+        sound: tab
+      '49':
+        sound: back
+      '53':
+        sound: click
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-invite-send:
+    size: 54
+    slots:
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '28':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '30':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '31':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '32':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '33':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '34':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '35':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 8
+    - 6
+    - 7
+    - 4
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-invite-receive:
+    size: 54
+    slots:
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '8':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '28':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '30':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '31':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '32':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '33':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '34':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '35':
+        decoration: true
+        model: minecraft:glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '49':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 8
+    - 6
+    - 7
+    - 4
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  free-kit-catalog:
+    size: 54
+    order:
+    - 4
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 51
+    - 52
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 53
+    - 45
+    - 8
+    - 47
+    - 48
+    - 49
+    - 50
+    - 46
+    - 7
+    - 44
+    slots:
+      '0':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '1':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '2':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '3':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '5':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '44':
+        model: minecraft:white_stained_glass_pane
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        deleted: true
+  main:
+    size: 36
+    slots:
+      '20':
+        lore:
+        - '&8- &7选择一名在线玩家'
+        - '&e点击打开 &f玩家列表'
+      '22':
+        model: minecraft:lectern
+        name: '&a队伍 PvP'
+        lore:
+        - '&8- &7红蓝分队或 FFA 自由混战'
+        - '&e点我进入 &3决斗菜单'
+      '24':
+        model: minecraft:zombie_spawn_egg
+        name: '&6怪物对战'
+        lore:
+        - '&7选择装备，配置双方的怪物阵容'
+        - '&e点击选择'
+      '28':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '29':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '30':
+        deleted: true
+      '31':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '32':
+        deleted: true
+      '33':
+        deleted: true
+      '34':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '35':
+        model: minecraft:red_stained_glass_pane
+    order:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 8
+    - 0
+    - 1
+    - 46
+    - 3
+    - 47
+    - 5
+    - 50
+    - 7
+    - 17
+    - 18
+    - 19
+    - 2
+    - 21
+    - 4
+    - 23
+    - 6
+    - 25
+    - 26
+    - 45
+    - 48
+    - 32
+    - 51
+    - 33
+    - 49
+    - 30
+    - 52
+    - 53
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 27
+    - 20
+    - 31
+    - 29
+    - 28
+    - 22
+    - 24
+    - 34
+    - 35
+    rows: 6
+  party-players:
+    size: 54
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+  room:
+    size: 54
+    slots:
+      '45':
+        model: minecraft:lime_stained_glass_pane
+      '53':
+        model: minecraft:red_stained_glass_pane
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  settings:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 32
+    - 33
+    - 39
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 13
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 11
+    - 12
+    - 40
+    - 31
+    - 38
+    - 53
+    - 22
+    - 35
+    - 36
+    - 37
+    - 46
+    - 51
+    - 42
+    - 41
+    - 52
+    - 43
+    - 44
+    - 49
+    - 28
+    - 47
+    - 48
+    - 45
+    - 30
+    - 29
+    - 50
+    - 34
+    slots:
+      '10':
+        model: minecraft:golden_sword
+      '28':
+        model: minecraft:comparator
+      '32':
+        model: minecraft:golden_pickaxe
+      '33':
+        model: minecraft:magma_block
+      '46':
+        deleted: true
+      '51':
+        deleted: true
+      '52':
+        deleted: true
+      '53':
+        deleted: true
+  editor:
+    size: 54
+    slots:
+      '10':
+        model: minecraft:glass_pane
+      '11':
+        model: minecraft:glass_pane
+      '12':
+        model: minecraft:glass_pane
+      '13':
+        model: minecraft:glass_pane
+      '14':
+        model: minecraft:glass_pane
+      '15':
+        model: minecraft:glass_pane
+      '16':
+        model: minecraft:glass_pane
+      '17':
+        model: minecraft:glass_pane
+      '18':
+        model: minecraft:glass_pane
+      '19':
+        model: minecraft:glass_pane
+      '20':
+        model: minecraft:glass_pane
+      '21':
+        model: minecraft:glass_pane
+      '22':
+        model: minecraft:glass_pane
+      '23':
+        model: minecraft:glass_pane
+      '24':
+        model: minecraft:glass_pane
+      '25':
+        model: minecraft:glass_pane
+      '26':
+        model: minecraft:glass_pane
+      '27':
+        model: minecraft:glass_pane
+      '28':
+        model: minecraft:glass_pane
+      '29':
+        model: minecraft:glass_pane
+      '30':
+        model: minecraft:glass_pane
+      '31':
+        model: minecraft:glass_pane
+      '32':
+        sound: click
+        model: minecraft:glass_pane
+      '33':
+        model: minecraft:glass_pane
+      '34':
+        model: minecraft:glass_pane
+      '35':
+        model: minecraft:glass_pane
+      '41':
+        deleted: true
+      '42':
+        deleted: true
+      '43':
+        deleted: true
+      '44':
+        deleted: true
+      '53':
+        model: minecraft:lime_stained_glass_pane
+    order:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+  kit-cart:
+    size: 41
+    slots:
+      '2':
+        material: flint_and_steel
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+        glint: true
+      '19':
+        source: 28
+        lore: []
+        contents:
+          '0':
+            material: tnt_minecart
+            count: 1
+          '1':
+            material: tnt_minecart
+            count: 1
+          '2':
+            material: tnt_minecart
+            count: 1
+          '3':
+            material: tnt_minecart
+            count: 1
+          '4':
+            material: tnt_minecart
+            count: 1
+          '5':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '6':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '7':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '8':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '9':
+            material: tnt_minecart
+            count: 1
+          '10':
+            material: tnt_minecart
+            count: 1
+          '11':
+            material: tnt_minecart
+            count: 1
+          '12':
+            material: tnt_minecart
+            count: 1
+          '13':
+            material: tnt_minecart
+            count: 1
+          '14':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '15':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '16':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '17':
+            material: splash_potion
+            count: 1
+            potion: LONG_FIRE_RESISTANCE
+          '18':
+            material: tnt_minecart
+            count: 1
+          '19':
+            material: tnt_minecart
+            count: 1
+          '20':
+            material: tnt_minecart
+            count: 1
+          '21':
+            material: tnt_minecart
+            count: 1
+          '22':
+            material: tnt_minecart
+            count: 1
+          '23':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '24':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '25':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '26':
+            material: splash_potion
+            count: 1
+            potion: LONG_FIRE_RESISTANCE
+      '24':
+        source: 32
+        lore: []
+      '27':
+        count: 64
+      '28':
+        contents:
+          '0':
+            material: tnt_minecart
+            count: 1
+          '1':
+            material: tnt_minecart
+            count: 1
+          '2':
+            material: tnt_minecart
+            count: 1
+          '3':
+            material: tnt_minecart
+            count: 1
+          '4':
+            material: tnt_minecart
+            count: 1
+          '5':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '6':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '7':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '8':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '9':
+            material: tnt_minecart
+            count: 1
+          '10':
+            material: tnt_minecart
+            count: 1
+          '11':
+            material: tnt_minecart
+            count: 1
+          '12':
+            material: tnt_minecart
+            count: 1
+          '13':
+            material: tnt_minecart
+            count: 1
+          '14':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '15':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '16':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '17':
+            material: splash_potion
+            count: 1
+            potion: LONG_FIRE_RESISTANCE
+          '18':
+            material: tnt_minecart
+            count: 1
+          '19':
+            material: tnt_minecart
+            count: 1
+          '20':
+            material: tnt_minecart
+            count: 1
+          '21':
+            material: tnt_minecart
+            count: 1
+          '22':
+            material: tnt_minecart
+            count: 1
+          '23':
+            material: splash_potion
+            count: 1
+            potion: STRONG_SWIFTNESS
+          '24':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '25':
+            material: splash_potion
+            count: 1
+            potion: STRONG_STRENGTH
+          '26':
+            material: splash_potion
+            count: 1
+            potion: LONG_FIRE_RESISTANCE
+      '33':
+        material: crossbow
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+          piercing: 4
+          quick_charge: 3
+        glint: true
+        charge:
+          material: arrow
+      '36':
+        material: netherite_boots
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+          protection: 4
+          feather_falling: 4
+        glint: true
+      '39':
+        material: netherite_helmet
+        count: 1
+        enchantments:
+          unbreaking: 3
+          mending: 1
+          protection: 4
+        glint: true
+    order:
+    - 0
+    - 2
+    - 1
+    - 3
+    - 4
+    - 6
+    - 7
+    - 24
+    - 33
+    - 27
+    - 28
+    - 5
+    - 17
+    - 12
+    - 13
+    - 14
+    - 29
+    - 26
+    - 18
+    - 19
+    - 20
+    - 25
+    - 21
+    - 22
+    - 23
+    - 8
+    - 16
+    - 10
+    - 9
+    - 11
+    - 15
+    - 30
+    - 31
+    - 32
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+  free-kit-editor:
+    size: 54
+    slots:
+      '4':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '5':
+        source: 17
+        model: minecraft:totem_of_undying
+        name: '&f背包 5 &8· &f不死图腾'
+        lore:
+        - '&e左键选择，点击物品库替换'
+        - '&e右键调整数量和附魔'
+        - '&eShift 点击清空此格'
+        count: 1
+        sound: move
+        inheritLore:
+        - 0
+        - 1
+        - 2
+      '6':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '7':
+        sound: kit
+        model: minecraft:blast_furnace
+        name: '&6物品库'
+      '8':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '27':
+        model: minecraft:glass_pane
+      '28':
+        model: minecraft:glass_pane
+      '29':
+        model: minecraft:glass_pane
+      '30':
+        model: minecraft:glass_pane
+      '31':
+        model: minecraft:glass_pane
+      '32':
+        model: minecraft:glass_pane
+      '33':
+        model: minecraft:glass_pane
+      '34':
+        model: minecraft:glass_pane
+      '35':
+        model: minecraft:glass_pane
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        model: minecraft:yellow_stained_glass_pane
+      '50':
+        model: minecraft:lava_bucket
+      '51':
+        model: minecraft:red_stained_glass_pane
+        name: '&c恢复默认装备'
+      '52':
+        sound: click
+      '53':
+        model: minecraft:lime_stained_glass_pane
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 4
+    - 46
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 49
+    - 50
+    - 48
+    - 51
+    - 52
+    - 7
+    - 47
+    - 53
+  arena-watch:
+    size: 54
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    title: '&8旁观所有对局'
+  arena-flash-preview:
+    size: 54
+    slots:
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '49':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+  maps:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+  item:
+    size: 27
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 11
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 22
+    - 19
+    - 20
+    - 21
+    - 18
+    - 23
+    - 24
+    - 25
+    - 26
+    slots:
+      '19':
+        sound: click
+  kits:
+    size: 54
+    slots:
+      '3':
+        model: minecraft:diamond_axe
+      '5':
+        model: minecraft:splash_potion
+        potion: HEALING
+        potion-color: '#f82423'
+      '6':
+        model: minecraft:potion
+        potion: WATER
+        potion-color: '#000000'
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+  arena-profile:
+    size: 45
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 22
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 8
+    - 16
+    - 18
+    - 19
+    - 20
+    - 21
+    - 17
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    rows: 5
+    slots:
+      '22':
+        name: '&k&8111111'
+        glint: true
+        lore:
+        - '&8- &7点我锤爆这个人'
+      '28':
+        model: minecraft:diamond_sword
+      '31':
+        model: minecraft:bell
+      '34':
+        model: minecraft:cobweb
+  arena-preferences:
+    size: 27
+    rows: 6
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 28
+    - 11
+    - 10
+    - 12
+    - 13
+    - 14
+    - 16
+    - 15
+    - 31
+    - 18
+    - 19
+    - 20
+    - 21
+    - 36
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 9
+    - 29
+    - 30
+    - 17
+    - 32
+    - 33
+    - 34
+    - 35
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 22
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    slots:
+      '37':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '38':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '39':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '40':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '41':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '42':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '43':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '44':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  hotbar-party:
+    size: 9
+    order:
+    - 2
+    - 4
+    - 0
+    - 3
+    - 1
+    - 5
+    - 6
+    - 7
+    - 8
+    slots:
+      '0':
+        model: minecraft:allay_spawn_egg
+      '2':
+        model: minecraft:lectern
+        lore:
+        - '&7右键打开箱子菜单'
+        name: '&3队伍 PvP'
+      '4':
+        lore:
+        - '&7右键打开箱子菜单'
+  box:
+    size: 36
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 31
+    - 28
+    - 29
+    - 30
+    - 27
+    - 32
+    - 33
+    - 34
+    - 35
+    slots:
+      '0':
+        model: minecraft:glass_pane
+      '1':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '2':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '3':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '4':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '5':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '6':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '7':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '8':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '9':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '10':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '11':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '12':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '13':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '14':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '15':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '16':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '17':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '18':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '19':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '20':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '21':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '22':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '23':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '24':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '25':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '26':
+        source: 0
+        model: minecraft:glass_pane
+        name: '&7空格'
+        lore:
+        - '&e点击选择物品'
+        count: 1
+        sound: click
+        inheritLore:
+        - 0
+      '27':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '28':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+        sound: click
+      '29':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '30':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '32':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '33':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '34':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+      '35':
+        model: minecraft:black_stained_glass_pane
+        name: ''
+        decoration: true
+  catalog:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 48
+    - 47
+    - 46
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '48':
+        lore:
+        - '&8- &7输入中文名称或英文 ID'
+      '53':
+        model: minecraft:white_stained_glass_pane
+      '47':
+        sound: click
+  ammo:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        model: minecraft:white_stained_glass_pane
+  admin-kits:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 47
+    - 48
+    - 45
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  admin-kit-categories:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  admin-kits-special:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  ammo-p2:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 49
+    - 46
+    - 45
+    - 48
+    - 47
+    - 50
+    - 51
+    - 52
+    - 53
+    slots:
+      '45':
+        model: minecraft:white_stained_glass_pane
+      '46':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '47':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '48':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '50':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '51':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '52':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+      '53':
+        decoration: true
+        model: minecraft:gray_stained_glass_pane
+        name: ' '
+        lore: []
+        count: 1
+        sound: click
+  arena-match-settings:
+    size: 27
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    slots: {}
+  arena-match-rules:
+    size: 36
+    slots: {}
+  arena-match-maps:
+    size: 54
+    order:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    slots: {}

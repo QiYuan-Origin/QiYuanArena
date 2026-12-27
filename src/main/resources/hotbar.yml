@@ -1,0 +1,60 @@
+config_version: 5
+enabled: true
+lobby:
+  party:
+    sound: tab
+    slot: 1
+    material: TOTEM_OF_UNDYING
+    name: '&a创建队伍'
+    active-name: '&b我的队伍'
+    lore: ['&7邀请好友，组队参加对战', '&e右键切换队伍快捷栏']
+  browse:
+    sound: open
+    slot: 0
+    material: IRON_SPEAR
+    item-model: minecraft:writable_book
+    lunge: 3
+    name: '&b竞技场 &7· 主菜单'
+    lore: ['', '&7选择玩法、查看地图与编辑排布', '', '&e右键 &7打开竞技场']
+  quick:
+    sound: queue
+    slot: 4
+    material: IRON_SWORD
+    name: '&f竞技场 &7· &a匹配对决'
+    lore: ['', '&7选择 Kit 加入匹配，每轮随机换图', '', '&e右键 &7选择套装']
+  create:
+    sound: invite
+    slot: 8
+    material: WRITABLE_BOOK
+    name: '&f竞技场 &7· &e指定对决'
+    lore: ['', '&7邀请一名在线玩家进行对决', '', '&e右键 &7发起对决']
+party:
+  # 保留原逻辑键和槽位，兼容玩家已保存的快捷栏位置。
+  invite: {slot: 0, material: ALLAY_SPAWN_EGG, name: '&b队伍主菜单', lore: ['&7查看队员和队伍操作', '&e右键 &7打开队伍主菜单'], sound: open}
+  pvp: {slot: 2, material: GOLDEN_SWORD, name: '&6队伍 PvP', lore: ['&7右键选择 Kit 并分队'], sound: queue}
+  monsters: {slot: 4, material: ZOMBIE_SPAWN_EGG, name: '&6怪物对战', lore: ['&7右键选择装备和怪物阵容'], sound: kit}
+  leave:
+    slot: 7
+    material: OAK_DOOR
+    name: '&c离开队伍'
+    lore: ['&7右键退队并返回大厅快捷栏']
+    leader-name: '&c解散队伍'
+    leader-lore: ['&7右键解散队伍，所有成员将离队']
+    sound: close
+  back: {slot: 8, material: ARROW, name: '&f返回', lore: ['&7返回大厅快捷栏，保留队伍'], sound: back}
+waiting:
+  ready:
+    slot: 0
+    material: LIME_DYE
+    name: '&a准备比赛'
+    lore: ['', '&7确认当前成员、装备与规则', '', '&e右键 &7准备 / 取消准备']
+  settings:
+    slot: 4
+    material: COMPARATOR
+    name: '&e房间设置'
+    lore: ['', '&7查看地图、装备与对局规则', '', '&e右键 &7查看设置']
+  leave:
+    slot: 8
+    material: OAK_DOOR
+    name: '&c离开房间'
+    lore: ['', '&7返回加入前的状态', '', '&e右键 &7离开房间']

@@ -1,0 +1,945 @@
+config_version: 23
+rogue-chosen: '&f{player} &7选择了 &e{card}'
+pvp-arrow-modes: {VANILLA: '原版动态', LEGACY: '旧版固定', COMPETITIVE: '竞技优化', CUSTOM: '自定义'}
+pvp-arrow-summary:
+  - '&7箭矢显示 {arrowVisuals} &8· &7判定 &f{arrowMode} &8· &7弓 {arrowBow} &7弩 {arrowCrossbow}'
+  - '&7防重复挡箭 {arrowShield} &8· &7反向击退修正 {arrowKb}'
+pvp-arrow-custom: '&7初始 {arrowInitial} 格 &8· &7上限 {arrowMax} 格 &8· &7延迟 {arrowDelay} 刻 &8· &7每刻 +{arrowGrowth} 格'
+monster-watch:
+  prompt: '&7要退出战斗，旁观双方交战吗？不点击将继续参战。 '
+  button: '&c&l[自杀并旁观]'
+  watching: '&7你已淘汰，正在旁观本场对战。&e/leave &7返回大厅。'
+  expired: '&7这条旁观邀请已失效。'
+pvp-invitation: '&b[对战规则]'
+pvp-labels:
+  'on': '&a开启'
+  'off': '&7关闭'
+  vanilla: '&f原版'
+  sync: '&b同步优化'
+  low: '&f低击退'
+  high: '&f高击退'
+  custom: '&e自定义'
+  milliseconds: '&f{value} ms'
+  radius: '&f+{value} 格'
+help-legacy: '&b/quick 1.8 &7选择经典剑斗、UHC、Pot 或 1.8 起床战争，&b/duel <玩家> 1.8 &7发起决斗'
+pvp-legacy:
+  - '&61.8 PvP · 本场对战规则'
+  - '&7剑防砍  {blockHit} &8· &7钓鱼竿伤害 &f{rodDamage} 点'
+  - '&7屏蔽新版攻击音效  {muteModern}'
+  - '&71.8 击退  水平 {kb-horizontal}  垂直 {kb-vertical}  上限 {kb-vertical-limit}'
+  - '&7疾跑追加  水平 {kb-sprint-horizontal}  垂直 {kb-sprint-vertical}'
+  - '&7空中 {kb-air}  原速度保留 {kb-retain}'
+  - '&7鱼竿击退  水平 {kb-rod-horizontal}  垂直 {kb-rod-vertical}'
+  - '&7位置同步  {positions} &8· &7回溯上限 {rewind}'
+  - '&7箭矢校准  {arrows} &8· &7物品同步  {items}'
+pvp-summary:
+  - '&6本场对战规则'
+  - '&7快速水晶 / 重生锚 / 黑曜石  {crystals}'
+  - '&7击退  {mode} &8· &7同步 {kbSync}'
+  - '&7水平 {horizontal}%  垂直 {vertical}%  疾跑 {sprint}%  空中 {air}%'
+  - '&7位置同步  {positions} &8· &7回溯上限 {rewind}'
+  - '&7箭矢校准  {arrows}'
+  - '&7盾牌同步  {shields} &8· &7补偿上限 {shield}'
+  - '&7物品同步  {items} &8· &7图腾保护 {totem}'
+  - '&7珍珠碰撞 {pearl} &8· &7风弹碰撞 {wind}'
+pvp-gameplay:
+  - '&7开局饱食度 &f{startFood}/20 &8· &7合成 {crafting}'
+  - '&7放置方块 {placing} &8· &7挖掘方块 {mining}'
+pvp-momentum: '&7矛锤动量重置  {momentum}'
+player-quit: '&c－ &f{player}'
+help-ping: '&b/ping [玩家] &7查看网络延迟'
+help-common-title: '&b常用命令'
+help-spectate: '&b/spec &7或 &b/spectate [玩家] &7旁观对局，&b/spec inv [玩家] &7查看背包，&b/leave &7退出'
+help-common-more: '&7完整帮助 &b/arena help'
+help-tabtps: '&b/tabtps [on|off] &7切换 Boss 栏的 TPS、MSPT 和延迟显示'
+help-flash: '&b/arena flash [on|off] &7只为自己开启或关闭闪光能力'
+help-ender-chest: '&b/ec &7打开本回合闪光套装的末影箱'
+ender-chest-unavailable: '&7当前没有可以打开的闪光套装末影箱。'
+tabtps-usage: '用法：/tabtps [on|off]'
+flash-mode-usage: '用法：/arena flash [on|off]'
+flash-mode-unavailable: '&7此处不能切换个人闪光能力，请在竞技场大厅或非闪光决斗中使用。'
+flash-mode-enabled: '&a已为你开启个人闪光能力。'
+flash-mode-disabled: '&7已为你关闭个人闪光能力。'
+ping-usage: '用法：/ping [玩家]'
+ping-result: '&f{player} &7的延迟为 &b{ping} ms'
+ping-unavailable: '&7找不到这名在线玩家。'
+quick-usage: '用法：/quick [Kit]'
+arena-duel-usage: '用法：/arena duel sword|spearmace|smp|spear|flash|mace|crystal|cart|bedwars|bedwars-items|legacy|legacy-bedwars|legacy-bedwars-items|rogue|rogue-draft|kakeng'
+duel-rogue-pool: '&7卡池 &f{pool} &8· '
+duel-pit-size: '&7石头尺寸 &f{size} &8· '
+kit-admin-category: '&7肉鸽是分类，请选择抽卡肉鸽。'
+kit-admin-fixed: '&7此玩法使用专属装备，无法删除。'
+leave-usage: '用法：/leave'
+command-in-game: '&7请先用 &e/leave &7离开当前对局。'
+spec-inventory-unavailable: '&7只能查看本场仍在战斗的玩家背包。'
+spectate-usage: '用法：/spectate [玩家]'
+spectate-busy: '&7请先用 &e/leave &7退出当前对局或编辑。'
+spectate-self: '&7无法旁观自己。'
+spectate-unavailable: '&7这名玩家当前没有正在进行的对局。'
+spectate-joined: '&7左键玩家进入其视角，打开背包可实时查看对方装备和物品。&b/spec inv [玩家] &7直接查看，&e/leave &7返回。'
+round-ready:
+  title: '&e&l{seconds}'
+  waiting: '&7挥手同意提前开始  &f{ready}&7/&f{total}'
+  agreed: '&a已同意  &f{ready}&7/&f{total}'
+  spectator: '&7对局即将开始'
+time-prompt: '时间刻（0–23999）'
+time-invalid: '请输入 0 到 23999 的整数，原时间已保留。'
+profile-unavailable: '&7现在无法查看 &f{player} &7的个人资料。'
+spectate-private: '&7本场对局已关闭旁观。'
+duel-private: '&7这名玩家已关闭对决邀请。'
+help-settings: '&b/settings &7调整记分板、Boss 栏、时间和隐私'
+
+kit-admin-saved: '&a已保存 &f{kit} &7的全服默认装备。'
+map-admin-lobby: '&7请先退出对局或地图编辑，再管理地图。'
+map-admin-missing: '&7这张地图已不存在，请重新打开地图管理。'
+kit-admin-lobby: '&7请先退出对局或地图编辑，再管理装备。'
+kit-admin-stale: '&7装备配置已更新，请重新打开编辑器。'
+kit-admin-empty: '&7装备预设不能为空。'
+kit-legacy-no-space: '&71.8 PvP 没有副手，请在装备预设中至少留一个可用的背包格。'
+kit-admin-new: '&7请输入 Kit 编号和可选的显示名，例如 &farcher 弓术'
+kit-admin-taken: '&7这个 Kit 编号已存在或已保留。'
+kit-admin-name: '&7显示名限 1～32 字，不能包含格式符或变量。'
+spectate-arrival: '&b{player} &7正在旁观本场对局 &8· &f{count} &7人旁观'
+spectate-departure: '&b{player} &7离开了旁观 &8· &f{count} &7人旁观'
+spectate-left: '&7已离开旁观。'
+kit-admin-armor: '&7请检查靴子、护腿、胸甲和头盔的位置。'
+queue-active: '&a正在匹配 &8· &f{kits}'
+queue-empty: '&7已取消匹配'
+queue-found: '&a匹配成功 &8· &f{kit}'
+no-permission: '&c你没有使用此功能的权限。'
+players-only: '&c请在游戏中执行。'
+error: '&c{reason}'
+success: '&a{value}'
+reload: '&a配置已重载，缺失的默认文件已补齐。'
+input: '&e请在聊天中输入{value}；输入 cancel 或按潜行取消。'
+input-title: '&e请输入文字'
+input-subtitle: '&f{value} &7· 潜行或 cancel 取消'
+input-cancel: '&7已取消输入。'
+joined: '&a已加入房间 {room}。'
+left: '&7已离开竞技场，原有状态已恢复。'
+match-opponent-left: '&e对手 &f{player} &e已退出比赛。'
+match-teammate-left: '&e队友 &f{player} &e已退出比赛。'
+ready: '&a准备状态已更新。'
+changed: '&e设置或成员已变更，请重新准备。'
+countdown: '&e所有人已准备，{seconds} 秒后开始。'
+round-win: '&e{team} 赢得本回合。'
+draw: '&e本回合平局。'
+match-win: '&6{team} 赢得比赛！'
+match-end: '&e比赛结束，即将返回大厅。'
+eliminated: '&7你已在本回合淘汰，下回合复活。'
+respawn: '&e{seconds} 秒后复活。'
+invite: '&e{player} 邀请你加入房间：&f/arena join {room}'
+party-invite: '&e{player} 邀请你组队：&f/party accept {player}'
+pack-prompt: '&f加载 Arena 战斗信息栏与地图预览'
+pack-fallback: '&e贴图未加载，当前使用文字战斗信息栏。'
+help-player:
+  - '&b/quick sword|flash|mace|crystal|spearmace|cart|spear &7直接匹配，也可用 /quick 打开菜单'
+  - '&b/afk &7从现在开始计算挂机时间，达到设定时长后可领取挂机重锤'
+  - '&b/arena &7打开主菜单'
+  - '&b/leave &7退出当前对局或旁观，在大厅时取消全部匹配'
+  - '&b/spectate [玩家] &7旁观正在进行的对局，也可用 /spec'
+  - '&b/pack &7重新请求战斗栏资源包'
+help-duels:
+  rogue-draft: '&b/quick rogue &7打开肉鸽分类，&b/quick rogue-draft &7直接匹配，&b/duel <玩家> rogue-draft &7发起九胜决斗'
+  kakeng: '&b/quick kakeng &7匹配卡坑，&b/duel <玩家> kakeng &7发起一胜决斗'
+  spearmace: '&b/quick spearmace &7匹配矛锤对决'
+  spear: '&b/quick spear &7匹配长矛对决'
+  cart: '&b/quick cart &7匹配矿车对决'
+  mace: '&b/quick mace &7匹配或创建重锤决斗'
+  crystal: '&b/quick crystal &7匹配或创建水晶坑战'
+help-nick: '&b/nick [玩家原名] <新名字|reset> &8- &7设置显示名和皮肤，支持离线玩家。省略原名时修改自己。'
+nick-usage: '&7用法 &f/nick [玩家原名] <新名字|reset> &8· &7控制台需要填写玩家原名。'
+nick-invalid: '&c名字长度为 1～16 个字符，只能包含文字、数字或下划线。'
+nick-taken: '&f{nick} &c已被其他玩家使用，请换一个名字。'
+nick-none: '&f{player} &7没有设置昵称。'
+nick-set: '&f{player} &7现在显示为 &b{nick}&7。找到对应皮肤后会自动更新。'
+nick-offline: '&7已保存。&f{player} &7下次进入时将显示为 &b{nick}&7。'
+nick-reset: '&7已恢复 &f{player} &7的原名和外观。'
+nick-failed: '&c昵称保存失败，原设置已保留。'
+help-afk: '&b/arena afk <玩家名> &8- &7让大厅玩家进入挂机状态'
+afk-usage: '&7用法 &f/arena afk <玩家名>'
+afk-self-usage: '&7用法 &f/afk'
+afk-self-enabled: '&7挂机计时已开始。再等待 &e{minutes} 分钟&7后，其他玩家才可使用挂机重锤。'
+afk-unavailable: '&c请选择一名在大厅的在线玩家。'
+afk-enabled: '&f{player} &7已进入挂机状态。'
+duo-invalid: '&7请由队长带一位队友进行双人匹配。'
+help-admin:
+  - '&6/arena kit edit [Kit] &7选择或编辑全服默认装备'
+  - '&6/arena reload | setlobby &7重载配置或设置大厅'
+  - '&6/arena map &7预览地图，点击进入编辑'
+  - '&6/arena map create|import|edit|toolkit|exit|publish|unpublish ... &7地图管理'
+  - '&6/arena map import <地图名> <世界文件夹> [NORMAL|NETHER|THE_END] &7导入完整 Java 世界'
+  - '&6/arena kit create|edit|delete <名称> &7管理装备预设'
+  - '&6/arena preset save|delete <名称> &7保存当前房间规则预设'
+
+# 固定提示和变量值的可编辑文案，source 为匹配键，修改 text 即可。
+phrases:
+  spectator-teleport-failed:
+    source: "无法进入观战位置。"
+    text: "无法进入观战位置。"
+  mode-crystal:
+    source: "水晶坑战"
+    text: "水晶坑战"
+  mode-mace:
+    source: "重锤决斗"
+    text: "重锤决斗"
+  duel-no-map:
+    source: "此玩法暂时没有已发布的可用地图。"
+    text: "此玩法暂时没有已发布的可用地图。"
+  duel-map-invalid:
+    source: "这张地图已下架或不适用于当前玩法。"
+    text: "这张地图已下架或不适用于当前玩法。"
+  overworld-admin-size:
+    source: "此尺寸仅向管理员开放。"
+    text: "此尺寸仅向管理员开放。"
+  room-removed:
+    source: "房间已解散，请重新选择。"
+    text: "房间已解散，请重新选择。"
+  room-changed:
+    source: "房间规则已更改，请确认后重新选择。"
+    text: "房间规则已更改，请确认后重新选择。"
+  room-mode-locked:
+    source: "已有其他玩家加入，不能切换对战类型。"
+    text: "已有其他玩家加入，不能切换对战类型。"
+  large-preset-changed:
+    source: "公共规则预设已变更，请房主重新选择地图。"
+    text: "公共规则预设已变更，请房主重新选择地图。"
+  pmapchunkmissing:
+    source: "地图点位所在区块不存在，不会自动生成替代地形。"
+    text: "地图点位所在区块不存在，不会自动生成替代地形。"
+  pbea61c9e5c:
+    source: "观战"
+    text: "观战"
+  pe733bf9bbe:
+    source: "用法：/arena create public|private"
+    text: "用法：/arena create public|private"
+  p9902e0890d:
+    source: "邀请已发送。"
+    text: "邀请已发送。"
+  p1ed1998d57:
+    source: "请先退出房间。"
+    text: "请先退出房间。"
+  p78b55bd0e4:
+    source: "用法：/arena party invite|accept|leave [玩家]"
+    text: "用法：/arena party invite|accept|leave [玩家]"
+  pfdc7e924a5:
+    source: "小队状态已更新。"
+    text: "小队状态已更新。"
+  p1623c70183:
+    source: "大厅必须设置在独立的常驻世界。"
+    text: "大厅必须设置在独立的常驻世界。"
+  p81d2332f3a:
+    source: "大厅位置已保存。"
+    text: "大厅位置已保存。"
+  pab7ca5754a:
+    source: "装备预设已存在。"
+    text: "装备预设已存在。"
+  pca0238b453:
+    source: "装备预设正被房间使用。"
+    text: "装备预设正被房间使用。"
+  pf6aea0ce5e:
+    source: "装备预设已删除。"
+    text: "装备预设已删除。"
+  p6316973553:
+    source: "用法：/arena kit create|edit|delete <名称>"
+    text: "用法：/arena kit create|edit|delete <名称>"
+  p8db0627f5f:
+    source: "用法：/arena preset save|delete <名称>"
+    text: "用法：/arena preset save|delete <名称>"
+  p5d406c5c51:
+    source: "规则预设已保存。"
+    text: "规则预设已保存。"
+  pff1621c51b:
+    source: "未知子命令，请输入 /arena help。"
+    text: "未知子命令，请输入 /arena help。"
+  p4bd4531924:
+    source: "操作未成功，请检查输入。"
+    text: "操作未成功，请检查输入。"
+  pa51d30ba9d:
+    source: "请先创建或加入房间。"
+    text: "请先创建或加入房间。"
+  p49d9b64033:
+    source: "参数不足，请输入 /arena help。"
+    text: "参数不足，请输入 /arena help。"
+  p8bc3859aa5:
+    source: "玩家不在线。"
+    text: "玩家不在线。"
+  p2c927ffa91:
+    source: "世界已加入可编辑地图。"
+    text: "世界已加入可编辑地图。"
+  p8512b0a2db:
+    source: "地图已停止接受新比赛。"
+    text: "地图已停止接受新比赛。"
+  pd18ecdc409:
+    source: "用法：/arena map create|import|edit|toolkit|exit|publish|unpublish"
+    text: "用法：/arena map create|import|edit|toolkit|exit|publish|unpublish"
+  p1c78f6397b:
+    source: "操作未成功。"
+    text: "操作未成功。"
+  p7c344e1acb:
+    source: "请先用 /arena leave 离开竞技场。"
+    text: "请先用 /arena leave 离开竞技场。"
+  p751fe94038:
+    source: "配置读取失败："
+    text: "配置读取失败："
+  pa1420b4ed8:
+    source: "配置格式错误："
+    text: "配置格式错误："
+  pab7b5b801c:
+    source: "队伍上限必须为 2～8，每队人数上限必须为 1～8。"
+    text: "队伍上限必须为 2～8，每队人数上限必须为 1～8。"
+  p574e9c46e8:
+    source: "默认队伍设置超出上限。"
+    text: "默认队伍设置超出上限。"
+  pad3f8e325b:
+    source: "比赛时限与目标必须为正数："
+    text: "比赛时限与目标必须为正数："
+  p83220740bd:
+    source: "主菜单尺寸必须为 27～54 的 9 的倍数。"
+    text: "主菜单尺寸必须为 27～54 的 9 的倍数。"
+  pd13025ed19:
+    source: "主菜单槽位冲突："
+    text: "主菜单槽位冲突："
+  p8545b01afe:
+    source: "设置菜单槽位冲突："
+    text: "设置菜单槽位冲突："
+  p9503478876:
+    source: "名称仅允许 1～32 位英文、数字、下划线和连字符。"
+    text: "名称仅允许 1～32 位英文、数字、下划线和连字符。"
+  p4c32115ab5:
+    source: "房间不存在。"
+    text: "房间不存在。"
+  p4539bd1eaf:
+    source: "请先离开当前房间。"
+    text: "请先离开当前房间。"
+  p883b019ce1:
+    source: "房间数量已达上限。"
+    text: "房间数量已达上限。"
+  p9917bcab9a:
+    source: "目前没有适合的小队空位，可创建房间或稍后再试。"
+    text: "目前没有适合的小队空位，可创建房间或稍后再试。"
+  p6a098b600d:
+    source: "比赛已开始。"
+    text: "比赛已开始。"
+  pc0764c26b9:
+    source: "没有能容纳整个小队的队伍空位。"
+    text: "没有能容纳整个小队的队伍空位。"
+  pd1ac1232b5:
+    source: "小队成员正在房间、编辑地图或等待复活。"
+    text: "小队成员正在房间、编辑地图或等待复活。"
+  p85004d2f89:
+    source: "私人房间需要邀请所有小队成员。"
+    text: "私人房间需要邀请所有小队成员。"
+  pff64986066:
+    source: "本场退出后不能重新参战。"
+    text: "本场退出后不能重新参战。"
+  p6106ed8608:
+    source: "请先设置竞技场大厅。"
+    text: "请先设置竞技场大厅。"
+  p2cd17cb7e8:
+    source: "无法传送到大厅。"
+    text: "无法传送到大厅。"
+  p1da55653ad:
+    source: "当前房间不允许观战。"
+    text: "当前房间不允许观战。"
+  p35406d23d2:
+    source: "请先退出当前房间或编辑。"
+    text: "请先退出当前房间或编辑。"
+  pa8587b67f0:
+    source: "当前无法准备。"
+    text: "当前无法准备。"
+  pea41ad8211:
+    source: "请选择已发布且具备所有队伍出生点、观战点的地图。"
+    text: "请选择已发布且具备所有队伍出生点、观战点的地图。"
+  p112d727f66:
+    source: "请选择服主制作的装备预设。"
+    text: "请选择服主制作的装备预设。"
+  p063ed2b4b1:
+    source: "公共房间需要选择服主发布的规则预设。"
+    text: "公共房间需要选择服主发布的规则预设。"
+  p3b6c63b508:
+    source: "只有房主可以修改。"
+    text: "只有房主可以修改。"
+  p3744e7f5d8:
+    source: "比赛期间无法修改。"
+    text: "比赛期间无法修改。"
+  p63267c9669:
+    source: "公共房间请使用服主预设。"
+    text: "公共房间请使用服主预设。"
+  p5a726080b7:
+    source: "预设不存在。"
+    text: "预设不存在。"
+  pfb14286171:
+    source: "预设队伍设置不合法。"
+    text: "预设队伍设置不合法。"
+  p1a2fb6f5a0:
+    source: "现有成员无法适配该预设，请先调整房间人数。"
+    text: "现有成员无法适配该预设，请先调整房间人数。"
+  peeaa99a4cd:
+    source: "请先选择已发布地图和服主装备预设。"
+    text: "请先选择已发布地图和服主装备预设。"
+  p506c9a1a10:
+    source: "地图副本准备失败，本场已取消。"
+    text: "地图副本准备失败，本场已取消。"
+  pbbe064e3eb:
+    source: "地图已存在。"
+    text: "地图已存在。"
+  p4dc328afb8:
+    source: "无法创建地图世界。"
+    text: "无法创建地图世界。"
+  p9048b6d3e8:
+    source: "请选择已加载的非比赛世界。"
+    text: "请选择已加载的非比赛世界。"
+  pb03593a6cd:
+    source: "该世界已登记为地图。"
+    text: "该世界已登记为地图。"
+  p1963773c19:
+    source: "地图不存在。"
+    text: "地图不存在。"
+  p93dc118e3f:
+    source: "地图世界无法加载。"
+    text: "地图世界无法加载。"
+  p9f1410d7ae:
+    source: "地图正在发布，请稍后再编辑。"
+    text: "地图正在发布，请稍后再编辑。"
+  pa78a939885:
+    source: "工具包只能在地图编辑中获取。"
+    text: "工具包只能在地图编辑中获取。"
+  pbd0b4bbc8f:
+    source: "设置出生点"
+    text: "设置出生点"
+  p9972b492cc:
+    source: "设置观战位置"
+    text: "设置观战位置"
+  p521eb99894:
+    source: "出生点"
+    text: "出生点"
+  p1cdb5317e2:
+    source: "关闭工具包"
+    text: "关闭工具包"
+  p572cf45ba4:
+    source: "返回"
+    text: "返回"
+  p591e3f9be6:
+    source: "请在当前编辑地图内设置。"
+    text: "请在当前编辑地图内设置。"
+  pe8b2e1e013:
+    source: "点位已保存；修改后请重新发布地图。"
+    text: "点位已保存；修改后请重新发布地图。"
+  p16a6bf6d59:
+    source: "你未在地图编辑中。"
+    text: "你未在地图编辑中。"
+  pc6d1dd52c5:
+    source: "地图正在发布。"
+    text: "地图正在发布。"
+  pae3faa2d19:
+    source: "请让所有玩家退出地图编辑世界后再发布。"
+    text: "请让所有玩家退出地图编辑世界后再发布。"
+  pcdddc06eec:
+    source: "至少需要两队出生点。"
+    text: "至少需要两队出生点。"
+  pac60021e80:
+    source: "缺少观战位置。"
+    text: "缺少观战位置。"
+  p11d64493f9:
+    source: "无法保存并卸载模板世界。"
+    text: "无法保存并卸载模板世界。"
+  pf781bc69b9:
+    source: "发布失败，原世界已保存。"
+    text: "发布失败，原世界已保存。"
+  p0f1540bf5b:
+    source: "地图已发布。"
+    text: "地图已发布。"
+  pdb96b58d05:
+    source: "地图点位缺失。"
+    text: "地图点位缺失。"
+  p939cb082fd:
+    source: "菜单行数配置无效。"
+    text: "菜单行数配置无效。"
+  p409c54571d:
+    source: "菜单材质无效："
+    text: "菜单材质无效："
+  p90a15f26f3:
+    source: "菜单槽位越界或重复："
+    text: "菜单槽位越界或重复："
+  p9329ef7f6c:
+    source: "你已不在该房间。"
+    text: "你已不在该房间。"
+  p8bef70b009:
+    source: "已准备"
+    text: "已准备"
+  pd3c3ad57b0:
+    source: "未准备"
+    text: "未准备"
+  p537dd78377:
+    source: "队伍数量"
+    text: "队伍数量"
+  pe7c16393b5:
+    source: "现有成员所在队伍超出范围。"
+    text: "现有成员所在队伍超出范围。"
+  pce048c50d3:
+    source: "每队人数"
+    text: "每队人数"
+  p42e99abd26:
+    source: "现有队伍人数超出范围。"
+    text: "现有队伍人数超出范围。"
+  p1182c5454f:
+    source: "未选择"
+    text: "未选择"
+  pbc96b74d6e:
+    source: "自定义共用装备"
+    text: "自定义共用装备"
+  pdb8531cb1e:
+    source: "获胜回合数"
+    text: "获胜回合数"
+  peede5aa276:
+    source: "时限（秒）"
+    text: "时限（秒）"
+  p0cfae47c66:
+    source: "目标分数"
+    text: "目标分数"
+  p8da97ddda9:
+    source: "开启"
+    text: "开启"
+  p3fd47edce4:
+    source: "关闭"
+    text: "关闭"
+  p986ce963c9:
+    source: "范围为 "
+    text: "范围为 "
+  pf7ba3bc849:
+    source: "装备预设不存在。"
+    text: "装备预设不存在。"
+  p0b7f490eeb:
+    source: "装备预设已保存。"
+    text: "装备预设已保存。"
+  pfb75184da7:
+    source: "装备包含禁止使用的物品。"
+    text: "装备包含禁止使用的物品。"
+  p7e861304cd:
+    source: "物品关键字"
+    text: "物品关键字"
+  p5e29d121dd:
+    source: "数量"
+    text: "数量"
+  pd9cc534120:
+    source: "数量必须为 1～"
+    text: "数量必须为 1～"
+  p8817efb832:
+    source: "你没有使用此功能的权限。"
+    text: "你没有使用此功能的权限。"
+  p49d5a16f2c:
+    source: "请先离开房间再组队。"
+    text: "请先离开房间再组队。"
+  paf4e08e68c:
+    source: "不能邀请自己。"
+    text: "不能邀请自己。"
+  p763ed73ad6:
+    source: "只有队长可以邀请。"
+    text: "只有队长可以邀请。"
+  p4def03680b:
+    source: "没有该玩家的组队邀请。"
+    text: "没有该玩家的组队邀请。"
+  p8db5826113:
+    source: "邀请已失效。"
+    text: "邀请已失效。"
+  p34bbb66bb4:
+    source: "小队已满。"
+    text: "小队已满。"
+  pe16f6d2cfa:
+    source: "请由小队队长加入房间。"
+    text: "请由小队队长加入房间。"
+  p57cf693549:
+    source: "小队成员尚未在线。"
+    text: "小队成员尚未在线。"
+  p26470ff15b:
+    source: "原位置所在世界尚未加载，状态文件已保留。"
+    text: "原位置所在世界尚未加载，状态文件已保留。"
+  pd64fabb612:
+    source: "无法返回原位置，状态文件已保留。"
+    text: "无法返回原位置，状态文件已保留。"
+  p2049430156:
+    source: "恢复记录无法归档"
+    text: "恢复记录无法归档"
+  p3634512b44:
+    source: "回合淘汰"
+    text: "回合淘汰"
+  p9b3636010b:
+    source: "复活计分"
+    text: "复活计分"
+  pa3da76f3d8:
+    source: "等待准备"
+    text: "等待准备"
+  p939561e608:
+    source: "即将开始"
+    text: "即将开始"
+  p889a3923c9:
+    source: "准备地图"
+    text: "准备地图"
+  pfed44cbd3d:
+    source: "对战中"
+    text: "对战中"
+  pc2bf441d3a:
+    source: "恢复地图"
+    text: "恢复地图"
+  p4a8bbf1689:
+    source: "红队"
+    text: "红队"
+  p2eb85fff88:
+    source: "蓝队"
+    text: "蓝队"
+  p819899311c:
+    source: "绿队"
+    text: "绿队"
+  pdd533e8918:
+    source: "黄队"
+    text: "黄队"
+  p53e2bec0c5:
+    source: "紫队"
+    text: "紫队"
+  p58a93bf3d2:
+    source: "青队"
+    text: "青队"
+  p682c8e7d9c:
+    source: "橙队"
+    text: "橙队"
+  p871763ab4f:
+    source: "白队"
+    text: "白队"
+  pe36479bd78:
+    source: "该地图仍有比赛进行，请在对局结束后发布。"
+    text: "该地图仍有比赛进行，请在对局结束后发布。"
+  p9176396974:
+    source: "请输入有效整数。"
+    text: "请输入有效整数。"
+  p1945220e7f:
+    source: "竞技场状态恢复失败，请联系管理员。原状态文件已保留。"
+    text: "竞技场状态恢复失败，请联系管理员。原状态文件已保留。"
+  p621e7db496:
+    source: "房间菜单导航槽位冲突："
+    text: "房间菜单导航槽位冲突："
+  pb6e875efb5:
+    source: "&f观战"
+    text: "&f观战"
+  p9d22ee3c93:
+    source: "快捷栏 "
+    text: "快捷栏 "
+  pf5719f0ed9:
+    source: "背包 "
+    text: "背包 "
+  pee5d390496:
+    source: "靴子"
+    text: "靴子"
+  p0db4f5a0fe:
+    source: "护腿"
+    text: "护腿"
+  pedddeddef7:
+    source: "胸甲"
+    text: "胸甲"
+  p730da70298:
+    source: "头盔"
+    text: "头盔"
+  pc3b453b6f1:
+    source: "副手"
+    text: "副手"
+  p7a295cb416:
+    source: "请等待复活后再进入竞技场或地图编辑。"
+    text: "请等待复活后再进入竞技场或地图编辑。"
+  p36ff1b667b:
+    source: "快捷栏槽位或物品配置无效："
+    text: "快捷栏槽位或物品配置无效："
+  p52bc04317c:
+    source: "快捷栏物品恢复记录无法移除"
+    text: "快捷栏物品恢复记录无法移除"
+
+  p0a5e4ad2bc:
+    source: "不能导入比赛副本世界。"
+    text: "不能导入比赛副本世界。"
+
+  p8d9726212b:
+    source: "世界目录无效：请把含 level.dat 的完整 Java 地图放入服务器世界目录。"
+    text: "世界目录无效：请把含 level.dat 的完整 Java 地图放入服务器世界目录。"
+
+  p6b694f6e68:
+    source: "指定维度与已加载世界不一致。"
+    text: "指定维度与已加载世界不一致。"
+
+  p75e0fb5dc3:
+    source: "地图原世界不存在或目录无效，不会自动生成替代世界。"
+    text: "地图原世界不存在或目录无效，不会自动生成替代世界。"
+
+  p643723a67b:
+    source: "至少需要两队有效出生点，每个点位必须是五个有限数值。"
+    text: "至少需要两队有效出生点，每个点位必须是五个有限数值。"
+
+  p429e6d650f:
+    source: "队伍出生点格式无效。"
+    text: "队伍出生点格式无效。"
+
+  p3b4e40be4c:
+    source: "缺少有效观战位置，每个点位必须是五个有限数值。"
+    text: "缺少有效观战位置，每个点位必须是五个有限数值。"
+
+  pb916b853fa:
+    source: "地图点位超出世界高度或边界。"
+    text: "地图点位超出世界高度或边界。"
+
+  p78b8f23fc6:
+    source: "出生点没有足够站立空间。"
+    text: "出生点没有足够站立空间。"
+
+  pfb63e8991b:
+    source: "出生点脚下没有可站立的碰撞面。"
+    text: "出生点脚下没有可站立的碰撞面。"
+
+  p4022b1fead:
+    source: "出生点接触液体或危险方块。"
+    text: "出生点接触液体或危险方块。"
+
+  p8989720119:
+    source: "用法：/arena map import <地图名> <世界文件夹> [NORMAL|NETHER|THE_END]"
+    text: "用法：/arena map import <地图名> <世界文件夹> [NORMAL|NETHER|THE_END]"
+
+  pdb7194d1d5:
+    source: "地图维度仅支持 NORMAL、NETHER 或 THE_END。"
+    text: "地图维度仅支持 NORMAL、NETHER 或 THE_END。"
+  pd5eb87cbc5:
+    source: "用法：/arena map import <地图名> <世界文件夹> [NORMAL|NETHER|THE_END]"
+    text: "用法：/arena map import <地图名> <世界文件夹> [NORMAL|NETHER|THE_END]"
+  p2556f837bd:
+    source: "地图维度仅支持 NORMAL、NETHER 或 THE_END。"
+    text: "地图维度仅支持 NORMAL、NETHER 或 THE_END。"
+  pd697e0569d:
+    source: "请选择剑斗或闪光决斗。"
+    text: "请选择剑斗或闪光决斗。"
+  pb52c451fc3:
+    source: "一对一决斗请先离开小队。"
+    text: "一对一决斗请先离开小队。"
+  pbdf391dfde:
+    source: "请先由管理员发布具备双方出生点和观战点的地图。"
+    text: "请先由管理员发布具备双方出生点和观战点的地图。"
+  p75a7f3ec99:
+    source: "请先创建剑斗房间。"
+    text: "请先创建剑斗房间。"
+  p6afdd0006e:
+    source: "剑斗装备配置缺失。"
+    text: "剑斗装备配置缺失。"
+  pf5eeb8282f:
+    source: "剑斗装备槽位必须为 0～40。"
+    text: "剑斗装备槽位必须为 0～40。"
+  p728e479711:
+    source: "剑斗装备材质无效："
+    text: "剑斗装备材质无效："
+  pcdff34ca8e:
+    source: "剑斗附魔无效："
+    text: "剑斗附魔无效："
+  p95d70122e8:
+    source: "剑斗附魔等级或物品不匹配："
+    text: "剑斗附魔等级或物品不匹配："
+  p5732a34a23:
+    source: "决斗菜单导航槽位冲突。"
+    text: "决斗菜单导航槽位冲突。"
+  pecf4a3eb21:
+    source: "闪光装备方案不存在。"
+    text: "闪光装备方案不存在。"
+  pdd5c61e474:
+    source: "物品数量不足。"
+    text: "物品数量不足。"
+  p9d64ec8691:
+    source: "矛的基础伤害 + 矛的动能伤害"
+    text: "矛的基础伤害 + 矛的动能伤害"
+  p925617cbc6:
+    source: "你没有使用此决斗模式的权限。"
+    text: "你没有使用此决斗模式的权限。"
+  p2fced43b1d:
+    source: "决斗需要两队，每队一人。"
+    text: "决斗需要两队，每队一人。"
+  pcecf86f156:
+    source: "请选择有效的闪光装备。"
+    text: "请选择有效的闪光装备。"
+  p3b51a40212:
+    source: "决斗预设需要两队，每队一人。"
+    text: "决斗预设需要两队，每队一人。"
+  p2cd0f3be87:
+    source: "取消"
+    text: "取消"
+  pbdb27e4df2:
+    source: "&c关闭"
+    text: "&c关闭"
+  ped8ce71016:
+    source: "不能导入比赛副本世界。"
+    text: "不能导入比赛副本世界。"
+  pf9357a9e2f:
+    source: "世界目录无效：请把含 level.dat 的完整 Java 地图放入服务器世界目录。"
+    text: "世界目录无效：请把含 level.dat 的完整 Java 地图放入服务器世界目录。"
+  p9d8a477a7d:
+    source: "指定维度与已加载世界不一致。"
+    text: "指定维度与已加载世界不一致。"
+  pe6ba493c08:
+    source: "地图原世界不存在或目录无效，不会自动生成替代世界。"
+    text: "地图原世界不存在或目录无效，不会自动生成替代世界。"
+  p00a2386a37:
+    source: "至少需要两队有效出生点，每个点位必须是五个有限数值。"
+    text: "至少需要两队有效出生点，每个点位必须是五个有限数值。"
+  p797455fda3:
+    source: "队伍出生点格式无效。"
+    text: "队伍出生点格式无效。"
+  p770f144d4f:
+    source: "缺少有效观战位置，每个点位必须是五个有限数值。"
+    text: "缺少有效观战位置，每个点位必须是五个有限数值。"
+  pec4f187561:
+    source: "地图点位超出世界高度或边界。"
+    text: "地图点位超出世界高度或边界。"
+  pef2a6d6057:
+    source: "地图点位所在区块不存在，不会自动生成替代地形。"
+    text: "地图点位所在区块不存在，不会自动生成替代地形。"
+  p4861bf4e8a:
+    source: "出生点没有足够站立空间。"
+    text: "出生点没有足够站立空间。"
+  p3c4ce78401:
+    source: "出生点脚下没有可站立的碰撞面。"
+    text: "出生点脚下没有可站立的碰撞面。"
+  p3b13f341c0:
+    source: "出生点接触液体或危险方块。"
+    text: "出生点接触液体或危险方块。"
+  pb4925a6f57:
+    source: "请在闪光决斗的准备阶段选择装备。"
+    text: "请在闪光决斗的准备阶段选择装备。"
+  pfcff983adc:
+    source: "自定义竞技场"
+    text: "自定义竞技场"
+  p2493981028:
+    source: "剑斗"
+    text: "剑斗"
+  pd2788252ba:
+    source: "闪光决斗"
+    text: "闪光决斗"
+  paf42babc2e:
+    source: "队伍不存在。"
+    text: "队伍不存在。"
+  p64b6c3f286:
+    source: "该队伍已满。"
+    text: "该队伍已满。"
+  p2fb0a12f58:
+    source: "决斗设置槽位冲突："
+    text: "决斗设置槽位冲突："
+flow-queued: '&e正在匹配 {kit} &7· {map}，使用 &f/leave &7取消。'
+flow-cancelled: '&e本场匹配已取消，已恢复入场前的状态。'
+flow-end: '&a比赛结束，正在返回大厅。'
+help-challenge: '&b/duel <玩家> [Kit] [先赢局数] &7选择装备后确认发送 Duel，&b/duel <玩家> settings &7调整规则'
+help-challenge-answer: '&b/duel accept | deny | cancel &7同意、拒绝或撤回对决'
+duel-usage: '用法：/duel <玩家> [Kit] [先赢局数]、/duel <玩家> settings 或 /duel accept|deny|cancel'
+duel-editing: '请等双方完成编辑并退出菜单，再发起或接受对决。'
+duel-unavailable: '这名玩家无法接受对决，请确认名字或稍后重试。'
+duel-invalid: '这条对决申请已失效，请查看最新的邀请。'
+duel-sent: '&7已向 &f{player} &7发起对决 &8· &f{kit} &8· {rounds} &8· &f{map} &8· &7{gear} &8· &7{splash} &8· &7{bounce} &8· &e{seconds} 秒 '
+duel-received: '&f{player} &7邀请你对决 &8· &f{kit} &8· {rounds} &8· &f{map} &8· &7{gear} &8· &7{splash} &8· &7{bounce} &8· &e{seconds} 秒 '
+duel-rounds-input: '先赢局数（1～99）'
+duel-rounds-invalid: '请输入 1～99 之间的整数。'
+duel-rounds: '&7先赢 &e{wins} &7局'
+duel-rounds-auto: '跟随 Kit'
+tabtps-enabled: '&7性能栏已 &a开启'
+tabtps-disabled: '&7性能栏已 &c关闭'
+tabtps-hidden: '&7性能栏已开启，当前 Boss 栏已隐藏，可在 &b/settings &7中调整。'
+duel-standard: '标准配装'
+duel-free: '各自的自由配装'
+duel-accept: '&a&l[同意]'
+duel-deny: '&c[拒绝]'
+duel-cancel: '&c[撤回]'
+duel-denied: '&7你已拒绝这场对决。'
+flow-invite: '&e{player} &7邀请你参加 &b{mode}&7，30 秒内使用 &f/requests &7查看。'
+flow-expired: '&7来自 &f{player} &7的邀请已过期。'
+flow-expired-sent: '&7你发给 &f{player} &7的邀请已过期。'
+flow-withdraw: '&7邀请已撤回。'
+flow-declined: '&7对方拒绝了邀请。'
+flow-party: '&a已与 {player} 组队。'
+help-lobby:
+  - '&b/layout &7调整个人 Kit 位置'
+  - '&b/challenge [玩家] &7指定对决'
+  - '&b/requests &7查看收到的邀请'
+duel-splash-on: '&7开局喷药 &a开'
+duel-splash-off: '&7开局喷药 &c关'
+duel-bounce-on: '&7珍珠反弹 &a开'
+duel-bounce-off: '&7珍珠反弹 &c关'
+help-requests-answer: '&b/requests accept | deny | cancel [玩家] &7同意、拒绝或撤回申请'
+party-usage: '&7使用 &f/party help &7查看队伍命令。'
+help-party: '&b/party &7打开队伍菜单 · &b/party help &7查看队伍命令'
+help-party-commands:
+  - '&b/party &7打开队伍菜单'
+  - '&b/party create &7创建队伍 · &b/party list &7查看成员及身份'
+  - '&b/party invite <玩家> &7队长和队管理员可邀请'
+  - '&b/party accept|deny|cancel [玩家] &7处理邀请'
+  - '&b/party promote|demote <玩家> &7队长任命或撤销队管理员'
+  - '&b/party kick <玩家> &7移出成员 · 队管理员可移出普通队员'
+  - '&b/party leave &7离开队伍 · 队长退出时解散队伍'
+  - '&b/partychat [消息] &7切换队聊或向队友发送一条消息'
+  - '&b/party chat [消息] &7同样可使用队聊'
+party-create-unavailable: '&c请先离开当前队伍或房间。'
+party-room: '&c请先离开房间再组队。'
+party-invite-self: '&c不能邀请自己。'
+party-invite-permission: '&c只有队长和队管理员可以邀请玩家。'
+party-captain-only: '&c请由队长执行此操作。'
+party-target-grouped: '&c该玩家已在队伍中。'
+party-pair-unavailable: '&c队伍最多可有两名成员参与此玩法。'
+party-full: '&c队伍已满。'
+party-not-joined: '&c你当前没有加入队伍。'
+party-assign-permission: '&c只有队长可以任免其他队员的身份。'
+party-already-admin: '&e该玩家已是队管理员。'
+party-already-member: '&e该玩家已是普通队员。'
+party-kick-permission: '&c你无法将该玩家移出队伍。'
+party-promoted: '&a{player} 已成为队管理员。'
+party-demoted: '&e{player} 已成为普通队员。'
+party-disbanded: '&e队长 {player} 已离开，队伍已解散。'
+party-kicked: '&e{player} 已被移出队伍。'
+party-kicked-self: '&e你已被移出队伍。'
+party-left: '&e{player} 已离开队伍。'
+party-left-self: '&a你已离开队伍。'
+party-list: '&7队伍成员 &8· &f{count} 人'
+party-list-entry: '{role} &8· &f{player}'
+request-usage: '用法：/requests [accept|deny|cancel] [玩家]'
+request-empty: '目前没有待处理的申请。'
+request-busy: '玩家正忙，请稍后再试。'
+request-editing: '请等双方完成编辑并退出菜单，再发起或接受申请。'
+request-team-changed: '队伍成员已改变，请重新邀请。'
+request-invalid: '这条申请已失效，请查看最新的邀请。'
+request-denied: '&7你已拒绝这条申请。'
+request-ambiguous: '你发出了多条申请，请点击对应的聊天按钮。'
+party-received: '&f{player} &7邀请你加入队伍 &8· &e{seconds} 秒 '
+party-sent: '&7已邀请 &f{player} &7加入队伍 &8· &e{seconds} 秒 '
+ready-received: '&f{player} &7请你确认准备 &8· &f{mode} &8· &f{kit} &8· &f{map} &8· &e{seconds} 秒 '
+ready-sent: '&7已请 &f{player} &7确认准备 &8· &f{mode} &8· &f{kit} &8· &f{map} &8· &e{seconds} 秒 '
+room-received: '&f{player} &7邀请你加入房间 &f{room} &8· &7需 {count} 人同意 &8· &e{seconds} 秒 '
+room-sent: '&7已邀请 &f{player} &7加入房间 &f{room} &8· &7需 {count} 人同意 &8· &e{seconds} 秒 '
+room-voted: '&a你已同意，正在等待其他队员。 '
+player-join: '&a＋ &f{player}'
+player-chat: '&f{player} &7: &f{message}'
+party-chat-format: '&8[&b队伍&8] &f{player} &7: &f{message}'
+party-chat-on: '&7已切换到&b队伍聊天&7。再次输入 &f/partychat &7返回公共聊天。'
+party-chat-off: '&7已切换到公共聊天。'
+party-chat-missing: '&7你还没有加入队伍。'
+party-start-hint: '&7队长点击开始即可进入对局。'
+timeout-draw: '&e本回合已进行 {time}，达到时限，本场平局。'
+round-intro:
+  header: '&7第 &e{round} &7回合'
+  versus: ' &7vs '
+  member-separator: ' &8· '
+  score-separator: ' &7: '
+  score: '&8▏ &7当前比分  {scores}'
+  wins: '&7先赢 &e{wins} &7局'
+  kit: '&8▏ &7装备  &e{kit}'
+  map: '&8▏ &7地图  &e{map}'
+  custom: '自定义配装'
+  individual: '{kit} · 自由配装'
+round-report:
+  header: '&7第 &e{round} &7回合结束'
+  player: '&8▏ {player} &8· &7血量 &c{health}❤{items}'
+  totems: ' &8· &7剩余图腾 &e{count}'
+  tnt-minecarts: ' &8· &7剩余 TNT 矿车 &e{count}'
+death-feed:
+  kill: '{killer} &7击杀了 {victim}'
+  death: '{victim} &7死亡了'
+
+bedwars:
+  eliminated: '&c你的床已被破坏，本回合已淘汰。'
+  broken: '&e{player} &7摧毁了{team}&7的床，该队无法再重生。'
+  own-bed: '&c不能破坏自己队伍的床。'

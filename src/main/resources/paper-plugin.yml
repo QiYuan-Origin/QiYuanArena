@@ -1,0 +1,81 @@
+name: Arena
+version: '1.0.0'
+main: cn.qiyuan.arena.ArenaPlugin
+api-version: '1.21.11'
+description: 多队休闲竞技场
+authors: [QiYuan]
+bootstrapper: cn.qiyuan.arena.ArenaBootstrap
+dependencies:
+  server:
+    PlaceholderAPI: {load: BEFORE, required: false, join-classpath: true}
+    LuckPerms: {load: BEFORE, required: false, join-classpath: false}
+    SkinsRestorer: {load: BEFORE, required: false, join-classpath: true}
+permissions:
+  arena.ping:
+    default: true
+  arena.tabtps:
+    description: 所有玩家可开关自己的 TPS、MSPT 和延迟显示
+    default: true
+  arena.settings:
+    default: true
+  arena.use:
+    default: true
+  arena.create:
+    default: true
+  arena.spectate:
+    default: true
+  arena.nick:
+    description: 为自己或指定在线、离线玩家设置及还原昵称和外观
+    default: op
+  arena.admin:
+    children:
+      arena.nick: true
+    description: 竞技场管理权限
+    default: op
+  arena.flash:
+    default: op
+
+  arena.duel.sword:
+    default: true
+  arena.duel.rogue-draft:
+    description: 参加抽卡肉鸽匹配、指定决斗和队伍决斗
+    default: true
+  arena.duel.kakeng:
+    description: 参加卡坑匹配、指定决斗和队伍决斗
+    default: true
+  arena.duel.bedwars:
+    description: 参加高版本普通起床战争
+    default: true
+  arena.duel.bedwars-items:
+    description: 参加高版本道具起床战争
+    default: true
+  arena.duel.legacy:
+    default: true
+    description: 允许参加 1.8 PvP 匹配、指定决斗与队伍决斗
+  arena.duel.flash:
+    default: true
+  arena.duel.spearmace:
+    default: true
+  arena.duel.custom:
+    description: 允许使用管理员发布的自定义对战装备
+    default: true
+  arena.duel.spear:
+    default: true
+  arena.duel.cart:
+    default: true
+  arena.duel.mace:
+    default: true
+  arena.duel.crystal:
+    default: true
+  arena.duel.axe:
+    default: true
+  arena.duel.uhc:
+    default: true
+  arena.duel.pot:
+    default: true
+  arena.duel.neth:
+    default: true
+  arena.duel.smp:
+    default: true
+  arena.duel.team:
+    default: true

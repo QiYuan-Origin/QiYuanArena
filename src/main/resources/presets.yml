@@ -1,0 +1,411 @@
+config_version: 5
+# 每个预设使用独立的比赛副本。只有水晶坑战允许挖掘、放置和爆炸破坏。
+presets:
+  team_r06:
+    display-name: '双人组队 · 天际环场'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r06
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r09:
+    display-name: '双人组队 · 珍珠浅湾'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r09
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r10:
+    display-name: '双人组队 · 海龙沉骸'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r10
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r11:
+    display-name: '双人组队 · 落日盐港'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r11
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r12:
+    display-name: '双人组队 · 北海冰舟'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r12
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r13:
+    display-name: '双人组队 · 巨帆集市'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r13
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r14:
+    display-name: '双人组队 · 潮汐水车'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r14
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r15:
+    display-name: '双人组队 · 赤沙海盗湾'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r15
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r16:
+    display-name: '双人组队 · 浮云飞艇坞'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r16
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r17:
+    display-name: '双人组队 · 红树河港'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r17
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r19:
+    display-name: '双人组队 · 月蚀天台'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r19
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r21:
+    display-name: '双人组队 · 水镜月宫'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r21
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r23:
+    display-name: '双人组队 · 沙海星盘'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r23
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r25:
+    display-name: '双人组队 · 天琴神殿'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r25
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r26:
+    display-name: '双人组队 · 星陨深谷'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r26
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r28:
+    display-name: '双人组队 · 长夜极光'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r28
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r30:
+    display-name: '双人组队 · 日冕花园'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r30
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r31:
+    display-name: '双人组队 · 绯红千鸟居'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r31
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r34:
+    display-name: '双人组队 · 浪花鲸歌'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r34
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r36:
+    display-name: '双人组队 · 竹影道场'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r36
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r39:
+    display-name: '双人组队 · 藤花飞瀑'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r39
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r40:
+    display-name: '双人组队 · 将军黑城'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r40
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r44:
+    display-name: '双人组队 · 浮空电站'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r44
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r47:
+    display-name: '双人组队 · 轨道电梯'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r47
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r48:
+    display-name: '双人组队 · 量子方舟'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r48
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  team_r54:
+    display-name: '双人组队 · 光棱雪山'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 2
+    map: r54
+    kit: team
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  mace_m01:
+    display-name: '重锤对决 · 风车高原'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: m01
+    kit: mace
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  mace_m02:
+    display-name: '重锤对决 · 云顶起降坪'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: m02
+    kit: mace
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  mace_m03:
+    display-name: '重锤对决 · 丹枫武场'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: m03
+    kit: mace
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  mace_m04:
+    display-name: '重锤对决 · 赤峡矿场'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: m04
+    kit: mace
+    rounds: 3
+    round-seconds: 1800
+    build: false
+    friendly-fire: false
+  crystal_c01:
+    display-name: '水晶坑战 · 末地群岛'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: c01
+    kit: crystal
+    rounds: 1
+    round-seconds: 1800
+    build: true
+    friendly-fire: false
+  crystal_c02:
+    display-name: '水晶坑战 · 玄武岩熔谷'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: c02
+    kit: crystal
+    rounds: 1
+    round-seconds: 1800
+    build: true
+    friendly-fire: false
+  crystal_c03:
+    display-name: '水晶坑战 · 海晶神殿'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: c03
+    kit: crystal
+    rounds: 1
+    round-seconds: 1800
+    build: true
+    friendly-fire: false
+  crystal_c04:
+    display-name: '水晶坑战 · 云杉山谷'
+    duel: CUSTOM
+    mode: ELIMINATION
+    teams: 2
+    team-size: 1
+    map: c04
+    kit: crystal
+    rounds: 1
+    round-seconds: 1800
+    build: true
+    friendly-fire: false

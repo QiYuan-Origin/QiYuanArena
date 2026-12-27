@@ -1,0 +1,216 @@
+config_version: 4
+titles:
+  editor: '&0原版 · 自由配装{state}'
+  catalog: '&0选择物品 · {slot} · {page}/{pages}'
+  reset: '&0恢复默认装备？'
+  leave: '&0保存本次修改？'
+default-name: '原版 · 自由配装'
+dirty: ' *'
+slots:
+  hotbar: '快捷栏 {index}'
+  bag: '背包 {index}'
+  36: '靴子'
+  37: '护腿'
+  38: '胸甲'
+  39: '头盔'
+  40: '副手'
+dialog:
+  title: '&d原版配装 · 单件设置'
+  summary: '&7{slot} · 单格上限 {max} · 整套总量不限'
+  amount: '数量'
+  none: '无'
+  fixed: '&7这件物品只有一种数量，也没有可选附魔。'
+  apply: '&a应用到草稿'
+  back: '返回'
+  invalid: '这件物品的数量或附魔无效，请重新设置。'
+  conflict: '&c以下附魔不能同时生效，请取消其中一项。'
+messages:
+  rename: '方案名称（1～22 个字）'
+  search: '物品关键词（中文或英文）'
+  bad-name: '请填写 1～22 个字的方案名称。'
+  bad-search: '请输入不超过 32 个字的物品关键词。'
+  bad-slot: '护甲槽只能放入对应装备。'
+  bad-kit: '装备内容无效，请检查对应物品或恢复默认装备。'
+  empty: '请至少保留一件装备。'
+  saved: '自由配装已保存，可用于原版指定对决。'
+  failed: '保存失败，草稿已保留，请稍后重试。'
+  recovered: '未能读取自由配装，已暂时使用默认装备。'
+  clean: '&7已保存'
+  dirty: '&e有未保存的修改'
+# 物品库按原版物品创建，支持名字、原版 ID 及下方简称搜索。
+# 原版配方和服主可添加的状态效果分别配置。四种载体共用此表。
+brewing:
+  forms:
+    POTION: 普通药水
+    SPLASH_POTION: 喷溅药水
+    LINGERING_POTION: 滞留药水
+    TIPPED_ARROW: 药箭
+  bottles:
+    GLASS_BOTTLE: 玻璃瓶
+    HONEY_BOTTLE: 蜂蜜瓶
+    DRAGON_BREATH: 龙息
+    OMINOUS_BOTTLE: 不祥之瓶
+    SPECTRAL_ARROW: 光灵箭
+  types:
+    WATER: 水
+    AWKWARD: 粗制
+    THICK: 浓稠
+    MUNDANE: 平凡
+    HEALING: 治疗
+    STRONG_HEALING: 治疗 II
+    HARMING: 伤害
+    STRONG_HARMING: 伤害 II
+    REGENERATION: 再生
+    LONG_REGENERATION: 长效再生
+    STRONG_REGENERATION: 再生 II
+    STRENGTH: 力量
+    LONG_STRENGTH: 长效力量
+    STRONG_STRENGTH: 力量 II
+    SWIFTNESS: 迅捷
+    LONG_SWIFTNESS: 长效迅捷
+    STRONG_SWIFTNESS: 迅捷 II
+    SLOWNESS: 迟缓
+    LONG_SLOWNESS: 长效迟缓
+    STRONG_SLOWNESS: 迟缓 IV
+    LEAPING: 跳跃
+    LONG_LEAPING: 长效跳跃
+    STRONG_LEAPING: 跳跃 II
+    FIRE_RESISTANCE: 抗火
+    LONG_FIRE_RESISTANCE: 长效抗火
+    NIGHT_VISION: 夜视
+    LONG_NIGHT_VISION: 长效夜视
+    INVISIBILITY: 隐身
+    LONG_INVISIBILITY: 长效隐身
+    WATER_BREATHING: 水下呼吸
+    LONG_WATER_BREATHING: 长效水下呼吸
+    SLOW_FALLING: 缓降
+    LONG_SLOW_FALLING: 长效缓降
+    POISON: 剧毒
+    LONG_POISON: 长效剧毒
+    STRONG_POISON: 剧毒 II
+    WEAKNESS: 虚弱
+    LONG_WEAKNESS: 长效虚弱
+    TURTLE_MASTER: 神龟之力
+    LONG_TURTLE_MASTER: 长效神龟之力
+    STRONG_TURTLE_MASTER: 强化神龟之力
+    LUCK: 幸运
+    WIND_CHARGED: 蓄风
+    WEAVING: 盘丝
+    OOZING: 渗浆
+    INFESTED: 虫蚀
+  effects:
+    speed: 速度
+    slowness: 缓慢
+    haste: 急迫
+    mining_fatigue: 挖掘疲劳
+    strength: 力量
+    instant_health: 瞬间治疗
+    instant_damage: 瞬间伤害
+    jump_boost: 跳跃提升
+    nausea: 反胃
+    regeneration: 生命恢复
+    resistance: 抗性提升
+    fire_resistance: 抗火
+    water_breathing: 水下呼吸
+    invisibility: 隐身
+    blindness: 失明
+    night_vision: 夜视
+    hunger: 饥饿
+    weakness: 虚弱
+    poison: 中毒
+    wither: 凋零
+    health_boost: 生命提升
+    absorption: 伤害吸收
+    saturation: 饱和
+    glowing: 发光
+    levitation: 飘浮
+    luck: 幸运
+    unluck: 霉运
+    slow_falling: 缓降
+    conduit_power: 潮涌能量
+    dolphins_grace: 海豚的恩惠
+    bad_omen: 不祥之兆
+    hero_of_the_village: 村庄英雄
+    darkness: 黑暗
+    trial_omen: 试炼之兆
+    raid_omen: 袭击之兆
+    wind_charged: 蓄风
+    weaving: 盘丝
+    oozing: 渗浆
+    infested: 虫蚀
+    breath_of_the_nautilus: 鹦鹉螺之息
+categories: ['全部', '武器', '防具', '战术', '补给']
+catalog:
+  sword: [1, NETHERITE_SWORD, '下界合金剑']
+  axe: [1, NETHERITE_AXE, '下界合金斧']
+  mace: [1, MACE, '重锤']
+  spear: [1, NETHERITE_SPEAR, '下界合金矛']
+  bow: [1, BOW, '弓']
+  crossbow: [1, CROSSBOW, '弩']
+  trident: [1, TRIDENT, '三叉戟']
+  pick: [1, NETHERITE_PICKAXE, '下界合金镐']
+  shovel: [1, NETHERITE_SHOVEL, '下界合金锹']
+  shield: [2, SHIELD, '盾牌']
+  totem: [2, TOTEM_OF_UNDYING, '不死图腾']
+  elytra: [2, ELYTRA, '鞘翅']
+  helm: [2, NETHERITE_HELMET, '下界合金头盔']
+  chest: [2, NETHERITE_CHESTPLATE, '下界合金胸甲']
+  legs: [2, NETHERITE_LEGGINGS, '下界合金护腿']
+  boots: [2, NETHERITE_BOOTS, '下界合金靴子']
+  pearl: [3, ENDER_PEARL, '末影珍珠']
+  crystal: [3, END_CRYSTAL, '末地水晶']
+  anchor: [3, RESPAWN_ANCHOR, '重生锚']
+  obsidian: [3, OBSIDIAN, '黑曜石']
+  glowstone: [3, GLOWSTONE, '萤石']
+  gapple: [4, GOLDEN_APPLE, '金苹果']
+  egapple: [4, ENCHANTED_GOLDEN_APPLE, '附魔金苹果']
+  carrot: [4, GOLDEN_CARROT, '金胡萝卜']
+  xp: [3, EXPERIENCE_BOTTLE, '附魔之瓶']
+  wind: [3, WIND_CHARGE, '风弹']
+  rocket: [3, FIREWORK_ROCKET, '烟花火箭']
+  water: [3, WATER_BUCKET, '水桶']
+  lava: [3, LAVA_BUCKET, '熔岩桶']
+  web: [3, COBWEB, '蜘蛛网']
+  arrow: [3, ARROW, '箭']
+  heal: [4, SPLASH_POTION, '喷溅型治疗药水 II', STRONG_HEALING]
+  speed: [4, POTION, '迅捷药水 II', STRONG_SWIFTNESS]
+  strength: [4, POTION, '力量药水 II', STRONG_STRENGTH]
+  fire: [4, POTION, '抗火药水', LONG_FIRE_RESISTANCE]
+  blocks: [3, COBBLESTONE, '圆石']
+  steak: [4, COOKED_BEEF, '牛排']
+  rod: [1, FISHING_ROD, '钓鱼竿']
+  snow: [3, SNOWBALL, '雪球']
+texts:
+  empty: '空'
+  item: '&f{slot} &8· &f{item}'
+  selected: '&a✔ {slot} &8· &f{item}'
+  item-lore: ['&e左键选择，点击物品库替换', '&e右键调整数量和附魔', '&eShift 点击清空此格']
+  empty-lore: ['&e点击选择物品']
+  moving-lore: ['&e点击与 {source} 交换或移动到此格']
+  cancel-lore: ['&e点击取消换位']
+  choice: '&f{item}'
+  choice-lore: ['&7目标格：&f{slot}', '&e点击放入 {amount} 个']
+  selected-lore: ['&7当前装备：&f{slot}', '&e点击调整数量和附魔']
+buttons:
+  empty: {material: GRAY_STAINED_GLASS_PANE, name: '&7{slot} · 空'}
+  catalog: {material: CHEST, name: '&b物品库', lore: ['&7当前选择：&f{slot}', '&7整套总量不限，单格遵循原版堆叠', '&e点击选择要放入的物品']}
+  move: {material: FEATHER, name: '&f移动或交换物品', lore: ['&7当前选择：&f{slot}', '&e点击后再选择目标格']}
+  cancel-move: {material: FEATHER, name: '&e取消换位', lore: ['&7正在移动：&f{slot}', '&e点击取消，或按 Esc']}
+  settings: {material: ENCHANTED_BOOK, name: '&d单件物品设置', lore: ['&7当前选择：&f{slot}', '&e编辑物品数量和附魔']}
+  clear: {material: LAVA_BUCKET, name: '&c垃圾桶', lore: ['&7当前选择：&f{slot}', '', '&e点击移除选中的物品', '&7可用「撤销上一步」找回']}
+  clear-empty: {material: LAVA_BUCKET, name: '&c垃圾桶', lore: ['&7{slot} 为空', '&7先选择要移除的物品']}
+  back: {material: ARROW, name: '&f返回'}
+  undo: {material: CLOCK, name: '&e撤销上一步', lore: ['&7还能撤销 {count} 次']}
+  name: {material: NAME_TAG, name: '&f{name}', lore: ['&7已使用 {used} / 41 格', '&e点击修改方案名称']}
+  restore: {material: WRITABLE_BOOK, name: '&e恢复默认装备', lore: ['&7保留当前方案名称', '&e点击确认恢复']}
+  save: {material: EMERALD, name: '&a保存方案', lore: ['&f{name}', '{state}', '&7仅用于原版指定对决 · 整套总量不限']}
+  filter: {material: COMPARATOR, name: '&f物品分类 · &b{category}', lore: ['&7{choices}', '&e左键下一类，右键上一类']}
+  search: {material: SPYGLASS, name: '&e搜索物品', lore: ['&7关键词：&f{query}', '&7当前匹配 {count} 件', '&e左键搜索，右键清除']}
+  no-results: {material: BARRIER, name: '&c没有匹配的物品', lore: ['&7当前目标：&f{slot}', '&e点击清除搜索与分类']}
+  previous: {material: WHITE_STAINED_GLASS_PANE, name: '&f上一页'}
+  next: {material: WHITE_STAINED_GLASS_PANE, name: '&f下一页'}
+  save-exit: {material: LIME_DYE, name: '&a保存并返回'}
+  discard: {material: RED_DYE, name: '&c放弃修改', lore: ['&7保留上次保存的装备']}
+  reset: {material: LIME_DYE, name: '&a恢复默认装备', lore: ['&7只还原 41 格装备，保留方案名称', '&7本次操作可撤销']}
+  cancel: {material: RED_DYE, name: '&c取消'}
+  continue: {material: ARROW, name: '&f继续编辑'}

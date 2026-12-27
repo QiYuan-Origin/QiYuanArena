@@ -1,0 +1,66 @@
+config_version: 8
+# 箱子中的预览不会写入玩家背包。上排为头盔、胸甲、护腿、靴子和副手，
+# 接下来三行为背包，倒数第二行为快捷栏，底行为本套方案的操作按钮。
+titles:
+  edit: '&8{kit} · 仅调整位置'
+  choose: '&8选择要调整的 Kit'
+  unsaved: '&8{kit} · 有未保存的修改'
+  reset: '&8{kit} · 恢复默认位置？'
+kits:
+  sword:   {slot: 3,  material: DIAMOND_SWORD, name: '剑术', label: 'Sword'}
+  vanilla: {slot: 4,  material: END_CRYSTAL, name: '原版', label: 'Vanilla'}
+  mace:    {slot: 5,  material: MACE, name: '重锤', label: 'Mace'}
+  axe:     {slot: 11, material: DIAMOND_AXE, name: '盾斧', label: 'Axe'}
+  uhc:     {slot: 12, material: GOLDEN_APPLE, name: 'UHC', label: 'UHC'}
+  pot:     {slot: 13, material: SPLASH_POTION, name: '钻套药水', label: 'Pot'}
+  neth:    {slot: 14, material: POTION, name: '合金药水', label: 'NethOP'}
+  smp:     {slot: 15, material: TOTEM_OF_UNDYING, name: '生存', label: 'SMP'}
+  team:    {slot: 22, material: SHIELD, name: '经典组队', label: 'Team'}
+  spearmace: {slot: 10, material: NETHERITE_SPEAR, name: '矛锤', label: 'SpearMace'}
+  cart:      {slot: 16, material: TNT_MINECART, name: '矿车', label: 'Cart'}
+  legacy: {slot: 25, material: IRON_SWORD, name: '1.8 PvP', label: 'Classic · UHC · Pot · 起床战争'}
+  flash:   {slot: 23, material: WIND_CHARGE, name: '闪光', label: 'Flash'}
+  spear:   {slot: 24, material: DIAMOND_SPEAR, name: '长矛', label: 'Spear'}
+  bedwars: {slot: 20, material: RED_BED, name: '普通起床战争', label: 'Bed Wars'}
+  bedwars-items: {slot: 19, material: FIRE_CHARGE, name: '道具起床战争', label: 'Bed Wars · Items'}
+  kakeng: {slot: 29, material: DIAMOND_PICKAXE, name: '卡坑', label: 'Kakeng'}
+  # 抽卡肉鸽始终使用本场成长装备，不在排布菜单中提供操作槽。
+  rogue-draft: {material: WOODEN_AXE, name: '抽卡肉鸽', label: 'Rogue Draft'}
+buttons:
+  choose: {slot: 7, material: CHEST, name: '&b切换 Kit &7· &f{kit}', lore: ['&7每套 Kit 独立保存物品位置', '&e点击选择 Kit']}
+  free: {slot: 8, material: ENCHANTED_BOOK, name: '&d切换至自定义原版 Kit', lore: ['&7仅用于指定对决，单独保存', '&7整套物资总量不限', '&e编辑物品、数量和附魔']}
+  info: {slot: 6, material: ANVIL, name: '&b仅调整物品位置', lore: ['&7物品、数量和附魔固定', '&7上排为头盔、胸甲、护腿、靴子和副手', '&7下方三行背包，第四行快捷栏', '&e拖到空格移动，拖到物品上交换']}
+  cancel: {slot: 6, material: FEATHER, name: '&e已选中 · {position}', lore: ['&7拖到空格移动，拖到物品上交换', '&e点击此处取消换位']}
+  undo: {slot: 47, material: CLOCK, name: '&e撤销上一步', lore: ['&7还可以撤销 &f{count} &7次']}
+  rename: {slot: 49, material: NAME_TAG, name: '&f{name}', lore: ['&7已使用 &f{count} / 41 &7格', '&e点击修改方案名称']}
+  reset: {slot: 51, material: WRITABLE_BOOK, name: '&e恢复默认位置', lore: ['&7仅恢复本套 Kit 的位置，保留名称', '&e点击确认恢复']}
+  save: {slot: 53, material: EMERALD, name: '&a保存方案', lore: ['&f{name}', '{state}', '&e保存当前 Kit 的个人排布']}
+  save-back: {slot: 11, material: EMERALD, name: '&a保存并离开'}
+  discard: {slot: 15, material: RED_DYE, name: '&c放弃本次修改'}
+  confirm-reset: {slot: 11, material: WRITABLE_BOOK, name: '&a确认恢复', lore: ['&7可撤销，保存后生效']}
+  continue: {slot: 22, material: ARROW, name: '&f继续编辑'}
+positions:
+  names: ['靴子', '护腿', '胸甲', '头盔', '副手']
+  hotbar: '快捷栏 {n}'
+  storage: '背包 {n}'
+  storage-empty: {material: GLASS_PANE, name: '&7{position} · 空', lore: ['&7可放入整组物品']}
+  empty: {material: GRAY_STAINED_GLASS_PANE, name: '&7{position} · 空', lore: ['&7可放入对应装备']}
+  target: {material: LIGHT_BLUE_STAINED_GLASS_PANE, name: '&b{position} · 空', lore: ['&e点击移到这里']}
+  select: '&e拖动调整 · {position}'
+  selected: '&a已选中 · {position} &7（再次点击取消）'
+  exchange: '&e放到此处交换 · {position}'
+texts:
+  selected-kit: '&a✔ {kit} · {label}'
+  other-kit: '&f{kit} · {label}'
+  selected-lore: ['&7{name}', '&a正在调整这套装备']
+  other-lore: ['&7{name}', '&e点击调整这套装备']
+  default-name: '{kit} · 标准排布'
+  dirty: '&e有未保存的修改'
+  clean: '&7已与保存的排布一致'
+  saved: '已保存 {kit} 的个人排布。'
+  incompatible: '该护甲槽只能放入对应的装备。'
+  invalid: '这套装备的位置记录无效，请恢复默认后重试。'
+  missing: '未找到这套装备，请联系管理员检查装备配置。'
+  draft-locked: '抽卡肉鸽以木斧开局，在对局内调整物品位置，本场后续回合会沿用。'
+  rename: '方案名称（1～20 个字）'
+  invalid-name: '方案名称请使用 1～20 个字，不含颜色代码或特殊符号。'
